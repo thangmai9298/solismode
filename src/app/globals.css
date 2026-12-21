@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg-ivory: #faf7f2;
+  --bg-card: #ffffff;
+  --bg-sand: #f1eae0;
+  --border-linen: #e5dcd0;
+  --border-warm: #d4c6b4;
+  --text-charcoal: #18181b;
+  --text-muted: #52525b;
+  --primary-rust: #9a3412;
+  --primary-rust-dark: #7c2d12;
+  --secondary-gold: #c28b37;
+}
+
+@theme inline {
+  --color-ivory: var(--bg-ivory);
+  --color-surface: var(--bg-card);
+  --color-sand: var(--bg-sand);
+  --color-border-linen: var(--border-linen);
+  --color-border-warm: var(--border-warm);
+  --color-ink: var(--text-charcoal);
+  --color-ink-muted: var(--text-muted);
+  --color-rust: var(--primary-rust);
+  --color-rust-dark: var(--primary-rust-dark);
+  --color-gold: var(--secondary-gold);
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.editorial-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-linen);
+}
+
+.solis-prose {
+  --tw-prose-body: #18181b;
+  --tw-prose-headings: #18181b;
+  --tw-prose-lead: #52525b;
+  --tw-prose-links: #9a3412;
+  --tw-prose-bold: #18181b;
+  --tw-prose-counters: #9a3412;
+  --tw-prose-bullets: #c28b37;
+  --tw-prose-hr: #e5dcd0;
+  --tw-prose-quotes: #18181b;
+  --tw-prose-quote-borders: #c28b37;
+  --tw-prose-th-borders: #d4c6b4;
+  --tw-prose-td-borders: #e5dcd0;
+  max-width: none;
+}
+
+.solis-prose h2 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-top: 2.6rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border-linen);
+}
+
+.solis-prose h3 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.8rem;
+  margin-bottom: 0.6rem;
+}
+
+.solis-prose a {
+  text-decoration: underline;
+  text-decoration-color: rgba(154, 52, 18, 0.4);
+  text-underline-offset: 4px;
+  font-weight: 500;
+}
+
+.solis-prose a:hover {
+  color: var(--primary-rust-dark);
+  text-decoration-color: var(--secondary-gold);
+}
+
+.solis-prose blockquote {
+  background-color: var(--bg-sand);
+  border-left: 2px solid var(--secondary-gold);
+  padding: 1rem 1.4rem;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.solis-prose table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-linen);
+  font-size: 0.9rem;
+}
+
+.solis-prose thead th {
+  background-color: var(--bg-sand);
+  color: var(--text-charcoal);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--border-warm);
+  white-space: nowrap;
+}
+
+.solis-prose tbody td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--border-linen);
+  vertical-align: top;
+}
+
+.solis-prose tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.hairline-rule {
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--border-warm) 20%,
+    var(--secondary-gold) 50%,
+    var(--border-warm) 80%,
+    transparent
+  );
+  opacity: 0.7;
+}

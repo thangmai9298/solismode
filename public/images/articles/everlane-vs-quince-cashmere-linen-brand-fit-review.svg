@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Everlane vs Quince Fit">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#F3EEE7"/>
+      <stop offset="100%" stop-color="#D8CEC1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bg)"/>
+  <rect x="38" y="38" width="724" height="1124" fill="none" stroke="#1F1D1C" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <text x="400" y="106" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="5" fill="#7C2D12">BRAND COMPARISON</text>
+
+  <!-- Minimalist couture silhouette arch composition -->
+  <path d="M180 780 L180 430 A220 220 0 0 1 620 430 L620 780 Z" fill="#1F1D1C" opacity="0.12"/>
+  <path d="M235 780 L235 470 A165 165 0 0 1 565 470 L565 780 Z" fill="#7C2D12" opacity="0.88"/>
+  <path d="M295 780 L295 545 A105 105 0 0 1 505 545 L505 780 Z" fill="#F3EEE7" opacity="0.92"/>
+  <circle cx="400" cy="390" r="56" fill="#B88435" opacity="0.9"/>
+  <line x1="140" y1="780" x2="660" y2="780" stroke="#1F1D1C" stroke-width="1.5" opacity="0.4"/>
+
+  <text x="400" y="886" text-anchor="middle" font-family="Georgia, serif" font-size="68" font-weight="600" fill="#1F1D1C">Everlane vs</text>
+  <text x="400" y="962" text-anchor="middle" font-family="Georgia, serif" font-size="66" font-style="italic" fill="#7C2D12">Quince Fit</text>
+
+  <rect x="200" y="1008" width="400" height="46" rx="23" fill="#F3EEE7" stroke="#B88435" stroke-width="1.5"/>
+  <text x="400" y="1038" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" letter-spacing="1.5" fill="#1F1D1C">Grade-A 2-Ply Cashmere</text>
+
+  <text x="400" y="1122" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="8" fill="#1F1D1C" opacity="0.78">SOLISMODE</text>
+</svg>
