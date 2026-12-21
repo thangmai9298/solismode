@@ -27,6 +27,8 @@ export function buildMetadata(input: {
   path: string;
   image?: string;
   imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   type?: "website" | "article";
   publishedTime?: string;
   modifiedTime?: string;
@@ -34,7 +36,7 @@ export function buildMetadata(input: {
 }): Metadata {
   const canonical = absoluteUrl(input.path);
   const ogImage = absoluteUrl(
-    input.image || "/images/articles/mediterranean-summer-linen-capsule-wardrobe.svg"
+    input.image || "/pins/mediterranean-summer-linen-capsule-wardrobe-pin-1.png"
   );
 
   return {
@@ -52,8 +54,8 @@ export function buildMetadata(input: {
       images: [
         {
           url: ogImage,
-          width: 800,
-          height: 1200,
+          width: input.imageWidth ?? 1000,
+          height: input.imageHeight ?? 1500,
           alt: input.imageAlt || input.title,
         },
       ],

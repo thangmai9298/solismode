@@ -37,6 +37,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
   },
   robots: { index: true, follow: true },
+  other: {
+    "pinterest-rich-pin": "true",
+    ...(process.env.NEXT_PUBLIC_PINTEREST_DOMAIN_VERIFY
+      ? { "p:domain_verify": process.env.NEXT_PUBLIC_PINTEREST_DOMAIN_VERIFY }
+      : {}),
+  },
 };
 
 export default function RootLayout({

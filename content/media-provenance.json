@@ -1,0 +1,27 @@
+{
+  "site": "SolisMode",
+  "updatedAt": "2026-12-21",
+  "policy": "Only use original generated 2:3 editorial plates, verified Unsplash/Pexels commercial-license photography, or documented public-domain textile imagery.",
+  "assets": [
+    {
+      "file": "public/images/articles/mediterranean-summer-linen-capsule-wardrobe.svg",
+      "source": "SolisMode Original Editorial Vector",
+      "license": "Original Studio Asset (All Rights Reserved)",
+      "attribution": "SolisMode Editorial",
+      "sourceUrl": "https://solismode.com/capsules/mediterranean-summer-linen-capsule-wardrobe",
+      "status": "active"
+    },
+    {
+      "file": "public/pins/mediterranean-summer-linen-capsule-wardrobe-pin-1.png",
+      "source": "SolisMode Sharp 2:3 Pin Generator",
+      "license": "Original Studio Asset (All Rights Reserved)",
+      "attribution": "SolisMode Editorial",
+      "sourceUrl": "https://solismode.com/capsules/mediterranean-summer-linen-capsule-wardrobe",
+      "status": "active"
+    }
+  ],
+  "recommendedApis": [
+    { "name": "Unsplash API", "envVar": "UNSPLASH_ACCESS_KEY", "license": "Unsplash License (Free commercial use)" },
+    { "name": "Pexels API", "envVar": "PEXELS_API_KEY", "license": "Pexels License (Free commercial use)" }
+  ]
+}

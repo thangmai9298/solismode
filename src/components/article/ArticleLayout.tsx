@@ -16,6 +16,7 @@ import {
 import { JsonLd } from "@/components/seo/JsonLd";
 import { FitScaleBar } from "@/components/mdx/FitScaleBar";
 import { PinterestSaveButton } from "@/components/mdx/PinterestSaveButton";
+import { getBoardById, getPinsForArticle } from "@/lib/pinterest";
 import { ArticleCard } from "./ArticleCard";
 
 export function ArticleLayout({
@@ -29,6 +30,9 @@ export function ArticleLayout({
 }) {
   const { frontmatter, silo, urlPath, readingTimeMinutes } = article;
   const siloDef = SILOS[silo];
+  const articlePins = getPinsForArticle(urlPath);
+  const primaryPin = articlePins[0];
+  const primaryBoard = primaryPin ? getBoardById(primaryPin.boardId) : undefined;
 
   const breadcrumbs = [
     { name: "Home", path: "/" },
@@ -147,9 +151,22 @@ export function ArticleLayout({
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <PinterestSaveButton
                 pagePath={urlPath}
-                mediaPath={frontmatter.featuredImage}
-                description={`${frontmatter.title} — ${frontmatter.description}`}
+                mediaPath={
+                  primaryPin
+                    ? `/pins/${primaryPin.filename}`
+                    : frontmatter.featuredImage
+                }
+                description={
+                  primaryPin
+                    ? `${primaryPin.title} — ${primaryPin.description}`
+                    : `${frontmatter.title} — ${frontmatter.description}`
+                }
               />
+              {primaryBoard && (
+                <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-muted">
+                  Board: {primaryBoard.name}
+                </span>
+              )}
             </div>
 
             {frontmatter.affiliateDisclosure && (
@@ -211,6 +228,69 @@ export function ArticleLayout({
             </span>
           ))}
         </div>
+
+        {/* Fresh 1000x1500 Pinterest Pin Strip (FOUND Alignment) */}
+        {articlePins.length > 0 && (
+          <section
+            aria-labelledby="pinterest-strip-heading"
+            className="editorial-card mt-12 rounded-lg p-6 sm:p-8"
+          >
+            <div className="flex flex-wrap items-end justify-between gap-2 border-b border-border-linen pb-3">
+              <div>
+                <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-rust">
+                  Pin → Board → Page
+                </p>
+                <h2
+                  id="pinterest-strip-heading"
+                  className="mt-1 font-serif text-3xl font-semibold text-ink"
+                >
+                  Save This Edit on Pinterest (3 Fresh 2:3 Pins)
+                </h2>
+              </div>
+              {primaryBoard && (
+                <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-muted">
+                  Target Board: {primaryBoard.name}
+                </span>
+              )}
+            </div>
+
+            <div className="mt-6 grid gap-5 sm:grid-cols-3">
+              {articlePins.map((pin) => (
+                <figure
+                  key={pin.id}
+                  className="overflow-hidden rounded-md border border-border-linen bg-ivory"
+                >
+                  <div className="relative aspect-[2/3] overflow-hidden border-b border-border-linen">
+                    <img
+                      src={`/pins/${pin.filename}`}
+                      alt={pin.altText}
+                      width={1000}
+                      height={1500}
+                      className="h-full w-full object-cover"
+                      loading="lazy"
+                    />
+                    <div className="absolute right-2.5 top-2.5">
+                      <PinterestSaveButton
+                        pagePath={urlPath}
+                        mediaPath={`/pins/${pin.filename}`}
+                        description={`${pin.title} — ${pin.description}`}
+                        compact
+                      />
+                    </div>
+                  </div>
+                  <figcaption className="space-y-1 p-3.5">
+                    <p className="font-serif text-base font-semibold leading-snug text-ink">
+                      {pin.overlayHeadline}
+                    </p>
+                    <p className="font-mono text-[9px] uppercase tracking-wider text-rust">
+                      {pin.publishWindow}
+                    </p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
 
         <section
           aria-labelledby="faq-heading"
