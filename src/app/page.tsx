@@ -16,10 +16,10 @@ export default function HomePage() {
   const articles = getAllArticles();
   const boards = getAllBoards();
   const heroLeft =
-    articles.find((a) => a.slug === "mediterranean-summer-linen-capsule-wardrobe") ||
+    articles.find((a) => a.slug === "minimalist-autumn-winter-quiet-luxury-work-capsule") ||
     articles[0];
   const heroRight =
-    articles.find((a) => a.slug === "warm-terracotta-camel-ecru-tonal-dressing-guide") ||
+    articles.find((a) => a.slug === "sandwich-method-minimalist-linen-outfits") ||
     articles[1];
 
   const firstPair = articles.slice(0, 4);

@@ -402,6 +402,48 @@
       "altText": "Shopping checklist pin explaining wool micron counts for soft itch-free winter sweaters.",
       "palette": ["#F1EAE0", "#C5B09B", "#5C3D2E", "#1C1A19"],
       "publishWindow": "October (cold weather buying)"
+    },
+    {
+      "id": "sandwich-1",
+      "articlePath": "/styling/sandwich-method-minimalist-linen-outfits",
+      "boardId": "warm-neutral-tonal-outfits",
+      "filename": "sandwich-method-minimalist-linen-outfits-pin-1.png",
+      "template": "editorial-arch",
+      "title": "Sandwich Method Outfits | Minimalist Styling Rule | Neutral Capsule",
+      "description": "Learn the viral Sandwich Method for minimalist outfits by matching your footwear to your top so wide-leg linen trousers sit effortlessly framed in the center.",
+      "overlayHeadline": "The Sandwich Method",
+      "overlaySubhead": "Effortless Neutral Balance",
+      "altText": "Editorial outfit pin illustrating the Sandwich Method matching an espresso merino top with loafers and pale sage linen pants.",
+      "palette": ["#EEE5DA", "#D8DDC6", "#4A372B", "#000000"],
+      "publishWindow": "February (evergreen styling)"
+    },
+    {
+      "id": "sandwich-2",
+      "articlePath": "/styling/sandwich-method-minimalist-linen-outfits",
+      "boardId": "warm-neutral-tonal-outfits",
+      "filename": "sandwich-method-minimalist-linen-outfits-pin-2.png",
+      "template": "lookbook-split",
+      "title": "Espresso & Sage Outfits | 3-Piece Linen Formula | Capsule Wardrobe",
+      "description": "Build calm warm-weather looks with an espresso fine-knit top, pale sage 180 GSM wide-leg flax trousers, and smooth leather loafers without buying extra clothes.",
+      "overlayHeadline": "Espresso & Sage Edit",
+      "overlaySubhead": "3-Piece Linen Formula",
+      "altText": "Minimalist 2:3 lookbook pin showing an espresso knit, pale sage wide-leg linen pants, and matching espresso leather loafers.",
+      "palette": ["#D8DDC6", "#EEE5DA", "#AFB371", "#000000"],
+      "publishWindow": "April (spring/summer transition)"
+    },
+    {
+      "id": "sandwich-3",
+      "articlePath": "/styling/sandwich-method-minimalist-linen-outfits",
+      "boardId": "warm-neutral-tonal-outfits",
+      "filename": "sandwich-method-minimalist-linen-outfits-pin-3.png",
+      "template": "textile-card",
+      "title": "Best Shoes For Linen Pants | Minimalist Capsule Flats | Style Guide",
+      "description": "Anchor every neutral linen outfit cleanly with espresso leather loafers, warm sand suede mules, ivory minimalist slides, or matte black ballet flats.",
+      "overlayHeadline": "Best Shoes For Linen",
+      "overlaySubhead": "Top-to-Toe Color Harmony",
+      "altText": "Capsule footwear guide pin pairing neutral minimalist flats and loafers with wide-leg European flax linen trousers.",
+      "palette": ["#FFFFFF", "#EEE5DA", "#D8D0C5", "#000000"],
+      "publishWindow": "May (summer capsule peak)"
     }
   ]
 }

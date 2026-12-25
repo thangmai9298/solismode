@@ -16,6 +16,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { FitScaleBar } from "@/components/mdx/FitScaleBar";
 import { PinterestSaveButton } from "@/components/mdx/PinterestSaveButton";
 import { getBoardById, getPinsForArticle } from "@/lib/pinterest";
+import { getMediaCreditForPath } from "@/lib/media";
 import { ArticleCard } from "./ArticleCard";
 
 export function ArticleLayout({
@@ -32,6 +33,7 @@ export function ArticleLayout({
   const articlePins = getPinsForArticle(urlPath);
   const primaryPin = articlePins[0];
   const primaryBoard = primaryPin ? getBoardById(primaryPin.boardId) : undefined;
+  const mediaCredit = getMediaCreditForPath(frontmatter.featuredImage);
 
   const breadcrumbs = [
     { name: "Home", path: "/" },
@@ -144,8 +146,8 @@ export function ArticleLayout({
                 className="aspect-[2/3] w-full object-cover"
                 fetchPriority="high"
               />
-              <figcaption className="mt-2 font-sans text-[16px] tracking-[0.04em] text-ink-black">
-                2:3 Editorial Plate
+              <figcaption className="mt-2 font-sans text-[14px] tracking-[0.02em] text-ink-black">
+                {mediaCredit ? `${mediaCredit.attribution} (${mediaCredit.license})` : "2:3 Editorial Plate"}
               </figcaption>
             </figure>
           </div>

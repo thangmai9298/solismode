@@ -14,6 +14,7 @@ const LOOKBOOKS = [
   { slug: "warm-terracotta-camel-ecru-tonal-dressing-guide", eyebrow: "COLOR HARMONY", title: "Tonal Neutrals", meta: "Camel, Linen & Sage", bg: "#AAAAa4", panel: "#EEE5DA", bar: "#D8DDC6", ink: "#000000" },
   { slug: "belgian-flax-linen-vs-european-hemp-gsm-breathability", eyebrow: "TEXTILE ARCHIVE", title: "Linen vs Hemp", meta: "150–240 GSM Guide", bg: "#D8DDC6", panel: "#FFFFFF", bar: "#9C978A", ink: "#000000" },
   { slug: "grade-a-mongolian-cashmere-vs-extra-fine-merino-wool", eyebrow: "TEXTILE ARCHIVE", title: "Cashmere vs Merino", meta: "14–15.5 um vs 18.5 um", bg: "#EEE5DA", panel: "#AFB371", bar: "#D8D0C5", ink: "#000000" },
+  { slug: "sandwich-method-minimalist-linen-outfits", eyebrow: "STYLING RULE", title: "Sandwich Method", meta: "Top-to-Toe Balance", bg: "#D8DDC6", panel: "#EEE5DA", bar: "#9C978A", ink: "#000000" },
 ];
 
 for (const lb of LOOKBOOKS) {

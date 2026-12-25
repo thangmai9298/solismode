@@ -1,27 +1,29 @@
 {
   "site": "SolisMode",
-  "updatedAt": "2026-12-21",
-  "policy": "Only use original generated 2:3 editorial plates, verified Unsplash/Pexels commercial-license photography, or documented public-domain textile imagery.",
+  "updatedAt": "2026-12-25",
+  "policy": "Track provenance for every editorial studio photograph and sunlit gallery lookbook plate.",
   "assets": [
     {
-      "file": "public/images/articles/mediterranean-summer-linen-capsule-wardrobe.svg",
-      "source": "SolisMode Original Editorial Vector",
-      "license": "Original Studio Asset (All Rights Reserved)",
-      "attribution": "SolisMode Editorial",
-      "sourceUrl": "https://solismode.com/capsules/mediterranean-summer-linen-capsule-wardrobe",
+      "file": "public/images/articles/minimalist-autumn-winter-quiet-luxury-work-capsule.jpg",
+      "source": "SolisMode Original Editorial Studio",
+      "title": "Camel Double-Faced Wool Coat & Ivory Cashmere",
+      "attribution": "SolisMode Editorial Studio",
+      "license": "Original Studio Asset",
+      "sourceUrl": "https://solismode.com/capsules/minimalist-autumn-winter-quiet-luxury-work-capsule",
       "status": "active"
     },
     {
-      "file": "public/pins/mediterranean-summer-linen-capsule-wardrobe-pin-1.png",
-      "source": "SolisMode Sharp 2:3 Pin Generator",
-      "license": "Original Studio Asset (All Rights Reserved)",
+      "file": "public/images/articles/sandwich-method-minimalist-linen-outfits.svg",
+      "source": "SolisMode Original Lookbook Vector",
+      "title": "Sandwich Method Styling Plate",
       "attribution": "SolisMode Editorial",
-      "sourceUrl": "https://solismode.com/capsules/mediterranean-summer-linen-capsule-wardrobe",
+      "license": "Original Studio Asset",
+      "sourceUrl": "https://solismode.com/styling/sandwich-method-minimalist-linen-outfits",
       "status": "active"
     }
   ],
   "recommendedApis": [
-    { "name": "Unsplash API", "envVar": "UNSPLASH_ACCESS_KEY", "license": "Unsplash License (Free commercial use)" },
-    { "name": "Pexels API", "envVar": "PEXELS_API_KEY", "license": "Pexels License (Free commercial use)" }
+    { "name": "Pexels API", "envVar": "PEXELS_API_KEY", "license": "Pexels License (Free commercial use)" },
+    { "name": "Unsplash API", "envVar": "UNSPLASH_ACCESS_KEY", "license": "Unsplash License (Free commercial use)" }
   ]
 }
