@@ -6,35 +6,32 @@ import {
   SILO_LIST,
 } from "@/lib/site";
 
+/* Garden Green (#259558) is reserved EXCLUSIVELY for this full-bleed footer banner */
 export function Footer() {
   return (
-    <footer className="mt-20 border-t border-border-linen bg-sand">
-      <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-        <div className="grid gap-10 md:grid-cols-[1.6fr_1fr_1fr]">
+    <footer className="w-full bg-garden-green text-canvas-white">
+      <div className="px-6 py-12 sm:px-10">
+        <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
           <div>
-            <p className="font-serif text-3xl font-semibold uppercase tracking-[0.18em] text-ink">
+            <p className="font-sans text-[20px] font-semibold uppercase tracking-[0.04em] text-canvas-white">
               {SITE_NAME}
             </p>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-ink-muted">
+            <p className="mt-4 max-w-md font-serif text-[17px] leading-[1.35] text-canvas-white">
               {SITE_DESCRIPTION}
             </p>
-            <p className="mt-4 max-w-lg border-l-2 border-gold bg-ivory/80 px-4 py-3 text-xs leading-relaxed text-ink-muted">
-              <strong className="text-ink">FTC Disclosure:</strong>{" "}
-              {AFFILIATE_DISCLOSURE_SHORT}
+            <p className="mt-5 max-w-lg border-t border-canvas-white/40 pt-4 font-sans text-[14px] leading-[1.35] tracking-[0.02em] text-canvas-white">
+              FTC Disclosure: {AFFILIATE_DISCLOSURE_SHORT}
             </p>
           </div>
 
           <div>
-            <h2 className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-rust">
-              Editorial Silos
+            <h2 className="font-sans text-[16px] font-semibold uppercase tracking-[0.04em] text-canvas-white">
+              Index
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <ul className="mt-4 space-y-2.5 font-sans text-[16px] tracking-[0.04em]">
               {SILO_LIST.map((silo) => (
                 <li key={silo.slug}>
-                  <Link
-                    href={silo.path}
-                    className="text-ink-muted transition hover:text-rust hover:underline"
-                  >
+                  <Link href={silo.path} className="text-canvas-white hover:underline hover:underline-offset-4">
                     {silo.label}
                   </Link>
                 </li>
@@ -43,31 +40,22 @@ export function Footer() {
           </div>
 
           <div>
-            <h2 className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-rust">
-              Masthead &amp; Trust
+            <h2 className="font-sans text-[16px] font-semibold uppercase tracking-[0.04em] text-canvas-white">
+              Colophon
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <ul className="mt-4 space-y-2.5 font-sans text-[16px] tracking-[0.04em]">
               <li>
-                <Link
-                  href="/about"
-                  className="text-ink-muted transition hover:text-rust hover:underline"
-                >
-                  About the Editorial
+                <Link href="/about" className="text-canvas-white hover:underline hover:underline-offset-4">
+                  About
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/affiliate-disclosure"
-                  className="text-ink-muted transition hover:text-rust hover:underline"
-                >
+                <Link href="/affiliate-disclosure" className="text-canvas-white hover:underline hover:underline-offset-4">
                   Affiliate Disclosure
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/privacy-policy"
-                  className="text-ink-muted transition hover:text-rust hover:underline"
-                >
+                <Link href="/privacy-policy" className="text-canvas-white hover:underline hover:underline-offset-4">
                   Privacy Policy
                 </Link>
               </li>
@@ -75,13 +63,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="hairline-rule my-8" />
-
-        <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted">
-          <p>© {new Date().getFullYear()} {SITE_NAME}. Natural textiles, edited thoughtfully.</p>
-          <p className="font-mono text-[10px] uppercase tracking-[0.16em]">
-            US · UK · CA · AU Wardrobe Edit
-          </p>
+        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-canvas-white/40 pt-6 font-sans text-[16px] tracking-[0.04em] text-canvas-white">
+          <p>© {new Date().getFullYear()} {SITE_NAME}</p>
+          <p>US · UK · CA · AU Editorial Gallery</p>
         </div>
       </div>
     </footer>

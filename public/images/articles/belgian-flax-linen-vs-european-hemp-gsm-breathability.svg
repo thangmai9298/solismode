@@ -1,27 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Belgian Linen vs Hemp">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1">
-      <stop offset="0%" stop-color="#F2EFE8"/>
-      <stop offset="100%" stop-color="#CBC7B7"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="1200" fill="url(#bg)"/>
-  <rect x="38" y="38" width="724" height="1124" fill="none" stroke="#25241F" stroke-opacity="0.16" stroke-width="1.5"/>
-
-  <text x="400" y="106" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="5" fill="#6B5E42">TEXTILE ARCHIVE · GSM</text>
-
-  <!-- Minimalist couture silhouette arch composition -->
-  <path d="M180 780 L180 430 A220 220 0 0 1 620 430 L620 780 Z" fill="#25241F" opacity="0.12"/>
-  <path d="M235 780 L235 470 A165 165 0 0 1 565 470 L565 780 Z" fill="#6B5E42" opacity="0.88"/>
-  <path d="M295 780 L295 545 A105 105 0 0 1 505 545 L505 780 Z" fill="#F2EFE8" opacity="0.92"/>
-  <circle cx="400" cy="390" r="56" fill="#C28B37" opacity="0.9"/>
-  <line x1="140" y1="780" x2="660" y2="780" stroke="#25241F" stroke-width="1.5" opacity="0.4"/>
-
-  <text x="400" y="886" text-anchor="middle" font-family="Georgia, serif" font-size="68" font-weight="600" fill="#25241F">Belgian Linen</text>
-  <text x="400" y="962" text-anchor="middle" font-family="Georgia, serif" font-size="66" font-style="italic" fill="#6B5E42">vs Hemp</text>
-
-  <rect x="200" y="1008" width="400" height="46" rx="23" fill="#F2EFE8" stroke="#C28B37" stroke-width="1.5"/>
-  <text x="400" y="1038" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" letter-spacing="1.5" fill="#25241F">150–240 GSM Breathability</text>
-
-  <text x="400" y="1122" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="8" fill="#25241F" opacity="0.78">SOLISMODE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Linen vs Hemp">
+  <rect width="800" height="1200" fill="#D8DDC6"/>
+  <rect x="80" y="130" width="640" height="720" fill="#FFFFFF"/>
+  <rect x="180" y="250" width="440" height="480" fill="#9C978A"/>
+  <rect x="280" y="370" width="240" height="240" fill="#FFFFFF"/>
+  <line x1="80" y1="900" x2="720" y2="900" stroke="#000000" stroke-width="2"/>
+  <text x="80" y="96" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4" fill="#000000">TEXTILE ARCHIVE</text>
+  <text x="720" y="96" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" letter-spacing="3" fill="#000000">2:3</text>
+  <text x="80" y="972" font-family="Georgia, serif" font-size="56" fill="#000000">Linen vs Hemp</text>
+  <text x="80" y="1028" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" letter-spacing="2" fill="#000000">150–240 GSM Guide</text>
+  <text x="80" y="1126" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="5" fill="#000000">SOLISMODE</text>
 </svg>

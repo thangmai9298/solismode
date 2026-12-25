@@ -1,4 +1,3 @@
-import { Bookmark } from "lucide-react";
 import { SITE_URL, buildPinterestPinUrl } from "@/lib/site";
 
 interface PinterestSaveButtonProps {
@@ -9,11 +8,12 @@ interface PinterestSaveButtonProps {
   compact?: boolean;
 }
 
+/* Text-link control — zero filled/pill buttons per Atelier Deux-Cé gallery rules */
 export function PinterestSaveButton({
   pagePath,
   mediaPath,
   description,
-  label = "Save to Pinterest (2:3)",
+  label = "SAVE TO PINTEREST (2:3)",
   compact = false,
 }: PinterestSaveButtonProps) {
   const pageUrl = pagePath.startsWith("http")
@@ -33,12 +33,11 @@ export function PinterestSaveButton({
       aria-label={label}
       className={
         compact
-          ? "inline-flex items-center gap-1 rounded-full bg-rust/95 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-ivory shadow-sm backdrop-blur-xs transition hover:bg-rust-dark"
-          : "inline-flex items-center gap-1.5 rounded-full bg-rust px-4 py-2 text-xs font-semibold tracking-wide text-ivory transition hover:bg-rust-dark"
+          ? "font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-ink-black underline underline-offset-4 hover:opacity-70"
+          : "inline-block border-b border-ink-black pb-0.5 font-sans text-[16px] font-semibold uppercase tracking-[0.04em] text-ink-black hover:opacity-70"
       }
     >
-      <Bookmark className={compact ? "h-3 w-3" : "h-3.5 w-3.5"} aria-hidden="true" />
-      <span>{compact ? "Pin" : label}</span>
+      {compact ? "PIN 2:3" : label}
     </a>
   );
 }

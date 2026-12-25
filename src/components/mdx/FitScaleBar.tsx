@@ -1,4 +1,3 @@
-import { Ruler } from "lucide-react";
 import type { FitRating } from "@/lib/content";
 import { getFitLabel } from "@/lib/site";
 
@@ -10,9 +9,9 @@ interface FitScaleBarProps {
 }
 
 const POSITION_MAP: Record<FitRating, string> = {
-  small: "16%",
+  small: "12%",
   true: "50%",
-  large: "84%",
+  large: "88%",
 };
 
 export function FitScaleBar({
@@ -25,55 +24,46 @@ export function FitScaleBar({
 
   return (
     <aside
-      className="editorial-card not-prose my-7 rounded-xl p-5 sm:p-6"
+      className="not-prose my-7 border-y border-ink-black py-6"
       aria-label={`Fit rating for ${brandName}`}
     >
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2">
-          <Ruler className="h-4 w-4 text-rust" aria-hidden="true" />
-          <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-rust">
-            Fit &amp; Drape Gauge
-          </span>
-        </div>
-        <span className="rounded-full border border-gold/50 bg-sand px-3 py-0.5 text-xs font-semibold text-ink">
-          {getFitLabel(fitRating)}
-        </span>
+      <div className="flex flex-wrap items-baseline justify-between gap-2 font-sans text-[16px] tracking-[0.04em] text-ink-black">
+        <span className="font-semibold uppercase">Fit &amp; Drape Scale</span>
+        <span className="font-semibold">{getFitLabel(fitRating)}</span>
       </div>
 
-      <p className="mt-2 font-serif text-xl font-semibold text-ink">
+      <p className="mt-2 font-serif text-[20px] text-ink-black">
         {brandName}
         {fabricType && (
-          <span className="font-sans text-xs font-normal text-ink-muted">
-            {" "}
-            · {fabricType}
+          <span className="font-sans text-[15px] tracking-[0.02em]">
+            {" "}— {fabricType}
           </span>
         )}
       </p>
 
-      {/* 3-stop sizing track */}
       <div className="relative mt-5 pb-1">
-        <div className="h-1.5 w-full rounded-full bg-sand">
+        <div className="h-[1px] w-full bg-ink-black">
           <div
-            className="absolute -top-1.5 h-4.5 w-4.5 -translate-x-1/2 rounded-full border-2 border-surface bg-rust shadow-sm"
+            className="absolute -top-[5px] h-[11px] w-[11px] -translate-x-1/2 bg-ink-black"
             style={{ left: markerLeft }}
             aria-hidden="true"
           />
         </div>
-        <div className="mt-3 flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-ink-muted">
-          <span className={fitRating === "small" ? "font-bold text-rust" : ""}>
+        <div className="mt-3 flex items-center justify-between font-sans text-[14px] tracking-[0.04em] uppercase text-ink-black">
+          <span className={fitRating === "small" ? "font-semibold underline underline-offset-4" : ""}>
             Runs Small
           </span>
-          <span className={fitRating === "true" ? "font-bold text-rust" : ""}>
+          <span className={fitRating === "true" ? "font-semibold underline underline-offset-4" : ""}>
             True to Size
           </span>
-          <span className={fitRating === "large" ? "font-bold text-rust" : ""}>
+          <span className={fitRating === "large" ? "font-semibold underline underline-offset-4" : ""}>
             Relaxed / Large
           </span>
         </div>
       </div>
 
       {note && (
-        <p className="mt-4 border-t border-border-linen pt-3 text-sm leading-relaxed text-ink-muted">
+        <p className="mt-4 max-w-[680px] font-serif text-[17px] leading-[1.35] tracking-[0.02em] text-ink-black">
           {note}
         </p>
       )}

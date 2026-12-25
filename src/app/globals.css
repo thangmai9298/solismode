@@ -2,115 +2,142 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --bg-ivory: #faf7f2;
+  /* Atelier Deux-Cé — Sunlit Editorial Gallery Tokens */
+  --color-ink-black: #000000;
+  --color-canvas-white: #ffffff;
+  --color-warm-linen: #eee5da;
+  --color-pale-sage: #d8ddc6;
+  --color-driftwood: #d8d0c5;
+  --color-olive-stone: #afb371;
+  --color-weathered-taupe: #9c978a;
+  --color-soft-pebble: #aaaaa4;
+  --color-garden-green: #259558; /* Footer banner ONLY */
+
+  /* Compatibility aliases */
+  --bg-ivory: #ffffff;
   --bg-card: #ffffff;
-  --bg-sand: #f1eae0;
-  --border-linen: #e5dcd0;
-  --border-warm: #d4c6b4;
-  --text-charcoal: #18181b;
-  --text-muted: #52525b;
-  --primary-rust: #9a3412;
-  --primary-rust-dark: #7c2d12;
-  --secondary-gold: #c28b37;
+  --bg-sand: #eee5da;
+  --border-linen: #000000;
+  --border-warm: #000000;
+  --text-charcoal: #000000;
+  --text-muted: #000000;
+  --primary-rust: #000000;
+  --primary-rust-dark: #000000;
+  --secondary-gold: #afb371;
 }
 
 @theme inline {
+  --color-ink-black: var(--color-ink-black);
+  --color-canvas-white: var(--color-canvas-white);
+  --color-warm-linen: var(--color-warm-linen);
+  --color-pale-sage: var(--color-pale-sage);
+  --color-driftwood: var(--color-driftwood);
+  --color-olive-stone: var(--color-olive-stone);
+  --color-weathered-taupe: var(--color-weathered-taupe);
+  --color-soft-pebble: var(--color-soft-pebble);
+  --color-garden-green: var(--color-garden-green);
+
   --color-ivory: var(--bg-ivory);
   --color-surface: var(--bg-card);
   --color-sand: var(--bg-sand);
-  --color-border-linen: var(--border-linen);
-  --color-border-warm: var(--border-warm);
+  --color-border-linen: #9c978a;
+  --color-border-warm: #000000;
   --color-ink: var(--text-charcoal);
   --color-ink-muted: var(--text-muted);
   --color-rust: var(--primary-rust);
   --color-rust-dark: var(--primary-rust-dark);
   --color-gold: var(--secondary-gold);
-  --font-serif: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+  --font-mono: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 html {
-  background-color: var(--bg-ivory);
-  color: var(--text-charcoal);
+  background-color: var(--color-canvas-white);
+  color: var(--color-ink-black);
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: var(--bg-ivory);
-  color: var(--text-charcoal);
+  background-color: var(--color-canvas-white);
+  color: var(--color-ink-black);
   font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
 }
 
-h1,
-h2,
-h3,
-h4,
-.font-editorial {
-  font-family: var(--font-serif);
-}
-
+/* Signature print-flat gallery utility */
 .editorial-card {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-linen);
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.label-tracked {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .solis-prose {
-  --tw-prose-body: #18181b;
-  --tw-prose-headings: #18181b;
-  --tw-prose-lead: #52525b;
-  --tw-prose-links: #9a3412;
-  --tw-prose-bold: #18181b;
-  --tw-prose-counters: #9a3412;
-  --tw-prose-bullets: #c28b37;
-  --tw-prose-hr: #e5dcd0;
-  --tw-prose-quotes: #18181b;
-  --tw-prose-quote-borders: #c28b37;
-  --tw-prose-th-borders: #d4c6b4;
-  --tw-prose-td-borders: #e5dcd0;
+  --tw-prose-body: #000000;
+  --tw-prose-headings: #000000;
+  --tw-prose-lead: #000000;
+  --tw-prose-links: #000000;
+  --tw-prose-bold: #000000;
+  --tw-prose-counters: #000000;
+  --tw-prose-bullets: #000000;
+  --tw-prose-hr: #000000;
+  --tw-prose-quotes: #000000;
+  --tw-prose-quote-borders: #000000;
+  --tw-prose-th-borders: #000000;
+  --tw-prose-td-borders: #9c978a;
   max-width: none;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
 }
 
 .solis-prose h2 {
-  font-family: var(--font-serif);
-  font-size: 2rem;
+  font-family: var(--font-sans);
+  font-size: 20px;
   font-weight: 600;
-  letter-spacing: -0.01em;
-  margin-top: 2.6rem;
-  margin-bottom: 0.9rem;
-  padding-bottom: 0.45rem;
-  border-bottom: 1px solid var(--border-linen);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #000000;
 }
 
 .solis-prose h3 {
-  font-family: var(--font-serif);
-  font-size: 1.5rem;
+  font-family: var(--font-sans);
+  font-size: 16px;
   font-weight: 600;
-  margin-top: 1.8rem;
-  margin-bottom: 0.6rem;
+  letter-spacing: 0.04em;
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
 }
 
 .solis-prose a {
   text-decoration: underline;
-  text-decoration-color: rgba(154, 52, 18, 0.4);
+  text-decoration-thickness: 1px;
   text-underline-offset: 4px;
-  font-weight: 500;
-}
-
-.solis-prose a:hover {
-  color: var(--primary-rust-dark);
-  text-decoration-color: var(--secondary-gold);
 }
 
 .solis-prose blockquote {
-  background-color: var(--bg-sand);
-  border-left: 2px solid var(--secondary-gold);
+  background-color: var(--color-warm-linen);
+  border-left: 1px solid #000000;
   padding: 1rem 1.4rem;
-  font-family: var(--font-serif);
-  font-size: 1.2rem;
-  font-style: italic;
+  font-style: normal;
 }
 
 .solis-prose table {
@@ -118,28 +145,30 @@ h4,
   width: 100%;
   overflow-x: auto;
   border-collapse: collapse;
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-linen);
-  font-size: 0.9rem;
+  background-color: #ffffff;
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  letter-spacing: 0.02em;
 }
 
 .solis-prose thead th {
-  background-color: var(--bg-sand);
-  color: var(--text-charcoal);
-  font-family: var(--font-sans);
-  font-size: 0.72rem;
-  font-weight: 700;
+  background-color: var(--color-warm-linen);
+  color: #000000;
+  font-weight: 600;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-size: 14px;
   text-align: left;
   padding: 0.85rem 1rem;
-  border-bottom: 1px solid var(--border-warm);
+  border-bottom: 1px solid #000000;
   white-space: nowrap;
 }
 
 .solis-prose tbody td {
   padding: 0.8rem 1rem;
-  border-bottom: 1px solid var(--border-linen);
+  border-bottom: 1px solid #9c978a;
   vertical-align: top;
 }
 
@@ -149,13 +178,5 @@ h4,
 
 .hairline-rule {
   height: 1px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    var(--border-warm) 20%,
-    var(--secondary-gold) 50%,
-    var(--border-warm) 80%,
-    transparent
-  );
-  opacity: 0.7;
+  background-color: #000000;
 }

@@ -1,20 +1,14 @@
 import type { Metadata, Viewport } from "next";
+import "@fontsource/cormorant-garamond/400.css";
 import "@fontsource/cormorant-garamond/500.css";
 import "@fontsource/cormorant-garamond/600.css";
-import "@fontsource/cormorant-garamond/700.css";
-import "@fontsource/manrope/400.css";
-import "@fontsource/manrope/500.css";
-import "@fontsource/manrope/600.css";
-import "@fontsource/manrope/700.css";
-import "@fontsource/space-mono/400.css";
-import "@fontsource/space-mono/700.css";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 
 export const viewport: Viewport = {
-  themeColor: "#FAF7F2",
+  themeColor: "#ffffff",
   width: "device-width",
   initialScale: 1,
 };
@@ -52,7 +46,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="flex min-h-screen flex-col overflow-x-clip bg-ivory text-ink antialiased">
+      <body className="flex min-h-screen flex-col overflow-x-clip bg-canvas-white text-ink-black antialiased">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

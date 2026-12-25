@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { CalendarDays, ChevronRight, Clock, Info } from "lucide-react";
 import type { ArticleDocument, ArticleSummary } from "@/lib/content";
 import {
   AFFILIATE_DISCLOSURE_SHORT,
@@ -61,134 +60,82 @@ export function ArticleLayout({
       <JsonLd data={buildFaqJsonLd(frontmatter.faq)} />
       <JsonLd data={buildProductReviewJsonLd(schemaInput)} />
 
-      <article className="mx-auto max-w-5xl px-5 py-10 sm:px-8 sm:py-14">
-        <nav aria-label="Breadcrumb" className="mb-6">
-          <ol className="flex flex-wrap items-center gap-1.5 text-xs text-ink-muted">
-            <li>
-              <Link href="/" className="hover:text-rust">
-                Home
-              </Link>
-            </li>
-            <li aria-hidden="true">
-              <ChevronRight className="h-3.5 w-3.5" />
-            </li>
-            <li>
-              <Link href={siloDef.path} className="hover:text-rust">
-                {siloDef.label}
-              </Link>
-            </li>
-            <li aria-hidden="true">
-              <ChevronRight className="h-3.5 w-3.5" />
-            </li>
-            <li className="font-medium text-ink" aria-current="page">
-              {frontmatter.title}
-            </li>
-          </ol>
-        </nav>
+      <article className="w-full">
+        {/* Warm Linen Editorial Header Band */}
+        <header className="w-full bg-warm-linen px-6 py-12 sm:px-10">
+          <nav aria-label="Breadcrumb" className="mb-6">
+            <ol className="flex flex-wrap items-center gap-2 font-sans text-[16px] tracking-[0.04em] text-ink-black">
+              <li>
+                <Link href="/" className="hover:underline">Home</Link>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li>
+                <Link href={siloDef.path} className="hover:underline">{siloDef.label}</Link>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li aria-current="page">{frontmatter.title}</li>
+            </ol>
+          </nav>
 
-        <header className="grid gap-9 border-b border-border-linen pb-10 lg:grid-cols-[1fr_290px] lg:items-start">
-          <div>
-            <div className="flex flex-wrap items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.18em]">
-              <Link href={siloDef.path} className="text-rust hover:underline">
-                {siloDef.label}
-              </Link>
-              <span className="text-gold" aria-hidden="true">
-                /
-              </span>
-              <span className="text-ink-muted">{frontmatter.pillar}</span>
-            </div>
+          <div className="grid gap-12 lg:grid-cols-[1fr_320px] lg:items-start">
+            <div>
+              <p className="label-tracked text-ink-black">
+                {siloDef.label} · {frontmatter.pillar}
+              </p>
+              <h1 className="mt-4 font-serif text-[36px] font-normal leading-[1.15] text-ink-black sm:text-[48px]">
+                {frontmatter.title}
+              </h1>
+              <p className="mt-4 max-w-[600px] font-serif text-[19px] leading-[1.4] tracking-[0.02em] text-ink-black">
+                {frontmatter.description}
+              </p>
 
-            <h1 className="mt-4 font-serif text-4xl font-semibold leading-[1.08] text-ink sm:text-6xl">
-              {frontmatter.title}
-            </h1>
+              <p className="mt-5 font-sans text-[16px] tracking-[0.04em] text-ink-black">
+                Updated {formatDisplayDate(frontmatter.updatedAt)} · {readingTimeMinutes} min read
+              </p>
 
-            <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
-              {frontmatter.description}
-            </p>
+              <dl className="mt-6 grid gap-4 border-y border-ink-black py-4 font-sans text-[16px] tracking-[0.04em] sm:grid-cols-3">
+                <div>
+                  <dt className="font-semibold uppercase">Label</dt>
+                  <dd className="mt-0.5">{frontmatter.brandName}</dd>
+                </div>
+                <div>
+                  <dt className="font-semibold uppercase">Fit</dt>
+                  <dd className="mt-0.5">{getFitLabel(frontmatter.fitRating)}</dd>
+                </div>
+                <div>
+                  <dt className="font-semibold uppercase">Textile</dt>
+                  <dd className="mt-0.5">{frontmatter.fabricType}</dd>
+                </div>
+              </dl>
 
-            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-ink-muted">
-              <span className="inline-flex items-center gap-1.5">
-                <CalendarDays className="h-3.5 w-3.5 text-rust" aria-hidden="true" />
-                Updated{" "}
-                <time dateTime={frontmatter.updatedAt} className="font-medium text-ink">
-                  {formatDisplayDate(frontmatter.updatedAt)}
-                </time>
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Clock className="h-3.5 w-3.5 text-rust" aria-hidden="true" />
-                {readingTimeMinutes} min read
-              </span>
-            </div>
-
-            {/* Garment & Textile Dossier */}
-            <dl className="editorial-card mt-6 grid gap-3 rounded-lg p-4 sm:grid-cols-3">
-              <div>
-                <dt className="font-mono text-[10px] uppercase tracking-wider text-ink-muted">
-                  Featured Label
-                </dt>
-                <dd className="mt-0.5 text-sm font-semibold text-ink">
-                  {frontmatter.brandName}
-                </dd>
+              <div className="mt-6 flex flex-wrap items-center gap-6">
+                <PinterestSaveButton
+                  pagePath={urlPath}
+                  mediaPath={primaryPin ? `/pins/${primaryPin.filename}` : frontmatter.featuredImage}
+                  description={
+                    primaryPin
+                      ? `${primaryPin.title} — ${primaryPin.description}`
+                      : `${frontmatter.title} — ${frontmatter.description}`
+                  }
+                />
+                {primaryBoard && (
+                  <span className="font-sans text-[16px] tracking-[0.04em] text-ink-black">
+                    Board: {primaryBoard.name}
+                  </span>
+                )}
               </div>
-              <div>
-                <dt className="font-mono text-[10px] uppercase tracking-wider text-ink-muted">
-                  Fit Consensus
-                </dt>
-                <dd className="mt-0.5 text-sm font-semibold text-rust">
-                  {getFitLabel(frontmatter.fitRating)}
-                </dd>
-              </div>
-              <div>
-                <dt className="font-mono text-[10px] uppercase tracking-wider text-ink-muted">
-                  Primary Textile
-                </dt>
-                <dd className="mt-0.5 text-xs font-medium text-ink">
-                  {frontmatter.fabricType}
-                </dd>
-              </div>
-            </dl>
 
-            <div className="mt-5 flex flex-wrap items-center gap-3">
-              <PinterestSaveButton
-                pagePath={urlPath}
-                mediaPath={
-                  primaryPin
-                    ? `/pins/${primaryPin.filename}`
-                    : frontmatter.featuredImage
-                }
-                description={
-                  primaryPin
-                    ? `${primaryPin.title} — ${primaryPin.description}`
-                    : `${frontmatter.title} — ${frontmatter.description}`
-                }
-              />
-              {primaryBoard && (
-                <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-muted">
-                  Board: {primaryBoard.name}
-                </span>
+              {frontmatter.affiliateDisclosure && (
+                <p className="mt-6 border-l border-ink-black pl-4 font-sans text-[14px] leading-[1.35] tracking-[0.02em] text-ink-black">
+                  FTC Disclosure: {AFFILIATE_DISCLOSURE_SHORT}{" "}
+                  <Link href="/affiliate-disclosure" className="underline">
+                    Policy
+                  </Link>
+                </p>
               )}
             </div>
 
-            {frontmatter.affiliateDisclosure && (
-              <div className="mt-5 flex items-start gap-2.5 border-l-2 border-gold bg-sand/80 px-4 py-3 text-xs leading-relaxed text-ink-muted">
-                <Info className="mt-0.5 h-4 w-4 shrink-0 text-rust" aria-hidden="true" />
-                <p>
-                  <strong className="text-ink">Disclosure:</strong>{" "}
-                  {AFFILIATE_DISCLOSURE_SHORT}{" "}
-                  <Link
-                    href="/affiliate-disclosure"
-                    className="font-semibold text-rust underline underline-offset-2"
-                  >
-                    Read policy
-                  </Link>
-                  .
-                </p>
-              </div>
-            )}
-          </div>
-
-          <figure className="mx-auto w-full max-w-[290px]">
-            <div className="editorial-card overflow-hidden rounded-md p-2">
+            <figure className="w-full max-w-[320px]">
               <img
                 src={frontmatter.featuredImage}
                 alt={frontmatter.featuredImageAlt || frontmatter.title}
@@ -197,94 +144,72 @@ export function ArticleLayout({
                 className="aspect-[2/3] w-full object-cover"
                 fetchPriority="high"
               />
-            </div>
-            <figcaption className="mt-2 text-center font-mono text-[10px] uppercase tracking-[0.16em] text-ink-muted">
-              2:3 Pinterest Editorial Plate
-            </figcaption>
-          </figure>
+              <figcaption className="mt-2 font-sans text-[16px] tracking-[0.04em] text-ink-black">
+                2:3 Editorial Plate
+              </figcaption>
+            </figure>
+          </div>
         </header>
 
-        <FitScaleBar
-          brandName={frontmatter.brandName}
-          fitRating={frontmatter.fitRating}
-          fabricType={frontmatter.fabricType}
-          note="Consensus fit guidance aggregated from garment measurements, natural-fiber shrinkage notes, and US/UK/CA/AU size charts."
-        />
+        {/* Body on Canvas White */}
+        <div className="w-full bg-canvas-white px-6 py-12 sm:px-10">
+          <div className="mx-auto max-w-[920px]">
+            <FitScaleBar
+              brandName={frontmatter.brandName}
+              fitRating={frontmatter.fitRating}
+              fabricType={frontmatter.fabricType}
+              note="Consensus fit guidance aggregated from garment measurements, natural-fiber shrinkage notes, and US/UK/CA/AU size charts."
+            />
 
-        <div className="solis-prose prose prose-stone mx-auto mt-8 max-w-none">
-          {renderedMdx}
+            <div className="solis-prose prose prose-neutral mt-8 max-w-none">
+              {renderedMdx}
+            </div>
+
+            <div className="mt-10 flex flex-wrap gap-x-5 gap-y-2 border-t border-ink-black pt-5 font-sans text-[16px] tracking-[0.04em] text-ink-black">
+              <span className="font-semibold uppercase">Tags:</span>
+              {frontmatter.tags.map((tag) => (
+                <span key={tag}>{tag}</span>
+              ))}
+            </div>
+          </div>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-border-linen pt-6">
-          <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
-            Indexed under:
-          </span>
-          {frontmatter.tags.map((tag) => (
-            <span
-              key={tag}
-              className="rounded-full border border-border-linen bg-surface px-3 py-0.5 text-xs text-ink-muted"
-            >
-              {tag}
-            </span>
-          ))}
-        </div>
-
-        {/* Fresh 1000x1500 Pinterest Pin Strip (FOUND Alignment) */}
+        {/* Pale Sage Fresh 2:3 Pinterest Pins Band */}
         {articlePins.length > 0 && (
           <section
             aria-labelledby="pinterest-strip-heading"
-            className="editorial-card mt-12 rounded-lg p-6 sm:p-8"
+            className="w-full bg-pale-sage px-6 py-12 sm:px-10"
           >
-            <div className="flex flex-wrap items-end justify-between gap-2 border-b border-border-linen pb-3">
-              <div>
-                <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-rust">
-                  Pin → Board → Page
-                </p>
-                <h2
-                  id="pinterest-strip-heading"
-                  className="mt-1 font-serif text-3xl font-semibold text-ink"
-                >
-                  Save This Edit on Pinterest (3 Fresh 2:3 Pins)
-                </h2>
-              </div>
+            <div className="mb-8 flex flex-wrap items-baseline justify-between gap-3">
+              <h2 id="pinterest-strip-heading" className="label-tracked text-ink-black">
+                Save This Edit on Pinterest (3 Fresh 2:3 Pins)
+              </h2>
               {primaryBoard && (
-                <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-muted">
+                <span className="font-sans text-[16px] tracking-[0.04em] text-ink-black">
                   Target Board: {primaryBoard.name}
                 </span>
               )}
             </div>
 
-            <div className="mt-6 grid gap-5 sm:grid-cols-3">
+            <div className="grid gap-10 md:grid-cols-3">
               {articlePins.map((pin) => (
-                <figure
-                  key={pin.id}
-                  className="overflow-hidden rounded-md border border-border-linen bg-ivory"
-                >
-                  <div className="relative aspect-[2/3] overflow-hidden border-b border-border-linen">
-                    <img
-                      src={`/pins/${pin.filename}`}
-                      alt={pin.altText}
-                      width={1000}
-                      height={1500}
-                      className="h-full w-full object-cover"
-                      loading="lazy"
+                <figure key={pin.id}>
+                  <img
+                    src={`/pins/${pin.filename}`}
+                    alt={pin.altText}
+                    width={1000}
+                    height={1500}
+                    className="aspect-[2/3] w-full object-cover"
+                    loading="lazy"
+                  />
+                  <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-2 font-sans text-[16px] tracking-[0.04em] text-ink-black">
+                    <span className="font-semibold">{pin.overlayHeadline}</span>
+                    <PinterestSaveButton
+                      pagePath={urlPath}
+                      mediaPath={`/pins/${pin.filename}`}
+                      description={`${pin.title} — ${pin.description}`}
+                      compact
                     />
-                    <div className="absolute right-2.5 top-2.5">
-                      <PinterestSaveButton
-                        pagePath={urlPath}
-                        mediaPath={`/pins/${pin.filename}`}
-                        description={`${pin.title} — ${pin.description}`}
-                        compact
-                      />
-                    </div>
-                  </div>
-                  <figcaption className="space-y-1 p-3.5">
-                    <p className="font-serif text-base font-semibold leading-snug text-ink">
-                      {pin.overlayHeadline}
-                    </p>
-                    <p className="font-mono text-[9px] uppercase tracking-wider text-rust">
-                      {pin.publishWindow}
-                    </p>
                   </figcaption>
                 </figure>
               ))}
@@ -292,64 +217,46 @@ export function ArticleLayout({
           </section>
         )}
 
+        {/* Driftwood FAQ Band */}
         <section
           aria-labelledby="faq-heading"
-          className="editorial-card mt-12 rounded-lg p-6 sm:p-8"
+          className="w-full bg-driftwood px-6 py-12 sm:px-10"
         >
-          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-rust">
-            Editorial Q&amp;A
-          </p>
-          <h2
-            id="faq-heading"
-            className="mt-1 font-serif text-3xl font-semibold text-ink"
-          >
-            Frequently Asked Questions
-          </h2>
-          <div className="mt-6 divide-y divide-border-linen">
-            {frontmatter.faq.map((item, idx) => (
-              <details
-                key={idx}
-                open={idx === 0}
-                className="group py-4 first:pt-0 last:pb-0"
-              >
-                <summary className="cursor-pointer list-none font-serif text-xl font-semibold text-ink transition hover:text-rust">
-                  <span className="flex items-start justify-between gap-4">
-                    <span>{item.question}</span>
-                    <span
-                      className="font-mono text-sm text-gold transition group-open:rotate-45"
-                      aria-hidden="true"
-                    >
-                      +
+          <div className="max-w-[780px]">
+            <h2 id="faq-heading" className="label-tracked text-ink-black">
+              Frequently Asked Questions
+            </h2>
+            <div className="mt-6 divide-y divide-ink-black">
+              {frontmatter.faq.map((item, idx) => (
+                <details key={idx} open={idx === 0} className="group py-5 first:pt-0 last:pb-0">
+                  <summary className="cursor-pointer list-none font-sans text-[17px] font-semibold tracking-[0.02em] text-ink-black">
+                    <span className="flex items-start justify-between gap-4">
+                      <span>{item.question}</span>
+                      <span className="font-normal group-open:rotate-45" aria-hidden="true">+</span>
                     </span>
-                  </span>
-                </summary>
-                <p className="mt-2 pr-6 text-sm leading-relaxed text-ink-muted">
-                  {item.answer}
-                </p>
-              </details>
-            ))}
+                  </summary>
+                  <p className="mt-2 font-serif text-[18px] leading-[1.4] tracking-[0.02em] text-ink-black">
+                    {item.answer}
+                  </p>
+                </details>
+              ))}
+            </div>
           </div>
         </section>
 
+        {/* Related Edits on Canvas White */}
         {related.length > 0 && (
-          <section className="mt-14">
-            <div className="flex items-end justify-between border-b border-border-linen pb-3">
-              <div>
-                <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-rust">
-                  From the Archive
-                </p>
-                <h2 className="mt-1 font-serif text-3xl font-semibold text-ink">
-                  Related Wardrobe Edits
-                </h2>
-              </div>
+          <section className="w-full bg-canvas-white px-6 py-14 sm:px-10">
+            <div className="mb-8 flex items-baseline justify-between border-b border-ink-black pb-3">
+              <h2 className="label-tracked text-ink-black">Related Edits</h2>
               <Link
                 href={siloDef.path}
-                className="text-xs font-semibold uppercase tracking-[0.14em] text-rust hover:underline"
+                className="font-sans text-[16px] font-semibold uppercase tracking-[0.04em] text-ink-black hover:underline"
               >
-                All {siloDef.shortLabel} →
+                All {siloDef.shortLabel}
               </Link>
             </div>
-            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-x-12 gap-y-12 md:grid-cols-3">
               {related.map((item) => (
                 <ArticleCard key={`${item.silo}-${item.slug}`} article={item} />
               ))}
