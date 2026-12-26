@@ -16,7 +16,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { FitScaleBar } from "@/components/mdx/FitScaleBar";
 import { PinterestSaveButton } from "@/components/mdx/PinterestSaveButton";
 import { getBoardById, getPinsForArticle } from "@/lib/pinterest";
-import { getMediaCreditForPath } from "@/lib/media";
+import { formatPublicMediaCredit, getMediaCreditForPath } from "@/lib/media";
 import { ArticleCard } from "./ArticleCard";
 
 function extractTocHeadings(markdown: string): { text: string; id: string }[] {
@@ -99,7 +99,10 @@ export function ArticleLayout({
           <div className="grid gap-12 lg:grid-cols-[1fr_320px] lg:items-start">
             <div>
               <p className="label-tracked text-ink-black">
-                {siloDef.label} · {frontmatter.pillar}
+                {siloDef.label}
+                {siloDef.label.toLowerCase() !== frontmatter.pillar.toLowerCase()
+                  ? ` · ${frontmatter.pillar}`
+                  : ""}
               </p>
               <h1 className="mt-4 font-serif text-[36px] font-normal leading-[1.15] text-ink-black sm:text-[48px]">
                 {frontmatter.title}
@@ -164,7 +167,7 @@ export function ArticleLayout({
                 fetchPriority="high"
               />
               <figcaption className="mt-2 font-sans text-[14px] tracking-[0.02em] text-ink-black">
-                {mediaCredit ? `${mediaCredit.attribution} (${mediaCredit.license})` : "2:3 Editorial Plate"}
+                {mediaCredit ? formatPublicMediaCredit(mediaCredit) : "2:3 Editorial Plate"}
               </figcaption>
             </figure>
           </div>
