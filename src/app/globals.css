@@ -101,9 +101,9 @@ body {
   --tw-prose-td-borders: #9c978a;
   max-width: none;
   font-family: var(--font-serif);
-  font-size: 18px;
-  line-height: 1.45;
-  letter-spacing: 0.02em;
+  font-size: 19px;
+  line-height: 1.65;
+  letter-spacing: 0.015em;
 }
 
 .solis-prose h2 {

@@ -143,11 +143,19 @@ async function renderSvgPlatePin(pin, idx) {
 }
 
 let realPhotoCount = 0;
+function findRealArticlePhoto(slug) {
+  for (const ext of [".jpg", ".jpeg", ".webp", ".png"]) {
+    const candidate = path.join(IMAGES_DIR, `${slug}${ext}`);
+    if (fs.existsSync(candidate)) return candidate;
+  }
+  return null;
+}
+
 for (let i = 0; i < pins.length; i += 1) {
   const pin = pins[i];
   const slug = getSlugFromPath(pin.articlePath);
-  const photoPath = path.join(IMAGES_DIR, `${slug}.jpg`);
-  if (fs.existsSync(photoPath)) {
+  const photoPath = findRealArticlePhoto(slug);
+  if (photoPath) {
     await renderRealPhotoPin(pin, photoPath);
     realPhotoCount += 1;
   } else {

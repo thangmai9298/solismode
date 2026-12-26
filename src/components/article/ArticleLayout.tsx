@@ -19,6 +19,22 @@ import { getBoardById, getPinsForArticle } from "@/lib/pinterest";
 import { getMediaCreditForPath } from "@/lib/media";
 import { ArticleCard } from "./ArticleCard";
 
+function extractTocHeadings(markdown: string): { text: string; id: string }[] {
+  const headings: { text: string; id: string }[] = [];
+  for (const line of markdown.split(/\r?\n/)) {
+    const m = line.match(/^##\s+(.+?)\s*$/);
+    if (!m) continue;
+    const text = m[1].replace(/[`*_~]/g, "").trim();
+    const id = text
+      .toLowerCase()
+      .replace(/[^\w\s-]/g, "")
+      .trim()
+      .replace(/\s+/g, "-");
+    if (text && id) headings.push({ text, id });
+  }
+  return headings;
+}
+
 export function ArticleLayout({
   article,
   renderedMdx,
@@ -34,6 +50,7 @@ export function ArticleLayout({
   const primaryPin = articlePins[0];
   const primaryBoard = primaryPin ? getBoardById(primaryPin.boardId) : undefined;
   const mediaCredit = getMediaCreditForPath(frontmatter.featuredImage);
+  const toc = extractTocHeadings(article.content);
 
   const breadcrumbs = [
     { name: "Home", path: "/" },
@@ -97,11 +114,11 @@ export function ArticleLayout({
 
               <dl className="mt-6 grid gap-4 border-y border-ink-black py-4 font-sans text-[16px] tracking-[0.04em] sm:grid-cols-3">
                 <div>
-                  <dt className="font-semibold uppercase">Label</dt>
+                  <dt className="font-semibold uppercase">Aesthetic</dt>
                   <dd className="mt-0.5">{frontmatter.brandName}</dd>
                 </div>
                 <div>
-                  <dt className="font-semibold uppercase">Fit</dt>
+                  <dt className="font-semibold uppercase">Silhouette</dt>
                   <dd className="mt-0.5">{getFitLabel(frontmatter.fitRating)}</dd>
                 </div>
                 <div>
@@ -155,12 +172,30 @@ export function ArticleLayout({
 
         {/* Body on Canvas White */}
         <div className="w-full bg-canvas-white px-6 py-12 sm:px-10">
-          <div className="mx-auto max-w-[920px]">
+          <div className="mx-auto max-w-[68ch]">
+            {toc.length >= 2 && (
+              <nav
+                aria-label="In this essay"
+                className="mb-8 border-y border-ink-black bg-warm-linen px-5 py-4"
+              >
+                <p className="label-tracked text-[13px] text-ink-black">In This Essay</p>
+                <ol className="mt-2.5 grid gap-1.5 font-sans text-[14px] tracking-[0.02em] text-ink-black sm:grid-cols-2">
+                  {toc.map((h) => (
+                    <li key={h.id}>
+                      <a href={`#${h.id}`} className="hover:underline underline-offset-4">
+                        {h.text}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
+
             <FitScaleBar
               brandName={frontmatter.brandName}
               fitRating={frontmatter.fitRating}
               fabricType={frontmatter.fabricType}
-              note="Consensus fit guidance aggregated from garment measurements, natural-fiber shrinkage notes, and US/UK/CA/AU size charts."
+              note="Silhouette & drape reference summarizing shoulder line, tailoring ease, and natural-fiber movement."
             />
 
             <div className="solis-prose prose prose-neutral mt-8 max-w-none">

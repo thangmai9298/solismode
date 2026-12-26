@@ -1,0 +1,42 @@
+{
+  "site": "SolisMode",
+  "positioning": "Pure Fashion Knowledge, Seasonal Color Trends & Style Movements Blog (Zero On-Site Storefront)",
+  "updatedAt": "2026-12-26",
+  "refreshCadenceDays": 90,
+  "rules": [
+    "Every article must have a real raster featuredImage (.jpg/.jpeg/.png/.webp, >= 5 KB). Zero SVG placeholders.",
+    "Follow .agents/skills/seo-google-top3/SKILL.md: Answer-First 40-60 words, >=1 Markdown table, >=3 FAQs, 2+ same-site internal links.",
+    "ZERO on-site prices or retail shopping pitches; outbound partner links stay inside External Style Reference blocks only.",
+    "ZERO cross-links to sibling sites."
+  ],
+  "silos": [
+    {
+      "slug": "styling",
+      "label": "Color & Trends",
+      "targetSharePct": 35,
+      "hubArticle": "/styling/warm-terracotta-camel-ecru-tonal-dressing-guide",
+      "topics": ["Seasonal Color Trends", "Runway to Everyday", "Proportion Formulas", "Monochrome Layering"]
+    },
+    {
+      "slug": "capsules",
+      "label": "Style Archetypes",
+      "targetSharePct": 25,
+      "hubArticle": "/capsules/minimalist-autumn-winter-quiet-luxury-work-capsule",
+      "topics": ["Quiet Luxury", "Minimalist Dressing", "Seasonal Mood Capsules", "Coastal & Heritage Codes"]
+    },
+    {
+      "slug": "brands",
+      "label": "Fashion Culture",
+      "targetSharePct": 20,
+      "hubArticle": "/brands/sezane-knitwear-sizing-quality-guide",
+      "topics": ["Parisian Heritage", "Fashion History", "Modern Minimalist Houses", "Iconic Silhouettes"]
+    },
+    {
+      "slug": "fabrics",
+      "label": "Textile Knowledge",
+      "targetSharePct": 20,
+      "hubArticle": "/fabrics/belgian-flax-linen-vs-european-hemp-gsm-breathability",
+      "topics": ["Belgian Flax Linen", "Cashmere vs Merino", "Drape & Weave Weight", "Fiber Longevity"]
+    }
+  ]
+}

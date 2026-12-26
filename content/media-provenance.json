@@ -13,15 +13,6 @@
       "status": "active"
     },
     {
-      "file": "public/images/articles/sandwich-method-minimalist-linen-outfits.svg",
-      "source": "SolisMode Original Lookbook Vector",
-      "title": "Sandwich Method Styling Plate",
-      "attribution": "SolisMode Editorial",
-      "license": "Original Studio Asset",
-      "sourceUrl": "https://solismode.com/styling/sandwich-method-minimalist-linen-outfits",
-      "status": "active"
-    },
-    {
       "file": "public/images/radar/every-outfit-kate-middleton-has-worn-on-christmas-day.webp",
       "source": "Vogue",
       "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
@@ -33,6 +24,78 @@
       "sourceImageUrl": "https://assets.vogue.com/photos/658467081b84bf1439e16a32/master/pass/CCHRISTMAS-ECHAN-HOLDER.jpg",
       "sourcePublisher": "Vogue",
       "downloadedAt": "2026-12-26",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/everlane-vs-quince-cashmere-linen-brand-fit-review.webp",
+      "source": "Vogue",
+      "title": "The Most-Saved Vogue Runway Images of 2026",
+      "attribution": "Editorial image via Vogue",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.vogue.com/slideshow/the-most-saved-images-of-2026",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/sezane-knitwear-sizing-quality-guide.jpg",
+      "source": "Wikimedia Commons",
+      "title": "NMA.0059934, Fashion Photo by Erik Holmén 1944.jpg",
+      "attribution": "Erik Holmén",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMA.0059934,_Fashion_Photo_by_Erik_Holm%C3%A9n_1944.jpg",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/mediterranean-summer-linen-capsule-wardrobe.png",
+      "source": "Harper's Bazaar",
+      "title": "How to Style Your Puffer Jacket This Winter",
+      "attribution": "Editorial image via Harper's Bazaar",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.harpersbazaar.com/fashion/trends/a74633287/how-to-style-puffer-jackets/",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/belgian-flax-linen-vs-european-hemp-gsm-breathability.jpg",
+      "source": "Wikimedia Commons",
+      "title": "ClothPack16.jpg",
+      "attribution": "SpaceToast",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ClothPack16.jpg",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/grade-a-mongolian-cashmere-vs-extra-fine-merino-wool.jpg",
+      "source": "Harper's Bazaar",
+      "title": "The Cable-Knit Sweater: A Polo Ralph Lauren Gift That Always Gets It Right",
+      "attribution": "Editorial image via Harper's Bazaar",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.harpersbazaar.com/fashion/a74726846/the-cable-knit-sweater-a-polo-ralph-lauren-gift-that-always-gets-it-right/",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/how-to-style-wide-leg-linen-trousers-petite-tall.jpg",
+      "source": "Harper's Bazaar",
+      "title": "Louisa Jacobson, “Triple Gemini” and Star of <i><em>The Gilded Age</em></i>, on Her Fashion Evolution",
+      "attribution": "Editorial image via Harper's Bazaar",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.harpersbazaar.com/fashion/designers/a74762841/louisa-jacobson-the-good-buy/",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/sandwich-method-minimalist-linen-outfits.jpg",
+      "source": "Who What Wear",
+      "title": "Starting in 2027, Cool Girls Will Wear This Accessory to Make All-Black Outfits More Interesting",
+      "attribution": "Editorial image via Who What Wear",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.whowhatwear.com/fashion/street-style/colorful-sweater-styling",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/warm-terracotta-camel-ecru-tonal-dressing-guide.jpg",
+      "source": "Who What Wear",
+      "title": "I Spent 5 Days at Art Basel Miami, Here's Every Outfit and Beauty Product I Packed",
+      "attribution": "Editorial image via Who What Wear",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.whowhatwear.com/beauty/miami-art-basel-beauty-routine",
       "status": "active"
     }
   ],

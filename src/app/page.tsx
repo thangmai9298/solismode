@@ -44,6 +44,10 @@ export default function HomePage() {
               className="h-full w-full object-cover"
               fetchPriority="high"
             />
+            <div
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/75 via-black/35 to-transparent"
+              aria-hidden="true"
+            />
             <div className="absolute bottom-8 left-6 right-6 text-canvas-white sm:left-10">
               <span className="mb-3 block font-serif text-[28px] leading-none" aria-hidden="true">
                 ◇
@@ -69,6 +73,10 @@ export default function HomePage() {
               width={800}
               height={1200}
               className="h-full w-full object-cover"
+            />
+            <div
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/75 via-black/35 to-transparent"
+              aria-hidden="true"
             />
             <div className="absolute bottom-8 left-6 right-6 text-canvas-white sm:left-10">
               <span className="mb-3 block font-serif text-[28px] leading-none" aria-hidden="true">
