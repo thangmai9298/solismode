@@ -140,6 +140,11 @@ body {
   font-style: normal;
 }
 
+.solis-prose code::before,
+.solis-prose code::after {
+  content: none;
+}
+
 .solis-prose table {
   display: block;
   width: 100%;
@@ -151,6 +156,12 @@ body {
   font-family: var(--font-sans);
   font-size: 15px;
   letter-spacing: 0.02em;
+}
+
+@media (min-width: 640px) {
+  .solis-prose table {
+    display: table;
+  }
 }
 
 .solis-prose thead th {

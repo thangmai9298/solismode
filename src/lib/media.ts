@@ -31,7 +31,8 @@ export function formatPublicMediaCredit(record: MediaAssetRecord): string {
     return `Reference image via ${record.source || cleanAttr}`;
   }
 
-  const titlePrefix = record.title ? `"${record.title}" — ` : "";
+  const cleanTitle = (record.title || "").replace(/\*+/g, "").trim();
+  const titlePrefix = cleanTitle ? `"${cleanTitle}" — ` : "";
   const licenseSuffix = record.license ? ` (${record.license})` : "";
-  return `${titlePrefix}${cleanAttr}${licenseSuffix}`;
+  return `${titlePrefix}${cleanAttr.replace(/\*+/g, "").trim()}${licenseSuffix}`;
 }

@@ -153,6 +153,33 @@ export function buildFaqJsonLd(faq: FaqItem[]) {
   };
 }
 
+export function buildWebPageJsonLd(input: {
+  path: string;
+  title: string;
+  description: string;
+  type?: "WebPage" | "AboutPage";
+}) {
+  const url = absoluteUrl(input.path);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": input.type ?? "WebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: input.title,
+        description: input.description,
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        inLanguage: "en-US",
+      },
+      buildBreadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: input.title, path: input.path },
+      ]),
+    ],
+  };
+}
+
 export function buildProductReviewJsonLd(_article: ArticleSchemaInput) {
   // SolisMode is a pure fashion knowledge & editorial trend blog (no on-site storefront or product sales).
   return null;

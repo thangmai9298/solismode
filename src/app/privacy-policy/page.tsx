@@ -1,5 +1,6 @@
 import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, buildWebPageJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata = buildMetadata({
   title: "Privacy Policy",
@@ -11,6 +12,14 @@ export const metadata = buildMetadata({
 export default function PrivacyPolicyPage() {
   return (
     <div className="mx-auto max-w-3xl px-5 py-14 sm:px-8">
+      <JsonLd
+        data={buildWebPageJsonLd({
+          path: "/privacy-policy",
+          title: "Privacy Policy",
+          description:
+            "SolisMode privacy policy explaining static-first publishing, Pinterest save intent links, and third-party apparel retailer link handling.",
+        })}
+      />
       <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-rust">
         Policies
       </p>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, buildWebPageJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata = buildMetadata({
   title: "About SolisMode",
@@ -12,6 +13,15 @@ export const metadata = buildMetadata({
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-5 py-14 sm:px-8">
+      <JsonLd
+        data={buildWebPageJsonLd({
+          path: "/about",
+          title: `About ${SITE_NAME}`,
+          description:
+            "SolisMode is an independent fashion knowledge blog covering seasonal color trends, style archetypes, fashion history, and natural textile heritage.",
+          type: "AboutPage",
+        })}
+      />
       <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-rust">
         Editorial Philosophy
       </p>
