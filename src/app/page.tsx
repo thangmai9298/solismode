@@ -22,8 +22,8 @@ export default function HomePage() {
     articles.find((a) => a.slug === "sandwich-method-minimalist-linen-outfits") ||
     articles[1];
 
-  const firstPair = articles.slice(0, 4);
-  const secondPair = articles.slice(4, 8);
+  const firstPair = articles.filter((a) => a.silo === "capsules" || a.silo === "brands");
+  const secondPair = articles.filter((a) => a.silo === "styling" || a.silo === "fabrics");
 
   return (
     <>
@@ -97,6 +97,9 @@ export default function HomePage() {
       <section className="w-full bg-canvas-white px-6 py-16 sm:px-10">
         <p className="label-tracked text-ink-black">Editorial Focus</p>
         <div className="mt-6 max-w-[560px]">
+          <h1 className="mb-4 font-serif text-[32px] font-normal leading-[1.18] tracking-[0.01em] text-ink-black sm:text-[40px]">
+            Timeless Style, Color Trends &amp; Natural Textiles
+          </h1>
           <p className="font-serif text-[20px] leading-[1.35] tracking-[0.02em] text-ink-black">
             SolisMode is an independent fashion knowledge blog exploring seasonal
             color trends, timeless style movements, silhouette theory, and
