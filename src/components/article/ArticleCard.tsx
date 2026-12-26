@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ArticleSummary } from "@/lib/content";
-import { SILOS, formatDisplayDate, getFitLabel } from "@/lib/site";
+import { SILOS, formatDisplayDate, getFitLabel, withBasePath } from "@/lib/site";
 
 export function ArticleCard({ article }: { article: ArticleSummary }) {
   const silo = SILOS[article.silo];
@@ -9,7 +9,7 @@ export function ArticleCard({ article }: { article: ArticleSummary }) {
     <article className="group flex flex-col">
       <Link href={article.urlPath} className="block overflow-hidden">
         <img
-          src={article.frontmatter.featuredImage}
+          src={withBasePath(article.frontmatter.featuredImage)}
           alt={article.frontmatter.featuredImageAlt || article.frontmatter.title}
           width={800}
           height={1200}

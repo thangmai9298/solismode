@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getAllArticles } from "@/lib/content";
 import { getAllBoards } from "@/lib/pinterest";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SILO_LIST } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SILO_LIST, withBasePath } from "@/lib/site";
 import { buildMetadata, buildWebsiteJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ArticleCard } from "@/components/article/ArticleCard";
@@ -37,7 +37,7 @@ export default function HomePage() {
             className="group relative block aspect-[2/3] max-h-[82vh] w-full overflow-hidden md:aspect-auto md:min-h-[78vh]"
           >
             <img
-              src={heroLeft.frontmatter.featuredImage}
+              src={withBasePath(heroLeft.frontmatter.featuredImage)}
               alt={heroLeft.frontmatter.featuredImageAlt || heroLeft.frontmatter.title}
               width={800}
               height={1200}
@@ -68,7 +68,7 @@ export default function HomePage() {
             className="group relative block aspect-[2/3] max-h-[82vh] w-full overflow-hidden md:aspect-auto md:min-h-[78vh]"
           >
             <img
-              src={heroRight.frontmatter.featuredImage}
+              src={withBasePath(heroRight.frontmatter.featuredImage)}
               alt={heroRight.frontmatter.featuredImageAlt || heroRight.frontmatter.title}
               width={800}
               height={1200}

@@ -5,6 +5,7 @@ import {
   SILOS,
   formatDisplayDate,
   getFitLabel,
+  withBasePath,
 } from "@/lib/site";
 import {
   buildArticleJsonLd,
@@ -159,7 +160,7 @@ export function ArticleLayout({
 
             <figure className="w-full max-w-[320px]">
               <img
-                src={frontmatter.featuredImage}
+                src={withBasePath(frontmatter.featuredImage)}
                 alt={frontmatter.featuredImageAlt || frontmatter.title}
                 width={800}
                 height={1200}
@@ -235,7 +236,7 @@ export function ArticleLayout({
               {articlePins.map((pin) => (
                 <figure key={pin.id}>
                   <img
-                    src={`/pins/${pin.filename}`}
+                    src={withBasePath(`/pins/${pin.filename}`)}
                     alt={pin.altText}
                     width={1000}
                     height={1500}
