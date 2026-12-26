@@ -65,9 +65,6 @@ const SITE_CONFIG = {
     "apparel",
     "streetwear",
     "textile",
-    "sustainable",
-    "ethical",
-    "basics",
     "color trend",
     "runway",
     "aesthetic",
@@ -100,7 +97,7 @@ const SITE_CONFIG = {
     },
     {
       silo: "capsules",
-      keywords: ["capsule", "wardrobe", "minimalist", "packing", "essentials", "pieces", "seasonal", "closet", "sustainable", "ethical", "parisian", "scandinavian", "aesthetic"],
+      keywords: ["capsule", "wardrobe", "minimalist", "packing", "essentials", "pieces", "seasonal", "closet", "parisian", "scandinavian", "aesthetic"],
       angle: (title) =>
         `Distill "${shortTitle(title)}" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.`,
     },

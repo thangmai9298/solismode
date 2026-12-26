@@ -2,7 +2,7 @@
   "site": "SolisMode",
   "domain": "solismode.com",
   "date": "2026-12-26",
-  "scannedAt": "2026-12-26T11:33:45+07:00",
+  "scannedAt": "2026-12-26T11:39:09+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -41,62 +41,6 @@
     }
   },
   "items": [
-    {
-      "id": "press-d3cba948e66c",
-      "title": "9 Best Table Runners From Sustainable Brands (2027)",
-      "url": "https://www.thegoodtrade.com/features/tablecloths-table-runners/",
-      "source": "direct-rss",
-      "sourceLabel": "The Good Trade",
-      "publishedAt": "2026-12-23T22:48:51.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "The Good Trade · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"9 Best Table Runners From Sustainable Brands (2027) Decorate your dream…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
-      "keywords": [
-        "style",
-        "sustainable",
-        "editorial",
-        "table",
-        "runners"
-      ],
-      "imageUrl": "https://www.thegoodtrade.com/wp-content/uploads/2024/12/geometry-2-scaled.webp",
-      "imageSourceDomain": "thegoodtrade.com",
-      "summary": "Decorate your dream dining space with these tablecloths and runners, all from brands simultaneously focused on sustainability and style. The post 9 Best Table Runners From Sustainable Brands (2027) appeared first on T…"
-    },
-    {
-      "id": "press-783fc4ee4c00",
-      "title": "5 Best Organic Witch Hazel Toners In 2027",
-      "url": "https://www.thegoodtrade.com/features/witch-hazel-toners/",
-      "source": "direct-rss",
-      "sourceLabel": "The Good Trade",
-      "publishedAt": "2026-12-23T22:47:46.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "The Good Trade · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"5 Best Organic Witch Hazel Toners In 2027 Try these organic witch hazel…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
-      "keywords": [
-        "sustainable",
-        "ethical",
-        "editorial",
-        "organic",
-        "witch"
-      ],
-      "imageUrl": "https://www.thegoodtrade.com/wp-content/uploads/2023/09/ursa-major-organic-witch-hazel-edited.jpeg",
-      "imageSourceDomain": "thegoodtrade.com",
-      "summary": "Try these organic witch hazel toners, crafted by sustainable, local, and ethical brands, to cure all your skin woes this season. The post 5 Best Organic Witch Hazel Toners In 2027 appeared first on The Good Trade ."
-    },
     {
       "id": "press-82a991178bec",
       "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
@@ -264,6 +208,62 @@
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/Tb69fNAdz6Fd6vnmYayFT3-1920-80.jpg",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
       "summary": "2027 is the year we leave minimalism behind. While there will always be a time and a place for classic essentials—think white tees and a really good pair of jeans—personality-driven fashion is replacing unassuming neu…"
+    },
+    {
+      "id": "press-3418e44b7ae7",
+      "title": "I Spent 5 Days at Art Basel Miami, Here's Every Outfit and Beauty Product I Packed",
+      "url": "https://www.whowhatwear.com/beauty/miami-art-basel-beauty-routine",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"I Spent 5 Days at Art Basel Miami, Here's Every Outfit and Beauty Produ…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "outfit",
+        "editorial",
+        "spent",
+        "days",
+        "basel"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/8UisfHDW92Trpec52QCeVA-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Five days, a lot of art, and even more outfit changes."
+    },
+    {
+      "id": "press-ae01d2bbca55",
+      "title": "Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So Much Chicer",
+      "url": "https://www.whowhatwear.com/beauty/nails/cranberry-nails-trend",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "outfit",
+        "editorial",
+        "burgundy",
+        "nails",
+        "lovely"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZD3eAgzrBQPyaENS4eBKKQ-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "When it comes to fall/winter-coded nail colors , burgundy is the undisputed crown jewel. The rich, moody wine complements all skin tones, nail lengths, and occasions, and it adds a sophisticated touch to any outfit. B…"
     },
     {
       "id": "gnews-001a06973e28",
@@ -656,32 +656,32 @@
       "summary": "Meet the men behind Podziemski’s breakout Warriors season"
     },
     {
-      "id": "gtrends-us-3e67a6ca2cfa",
-      "title": "are the rams eliminated from the playoffs — The Rams and Commanders face elimination this weekend",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rams-and-commanders-fact-elimination-this-weekend",
+      "id": "gtrends-us-992ddb6ca5e4",
+      "title": "saturday nfl games — CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports",
+      "url": "https://collegefootballplayoff.com/news/2026/12/22/r1-viewership",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T04:10:00.000Z",
+      "publishedAt": "2026-12-26T04:20:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "2000+ searches (US)",
+        "metric": "1000+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "2000+"
+        "approxTraffic": "1000+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"are the rams eliminated from the playoffs The Rams and Commanders face…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"saturday nfl games CFP First Round Scores 10 Million Average Viewers ac…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "rams",
-        "eliminated",
-        "playoffs"
+        "saturday",
+        "games",
+        "first"
       ],
-      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXZ6DUSBwviU-_kXJ_LKfV8Z_rqtH_QCRgT9Rv4V8vb1r1FsC_pTOczaFjbvo",
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdF6BI9dB6_PX9IVofQpLIVc31nIabcGuOEv9i7J3U4D_He7-ntog3w4AfXMA",
       "imageSourceDomain": "encrypted-tbn2.gstatic.com",
-      "summary": "The Rams and Commanders face elimination this weekend"
+      "summary": "CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports"
     }
   ]
 }
