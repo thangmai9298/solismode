@@ -1,0 +1,483 @@
+{
+  "site": "SolisMode",
+  "domain": "solismode.com",
+  "date": "2026-12-26",
+  "scannedAt": "2026-12-26T08:05:39+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "summary": {
+    "total": 18,
+    "bySource": {
+      "reddit": 10,
+      "google-news": 6,
+      "google-trends": 2
+    },
+    "nicheMatches": 16
+  },
+  "sources": {
+    "reddit": {
+      "ok": true,
+      "fetched": 16,
+      "mode": "google-index",
+      "errors": [
+        "r/malefashionadvice: direct(HTTP 403 Blocked for https://www.reddit.com/r/malefashionadvice/top.json?t=day&limit=10&raw_json=1) / index(0 results)"
+      ]
+    },
+    "google-news": {
+      "ok": true,
+      "fetched": 24,
+      "errors": []
+    },
+    "google-trends": {
+      "ok": true,
+      "fetched": 20,
+      "errors": []
+    }
+  },
+  "items": [
+    {
+      "id": "reddit-idx-23abde48a317",
+      "title": "4-season capsule wardrobe",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2hJd0N6NktGTnNHSzI1b001bHhMamtnV2hTVFFBMUVYZ1U2Rlg4bE5yaGQzNXV4WnBQM2JCbmdtQm55dWlKTDcwYXV4SmJkX0xUTVlZT0JwM2xFYkNYTUVKMGxhd0dvRmF0ZS1BMjUzOWpkWUtUX29MUmpwYjdnU2RjNk4wX2pPVVlB?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-24T08:27:52.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/capsulewardrobe",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Adapt \"4-season capsule wardrobe\" into a cohesive 10–14 piece capsule edit mapped to US/UK seasons and fresh 2:3 Pinterest Pin concepts.",
+      "keywords": [
+        "capsule",
+        "wardrobe",
+        "capsulewardrobe",
+        "4-season"
+      ]
+    },
+    {
+      "id": "reddit-idx-26c23535dc55",
+      "title": "Winter travel outfits and shoes",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclNmNmhnaFYzWDdsa2x5VTVHZ3d4bER2bUQ1ZXYxcVk2MXpacUV5WVBNbk12UlJkTVZmZzlLSjZuV1RQS3VGZ0I5QVRET2c3ekpJbHBJZEliUjFDN05KblpFcDNnSHJ4ZmFqOTYwbDJ1ZnhKbm9Na282UTdsTy1rMFRLTUswdDFiOHJSNkZnTWhzbHFhLUZyTFJ3?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2026-12-23T00:13:29.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/femalefashionadvice",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Distill \"Winter travel outfits and shoes\" into a visual silhouette and proportion breakdown designed for timeless everyday wear and Pinterest saves.",
+      "keywords": [
+        "outfits",
+        "femalefashionadvice",
+        "winter",
+        "travel",
+        "shoes"
+      ]
+    },
+    {
+      "id": "gnews-68e46a7ed934",
+      "title": "I Asked a Stylist How to Revive a Dated Wardrobe—He Says These 4 Hacks Instantly Elevate a Look",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLWFlPcG1LcXp0TEVlVFVpcG1JVHpWSWdiTGRzTVgxVjJHeURjY1Z2bnM3RlZET1FBZ0h6MkxVUFNNQ2NQb0lsaDBBc3lRTkd3TUx6M1IwMTRGeUFrWUY0UVdqZlpwN1ZQNWtoUmd3OVVFU1Rz?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · InStyle",
+      "publishedAt": "2026-12-20T12:30:00.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · InStyle",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Adapt \"I Asked a Stylist How to Revive a Dated Wardrobe—He Says These 4 Hacks…\" into a cohesive 10–14 piece capsule edit mapped to US/UK seasons and fresh 2:3 Pinterest Pin concepts.",
+      "keywords": [
+        "wardrobe",
+        "editorial",
+        "asked",
+        "stylist",
+        "revive"
+      ]
+    },
+    {
+      "id": "gnews-cbc06b4bcda7",
+      "title": "Quince’s New Fashion Arrivals Are So Good, I Don’t Need to Shop Anywhere Else—My Top Winter Picks Start at $16",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbnZlTHUyUTZsQUc3TFNRSVhqMF9ENmpDSVpWMFFLRk1SLVk1Vm5rS0lYdy1QSmlJcnVBa1p4UDczOTB3Y0xQd0I3WW5iRXBxb1ZVZVIyOVdxbl93VnVWSjIwbnhERERWN1NZMTMtOVQ2RHFzTWtZMlBzazZPd0U5Z2w3VjAwTDk4b2Y0eHRKMFRFOTAyaGVleTFMUQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Real Simple",
+      "publishedAt": "2026-12-21T23:30:00.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · Real Simple",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "brands",
+      "rewriteAngle": "Turn \"Quince’s New Fashion Arrivals Are So Good, I Don’t Need to Shop Anywher…\" into an honest brand fit report with our runs-small/true/large scale, construction checks, and durability notes.",
+      "keywords": [
+        "quince",
+        "fashion",
+        "editorial",
+        "arrivals",
+        "good"
+      ]
+    },
+    {
+      "id": "gnews-937e327a4135",
+      "title": "Quince’s Most Viral Winter Styles Include Cashmere Sweaters, Stretchy Jeans, and Leather Tote Bags—From $30",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FX0ROUmppdFFJQllzNzBoOVlBdWFOcmdGaTJPYWVMUDhnNjBXWmV0b0xfX3MtUzV1cEZsZ3JHZmF1blIzVHI4S29PWlF4Qzk0aWl6dS15ei1LblBuQ25fYzk5N2NaWVhNR0FHOFZVbjAzelRqMlE?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · InStyle",
+      "publishedAt": "2026-12-21T22:45:00.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · InStyle",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Rewrite \"Quince’s Most Viral Winter Styles Include Cashmere Sweaters, Stretchy J…\" as a natural-fiber guide covering breathability, micron/GSM weight, care longevity, and wash testing.",
+      "keywords": [
+        "cashmere",
+        "quince",
+        "editorial",
+        "most",
+        "viral"
+      ]
+    },
+    {
+      "id": "reddit-idx-015b275c445e",
+      "title": "Wool coat color help",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGZEemN3QlFjaUVnREstRHNJa0d5Q1M5ejJ2ck51Q1ZpMEx3aFpUeEgxYUFlczlnczd4YW85Sk9CYll5ZkJkVVlNbHphU0w4WDhObjBfdWdXTFRzYUFrc2JEeVF0WGVjcnd1N3pnVkx1X0tGbTlFRWVGYUFnMmJnMEV2ZEZQQQ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-18T15:28:48.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/capsulewardrobe",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Rewrite \"Wool coat color help\" as a natural-fiber guide covering breathability, micron/GSM weight, care longevity, and wash testing.",
+      "keywords": [
+        "wool",
+        "coat",
+        "capsulewardrobe",
+        "color",
+        "help"
+      ]
+    },
+    {
+      "id": "reddit-idx-f87a9ce29a11",
+      "title": "I'm THIS close to perfecting my knitwear collection",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNjJ1OUJOUHdKakJkRG1kMnRQajFjRnZ5VXlmZDFjN1VQcV9mejBiQlhMSF9hMDhBSVNGT3pzX3NiN3NSU3BvT0tsbVhNQ1YwbXlqUzluR3o1TzJuelNDSUZfMDZKUXR1M21YS2tMc1VWMzFwVkx3MzRZMVlvbHF2QzZDakZHdTJJUHhCalU3aTZja1FVcnMwQVhMeTlkWDF6c1dVVm1maVBIbk91Ync?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/capsulewardrobe",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Rewrite \"I'm THIS close to perfecting my knitwear collection\" as a natural-fiber guide covering breathability, micron/GSM weight, care longevity, and wash testing.",
+      "keywords": [
+        "knitwear",
+        "capsulewardrobe",
+        "close",
+        "perfecting",
+        "collection"
+      ]
+    },
+    {
+      "id": "reddit-idx-451f390a9daa",
+      "title": "Are there any alternatives to fabric shavers?",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0U5ZGJ4S1gzaHVUNmZxcDBGTXM5UlhHRkllQ3A0MHZSbG1ZOTNTV1Bwbmo4UjZwNUNUbTBiM2FrMnRVYnNONTJMblJlNERLMU9aUUZxZl8zQjc3UVlmNjZKWlQyZF9DLXREWk9DWDI5MWpRaldCLW5FaFNWWTBIaWJkSzlxQThpaUw1anUwOXlvYWQ5WjhpOXNBNjFJRzFtMFVPNVZ4OUI5T00?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2026-12-18T05:31:04.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/femalefashionadvice",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Rewrite \"Are there any alternatives to fabric shavers?\" as a natural-fiber guide covering breathability, micron/GSM weight, care longevity, and wash testing.",
+      "keywords": [
+        "fabric",
+        "femalefashionadvice",
+        "alternatives",
+        "shavers"
+      ]
+    },
+    {
+      "id": "gnews-4949c8bf62f5",
+      "title": "How To Build The Ultimate Minimalist Wardrobe For Men 2026",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uWFU2UUxiSDlscjY0X05jMWtMUEhMRXZFb0E0TUc1OFM3UEEtS1V6QmpzYUV6dTBhMnotQTlwLTVGeTlkaXhRd0ZDdXJBTjhoU3kwN2ZHbVVLb0pmRWVRcHlZSXpXdGt2N1JDaGx3?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · FashionBeans",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "Google News · FashionBeans",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Adapt \"How To Build The Ultimate Minimalist Wardrobe For Men 2026\" into a cohesive 10–14 piece capsule edit mapped to US/UK seasons and fresh 2:3 Pinterest Pin concepts.",
+      "keywords": [
+        "wardrobe",
+        "minimalist",
+        "editorial",
+        "build",
+        "ultimate"
+      ]
+    },
+    {
+      "id": "gnews-e604129c1c11",
+      "title": "If You Want to Dress Like a Minimalist New Yorker, Try These Effortless Staples",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFMxNlhnSTRDYzkxWHJzMlNReVZhRi1HM0hTY2hJN3pFdUpxVGw0Q1A1SE1TVHpreGp4VG4xV1RBRG01X2NPcm9kR3Y1b3N1UG9idmc2LVk5Y3dCLWlDSTc4Y3JoRlhvaXV1UnlBNG4tQVVzdTV5MVp6N2lHZVB3N040ZUF4RktmM0VNUFdHVQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Marie Claire",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "Google News · Marie Claire",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Adapt \"If You Want to Dress Like a Minimalist New Yorker, Try These Effortless…\" into a cohesive 10–14 piece capsule edit mapped to US/UK seasons and fresh 2:3 Pinterest Pin concepts.",
+      "keywords": [
+        "minimalist",
+        "dress",
+        "editorial",
+        "want",
+        "yorker"
+      ]
+    },
+    {
+      "id": "gnews-e9187ea0cf72",
+      "title": "I Bought My Entire Travel Wardrobe at Quince—These Are the 12 Pieces Everyone Keeps Complimenting, From $16",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVF9qM2ppa28zOU1PNWphN1B3VGc4SG5lR2NIb0MxOTBSLV9oVVpvRWtZZUhnX1M1cThSWU5qNFhjdklMUGRQQmRvRWFqSmRNekpaTXVKRVlpMjVRTnlyaWlkYmVDTld5WUg4Qkc4dWxzdHFDeV9kYWRjOEV6WWIyWjBJVF9mdU5tT21aN1Q1ZjM3VEtnTUtVUzNXOG10Yi1XMFlELXlTM2NSSnln?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Travel + Leisure",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "Google News · Travel + Leisure",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "brands",
+      "rewriteAngle": "Turn \"I Bought My Entire Travel Wardrobe at Quince—These Are the 12 Pieces Ev…\" into an honest brand fit report with our runs-small/true/large scale, construction checks, and durability notes.",
+      "keywords": [
+        "wardrobe",
+        "quince",
+        "editorial",
+        "bought",
+        "entire"
+      ]
+    },
+    {
+      "id": "reddit-idx-e93e98bafb63",
+      "title": "Elder Millennial Mom",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmtqaHMxalJEdmstSDhsVEFTOXM1M2ZhdDh0ckJPOWEtQ0dRa1NFdWowWXhZOUZ5bE9Fb1FYeTBhTmd1dlRfX0ROZXlORHlpbFZNSXZCcU5zRy03Z2JhSW5KNlRzdzdXemhtdUZ0eW0wVHgxR25jTW15SEtFNmdwQmZlX1FJZw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-24T22:22:56.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/capsulewardrobe",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"Elder Millennial Mom\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "capsulewardrobe",
+        "elder",
+        "millennial"
+      ]
+    },
+    {
+      "id": "reddit-idx-5ffb49f74efa",
+      "title": "20 days in Seoul (winter edition)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTV0dVlDWGhub1lsYTZkUGQ1MlR2QlpwQXV0eGRUb1lzaklnd291RmdXMjdvTzVCLTR6UWlpa25uRmZzN09aX3lIV3E3N3FIbkpiNHhnRnluUDdlTFg2bTNMZzgyU2NwYUlXaWZESkplN0tMS1R2a0ZTZk1pX3ZlemtZVXNJbDJ6WTJYX2tLaWd1MFJT?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-23T22:11:44.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/capsulewardrobe",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"20 days in Seoul (winter edition)\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "capsulewardrobe",
+        "days",
+        "seoul",
+        "winter",
+        "edition"
+      ]
+    },
+    {
+      "id": "reddit-idx-401e541d620c",
+      "title": "WAYWT - December 23, 2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2NfX3otQzU1QURsQ1lEc0JrVTdOTmhEdXVhbnRCbWxyWW5iVXNEcjJUaEZFUTVwV1JUdVk0S3ZEUl9ObHdBQndyQ044THl3c2d4ZTZSNVd0S1RSR0UyaHNKZXBiVWZ3UzBDTUF3R2NQVnlDVHZ3b2g3UHFHcUdoWGhua1k3bkpqVWdtR3hR?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2026-12-23T08:02:31.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/femalefashionadvice",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"WAYWT - December 23, 2026\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "femalefashionadvice",
+        "waywt",
+        "december",
+        "2026"
+      ]
+    },
+    {
+      "id": "reddit-idx-95fd1c217bf6",
+      "title": "Brand: Nomaniai: Is it safe? Where to find something similar if not?",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjE5bEJjS2xpVEZaSXRZSUJteXlhU2hoSUZXVlIzclJkNzJXdm5FTzBramsxTW45X1FTdkRoTVZJcXVPd3pwVE1zM1c3c1J5MTh6U2t1X3FFSTdaRmpDZTZKWnoxX3pBSEI3M1VZTlVsVGNnTkg4Vml6dXdzblhsMEl2eG9GSFlKR0lfcTFRbkNSNlhaWGpTaFp5MF9tUE5FSG9VemFTX1VtVGc?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ethicalfashion",
+      "publishedAt": "2026-12-23T07:13:47.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/ethicalfashion",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "brands",
+      "rewriteAngle": "Turn \"Brand: Nomaniai: Is it safe? Where to find something similar if not?\" into an honest brand fit report with our runs-small/true/large scale, construction checks, and durability notes.",
+      "keywords": [
+        "ethicalfashion",
+        "brand",
+        "nomaniai",
+        "safe",
+        "find"
+      ]
+    },
+    {
+      "id": "reddit-idx-f948188e09d9",
+      "title": "what winter boots do you actually wear on slushy days and still like?",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1hKbHpZQXd3cjB1U2o4LTE5TFZLZUhZbzcyMWlKU1RRbVpqZzlTaUY1VkYybEhLZlVWd1hXbF9sM0hBbWRJUEM2MlNYVmp3Z0dzajkyelJvUFZEaUxCQlRPWVhpMXRUOVJibU9RUGxCZGM5bk9UbFdpNzl0cE45YmdMdV9OU01JTHZISXAtUl9vWnB6VlI3MW1pbF8xd1BrcTZFUTdNMGs0MkxERmFMaQ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2026-12-19T03:41:07.000Z",
+      "hotScore": 75,
+      "engagement": {
+        "metric": "Trending thread · r/femalefashionadvice",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"what winter boots do you actually wear on slushy days and still like?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "femalefashionadvice",
+        "winter",
+        "boots",
+        "actually",
+        "wear"
+      ]
+    },
+    {
+      "id": "gtrends-us-237564804d5d",
+      "title": "afc west — Kansas City Chiefs can fall out of playoff picture in the AFC",
+      "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/kansas-city-chiefs-can-fall-out-of-playoff-picture-in-the-afc",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-26T00:50:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "1000+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "1000+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Macro fashion pulse: monitor \"afc west Kansas City Chiefs can fall out of playoff picture in the AFC\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "keywords": [
+        "us",
+        "trend",
+        "west",
+        "kansas",
+        "city"
+      ]
+    },
+    {
+      "id": "gtrends-us-53bd94beace9",
+      "title": "terry bradshaw — Week 15 must be the end of Mason Rudolph if the Steelers' struggles continue",
+      "url": "https://stillcurtain.com/week-15-must-be-the-end-of-mason-rudolph-if-the-steelers-struggles-continue-01",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-26T00:50:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "1000+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "1000+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Macro fashion pulse: monitor \"terry bradshaw Week 15 must be the end of Mason Rudolph if the Steelers…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "keywords": [
+        "us",
+        "trend",
+        "terry",
+        "bradshaw",
+        "week"
+      ]
+    }
+  ]
+}

@@ -14,7 +14,9 @@
     "pins:build": "node scripts/generate-pinterest-pins.mjs",
     "audit:pinterest": "node scripts/validate-pinterest-seo.mjs",
     "media:editorial": "node scripts/fetch-editorial-photos.mjs --dry-run",
-    "verify": "npm run validate && npm run audit:pinterest && npm run typecheck && npm run build"
+    "radar:scan": "node scripts/scan-daily-radar.mjs",
+    "radar:check": "node scripts/scan-daily-radar.mjs --dry-run",
+    "verify": "npm run validate && npm run audit:pinterest && npm run radar:check && npm run typecheck && npm run build"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.2.5",

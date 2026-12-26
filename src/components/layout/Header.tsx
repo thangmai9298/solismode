@@ -58,6 +58,9 @@ export function Header() {
             ))}
           </div>
           <div className="mt-8 flex flex-wrap gap-8 font-sans text-[16px] tracking-[0.04em] text-ink-black">
+            <Link href="/radar" onClick={() => setOpen(false)} className="hover:underline">
+              Daily Radar
+            </Link>
             <Link href="/about" onClick={() => setOpen(false)} className="hover:underline">
               About
             </Link>
