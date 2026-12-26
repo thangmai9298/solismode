@@ -7,6 +7,7 @@ import type { RadarItem, RadarSource } from "@/lib/radar";
 
 const SOURCE_TABS: { key: "all" | RadarSource; label: string }[] = [
   { key: "all", label: "All" },
+  { key: "direct-rss", label: "Press" },
   { key: "reddit", label: "Reddit" },
   { key: "google-news", label: "News" },
   { key: "google-trends", label: "Trends" },
@@ -139,6 +140,22 @@ export function RadarFeed({ items }: { items: RadarItem[] }) {
               </div>
 
               <div className="space-y-4">
+                {item.imageUrl && (
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    className="block max-w-md overflow-hidden bg-warm-linen"
+                  >
+                    <img
+                      src={item.imageUrl}
+                      alt={item.title}
+                      loading="lazy"
+                      className="aspect-[16/10] w-full object-cover transition duration-300 hover:opacity-90"
+                    />
+                  </a>
+                )}
+
                 <h2 className="font-serif text-[26px] leading-[1.2] text-ink-black">
                   <a
                     href={item.url}

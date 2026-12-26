@@ -2,18 +2,25 @@
   "site": "SolisMode",
   "domain": "solismode.com",
   "date": "2026-12-26",
-  "scannedAt": "2026-12-26T08:05:39+07:00",
+  "scannedAt": "2026-12-26T09:11:40+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "total": 18,
+    "total": 23,
     "bySource": {
-      "reddit": 10,
-      "google-news": 6,
+      "direct-rss": 8,
+      "reddit": 8,
+      "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 16
+    "nicheMatches": 21,
+    "withImages": 10
   },
   "sources": {
+    "direct-rss": {
+      "ok": true,
+      "fetched": 32,
+      "errors": []
+    },
     "reddit": {
       "ok": true,
       "fetched": 16,
@@ -34,6 +41,230 @@
     }
   },
   "items": [
+    {
+      "id": "press-82a991178bec",
+      "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
+      "url": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
+      "source": "direct-rss",
+      "sourceLabel": "Vogue",
+      "publishedAt": "2026-12-25T11:13:43.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Vogue · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Distill \"Every Outfit Kate Middleton Has Worn on Christmas Day From her burgundy…\" into a visual silhouette and proportion breakdown designed for timeless everyday wear and Pinterest saves.",
+      "keywords": [
+        "outfit",
+        "outfits",
+        "coat",
+        "dress",
+        "editorial"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/658467081b84bf1439e16a32/master/pass/CCHRISTMAS-ECHAN-HOLDER.jpg",
+      "imageSourceDomain": "assets.vogue.com",
+      "summary": "From her burgundy Catherine Walker coat dress to her plaid Miu Miu coat, Kate Middleton, the Princess of Wales, never fails to nail the Christmas Day dress code. See all of Kate Middleton’s Christmas Day outfits to date."
+    },
+    {
+      "id": "press-dcca0573f037",
+      "title": "Starting in 2027, Cool Girls Will Wear This Accessory to Make All-Black Outfits More Interesting",
+      "url": "https://www.whowhatwear.com/fashion/street-style/colorful-sweater-styling",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Adapt \"Starting in 2027, Cool Girls Will Wear This Accessory to Make All-Black…\" into a cohesive 10–14 piece capsule edit mapped to US/UK seasons and fresh 2:3 Pinterest Pin concepts.",
+      "keywords": [
+        "outfits",
+        "fashion",
+        "editorial",
+        "starting",
+        "2027"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Tb69fNAdz6Fd6vnmYayFT3-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "2027 is the year we leave minimalism behind. While there will always be a time and a place for classic essentials—think white tees and a really good pair of jeans—personality-driven fashion is replacing unassuming neu…"
+    },
+    {
+      "id": "press-3418e44b7ae7",
+      "title": "I Spent 5 Days at Art Basel Miami, Here's Every Outfit and Beauty Product I Packed",
+      "url": "https://www.whowhatwear.com/beauty/miami-art-basel-beauty-routine",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Distill \"I Spent 5 Days at Art Basel Miami, Here's Every Outfit and Beauty Produ…\" into a visual silhouette and proportion breakdown designed for timeless everyday wear and Pinterest saves.",
+      "keywords": [
+        "outfit",
+        "editorial",
+        "spent",
+        "days",
+        "basel"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/8UisfHDW92Trpec52QCeVA-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Five days, a lot of art, and even more outfit changes."
+    },
+    {
+      "id": "press-ae01d2bbca55",
+      "title": "Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So Much Chicer",
+      "url": "https://www.whowhatwear.com/beauty/nails/cranberry-nails-trend",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Distill \"Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So…\" into a visual silhouette and proportion breakdown designed for timeless everyday wear and Pinterest saves.",
+      "keywords": [
+        "outfit",
+        "editorial",
+        "burgundy",
+        "nails",
+        "lovely"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZD3eAgzrBQPyaENS4eBKKQ-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "When it comes to fall/winter-coded nail colors , burgundy is the undisputed crown jewel. The rich, moody wine complements all skin tones, nail lengths, and occasions, and it adds a sophisticated touch to any outfit. B…"
+    },
+    {
+      "id": "press-6e48bee47c0b",
+      "title": "5 Ways It Girls Are Making Denim-and-Sweater Outfits Look Revolutionary",
+      "url": "https://www.whowhatwear.com/fashion/outfit-ideas/new-jean-and-sweater-outfit-ideas",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Distill \"5 Ways It Girls Are Making Denim-and-Sweater Outfits Look Revolutionary…\" into a visual silhouette and proportion breakdown designed for timeless everyday wear and Pinterest saves.",
+      "keywords": [
+        "outfits",
+        "sweater",
+        "denim",
+        "editorial",
+        "ways"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/XMa524VF9SncvsbMxHyPnb-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Denim and a sweater is not a new concept, but that doesn't mean it's impossible to make the combination feel fresh and exciting. In fact, the best way to tap into the current trends without looking over-the-top is to…"
+    },
+    {
+      "id": "press-97dae856ce77",
+      "title": "The Boots, Coats, and Sweaters Fashion Girls Are Shopping for 2027",
+      "url": "https://www.whowhatwear.com/fashion/shopping/best-boots-coats-sweaters-2027",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"The Boots, Coats, and Sweaters Fashion Girls Are Shopping for 2027 It's…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "boots",
+        "coats",
+        "sweaters"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/J6qiRRaZGhkkgV4cB878BP-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "It's looking like a seriously stylish new year."
+    },
+    {
+      "id": "press-e89e9ae40eea",
+      "title": "5 Ethical Brands For Jewelry With Emeralds (2027)",
+      "url": "https://www.thegoodtrade.com/features/may-birthstone-emerald-jewelry/",
+      "source": "direct-rss",
+      "sourceLabel": "The Good Trade",
+      "publishedAt": "2026-12-23T22:49:57.000Z",
+      "hotScore": 95,
+      "engagement": {
+        "metric": "The Good Trade · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Adapt \"5 Ethical Brands For Jewelry With Emeralds (2027) The best emerald birt…\" into a cohesive 10–14 piece capsule edit mapped to US/UK seasons and fresh 2:3 Pinterest Pin concepts.",
+      "keywords": [
+        "ethical",
+        "editorial",
+        "brands",
+        "jewelry",
+        "emeralds"
+      ],
+      "imageUrl": "https://www.thegoodtrade.com/wp-content/uploads/2023/05/mejuri-2.jpeg",
+      "imageSourceDomain": "thegoodtrade.com",
+      "summary": "The best emerald birthstone jewelry for May birthdays. The post 5 Ethical Brands For Jewelry With Emeralds (2027) appeared first on The Good Trade ."
+    },
+    {
+      "id": "press-d3cba948e66c",
+      "title": "9 Best Table Runners From Sustainable Brands (2027)",
+      "url": "https://www.thegoodtrade.com/features/tablecloths-table-runners/",
+      "source": "direct-rss",
+      "sourceLabel": "The Good Trade",
+      "publishedAt": "2026-12-23T22:48:51.000Z",
+      "hotScore": 95,
+      "engagement": {
+        "metric": "The Good Trade · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Adapt \"9 Best Table Runners From Sustainable Brands (2027) Decorate your dream…\" into a cohesive 10–14 piece capsule edit mapped to US/UK seasons and fresh 2:3 Pinterest Pin concepts.",
+      "keywords": [
+        "style",
+        "sustainable",
+        "editorial",
+        "table",
+        "runners"
+      ],
+      "imageUrl": "https://www.thegoodtrade.com/wp-content/uploads/2024/12/geometry-2-scaled.webp",
+      "imageSourceDomain": "thegoodtrade.com",
+      "summary": "Decorate your dream dining space with these tablecloths and runners, all from brands simultaneously focused on sustainability and style. The post 9 Best Table Runners From Sustainable Brands (2027) appeared first on T…"
+    },
     {
       "id": "reddit-idx-23abde48a317",
       "title": "4-season capsule wardrobe",
@@ -56,7 +287,10 @@
         "wardrobe",
         "capsulewardrobe",
         "4-season"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-26c23535dc55",
@@ -81,7 +315,10 @@
         "winter",
         "travel",
         "shoes"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-68e46a7ed934",
@@ -106,7 +343,10 @@
         "asked",
         "stylist",
         "revive"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-cbc06b4bcda7",
@@ -131,7 +371,10 @@
         "editorial",
         "arrivals",
         "good"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-937e327a4135",
@@ -156,7 +399,10 @@
         "editorial",
         "most",
         "viral"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-015b275c445e",
@@ -181,7 +427,10 @@
         "capsulewardrobe",
         "color",
         "help"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-f87a9ce29a11",
@@ -206,7 +455,10 @@
         "close",
         "perfecting",
         "collection"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-451f390a9daa",
@@ -230,7 +482,10 @@
         "femalefashionadvice",
         "alternatives",
         "shavers"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-4949c8bf62f5",
@@ -255,7 +510,10 @@
         "editorial",
         "build",
         "ultimate"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-e604129c1c11",
@@ -280,32 +538,10 @@
         "editorial",
         "want",
         "yorker"
-      ]
-    },
-    {
-      "id": "gnews-e9187ea0cf72",
-      "title": "I Bought My Entire Travel Wardrobe at Quince—These Are the 12 Pieces Everyone Keeps Complimenting, From $16",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVF9qM2ppa28zOU1PNWphN1B3VGc4SG5lR2NIb0MxOTBSLV9oVVpvRWtZZUhnX1M1cThSWU5qNFhjdklMUGRQQmRvRWFqSmRNekpaTXVKRVlpMjVRTnlyaWlkYmVDTld5WUg4Qkc4dWxzdHFDeV9kYWRjOEV6WWIyWjBJVF9mdU5tT21aN1Q1ZjM3VEtnTUtVUzNXOG10Yi1XMFlELXlTM2NSSnln?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Travel + Leisure",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "hotScore": 80,
-      "engagement": {
-        "metric": "Google News · Travel + Leisure",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "brands",
-      "rewriteAngle": "Turn \"I Bought My Entire Travel Wardrobe at Quince—These Are the 12 Pieces Ev…\" into an honest brand fit report with our runs-small/true/large scale, construction checks, and durability notes.",
-      "keywords": [
-        "wardrobe",
-        "quince",
-        "editorial",
-        "bought",
-        "entire"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-e93e98bafb63",
@@ -328,7 +564,10 @@
         "capsulewardrobe",
         "elder",
         "millennial"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-5ffb49f74efa",
@@ -353,7 +592,10 @@
         "seoul",
         "winter",
         "edition"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-401e541d620c",
@@ -377,107 +619,66 @@
         "waywt",
         "december",
         "2026"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
-      "id": "reddit-idx-95fd1c217bf6",
-      "title": "Brand: Nomaniai: Is it safe? Where to find something similar if not?",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjE5bEJjS2xpVEZaSXRZSUJteXlhU2hoSUZXVlIzclJkNzJXdm5FTzBramsxTW45X1FTdkRoTVZJcXVPd3pwVE1zM1c3c1J5MTh6U2t1X3FFSTdaRmpDZTZKWnoxX3pBSEI3M1VZTlVsVGNnTkg4Vml6dXdzblhsMEl2eG9GSFlKR0lfcTFRbkNSNlhaWGpTaFp5MF9tUE5FSG9VemFTX1VtVGc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ethicalfashion",
-      "publishedAt": "2026-12-23T07:13:47.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/ethicalfashion",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "brands",
-      "rewriteAngle": "Turn \"Brand: Nomaniai: Is it safe? Where to find something similar if not?\" into an honest brand fit report with our runs-small/true/large scale, construction checks, and durability notes.",
-      "keywords": [
-        "ethicalfashion",
-        "brand",
-        "nomaniai",
-        "safe",
-        "find"
-      ]
-    },
-    {
-      "id": "reddit-idx-f948188e09d9",
-      "title": "what winter boots do you actually wear on slushy days and still like?",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1hKbHpZQXd3cjB1U2o4LTE5TFZLZUhZbzcyMWlKU1RRbVpqZzlTaUY1VkYybEhLZlVWd1hXbF9sM0hBbWRJUEM2MlNYVmp3Z0dzajkyelJvUFZEaUxCQlRPWVhpMXRUOVJibU9RUGxCZGM5bk9UbFdpNzl0cE45YmdMdV9OU01JTHZISXAtUl9vWnB6VlI3MW1pbF8xd1BrcTZFUTdNMGs0MkxERmFMaQ?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/femalefashionadvice",
-      "publishedAt": "2026-12-19T03:41:07.000Z",
-      "hotScore": 75,
-      "engagement": {
-        "metric": "Trending thread · r/femalefashionadvice",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"what winter boots do you actually wear on slushy days and still like?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "femalefashionadvice",
-        "winter",
-        "boots",
-        "actually",
-        "wear"
-      ]
-    },
-    {
-      "id": "gtrends-us-237564804d5d",
-      "title": "afc west — Kansas City Chiefs can fall out of playoff picture in the AFC",
-      "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/kansas-city-chiefs-can-fall-out-of-playoff-picture-in-the-afc",
+      "id": "gtrends-us-834721557d2f",
+      "title": "scarlett johansson — Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury (Exclusive)",
+      "url": "https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T00:50:00.000Z",
+      "publishedAt": "2026-12-26T01:50:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "1000+ searches (US)",
+        "metric": "2000+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "1000+"
+        "approxTraffic": "2000+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"afc west Kansas City Chiefs can fall out of playoff picture in the AFC\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"scarlett johansson Scarlett Johansson Reveals How Her Son’s Home Alone…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "west",
-        "kansas",
-        "city"
-      ]
+        "scarlett",
+        "johansson",
+        "reveals"
+      ],
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROYEnIpzy0zdMw4bbE_RM45_jnigsCMHynYREBJAvlV7zXttxZa8CA5G8vOjM",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury (Exclusive)"
     },
     {
-      "id": "gtrends-us-53bd94beace9",
-      "title": "terry bradshaw — Week 15 must be the end of Mason Rudolph if the Steelers' struggles continue",
-      "url": "https://stillcurtain.com/week-15-must-be-the-end-of-mason-rudolph-if-the-steelers-struggles-continue-01",
+      "id": "gtrends-us-74cc1eeec345",
+      "title": "pamela anderson — Alix Earle References Pamela Anderson With New Wispy Bangs",
+      "url": "https://sg.news.yahoo.com/alix-earle-references-pamela-anderson-153841248.html",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T00:50:00.000Z",
+      "publishedAt": "2026-12-26T01:50:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "1000+ searches (US)",
+        "metric": "200+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "1000+"
+        "approxTraffic": "200+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"terry bradshaw Week 15 must be the end of Mason Rudolph if the Steelers…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"pamela anderson Alix Earle References Pamela Anderson With New Wispy Ba…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "terry",
-        "bradshaw",
-        "week"
-      ]
+        "pamela",
+        "anderson",
+        "alix"
+      ],
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXtAnJiVJci4g-1xEpt9nGQK7TuD3TudeNHVMdWGJplTwBYiTeHzHOrrBo5aM",
+      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
+      "summary": "Alix Earle References Pamela Anderson With New Wispy Bangs"
     }
   ]
 }

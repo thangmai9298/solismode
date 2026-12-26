@@ -36,22 +36,26 @@ export default function RadarPage() {
           </p>
 
           {feed && (
-            <div className="mt-10 grid gap-6 border-t border-ink-black pt-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-10 grid gap-6 border-t border-ink-black pt-6 sm:grid-cols-2 lg:grid-cols-5">
               <div>
                 <p className="font-sans text-[12px] uppercase tracking-[0.04em] text-ink-black">Total Leads</p>
                 <p className="mt-1 font-serif text-[36px] text-ink-black">{feed.summary.total}</p>
+              </div>
+              <div>
+                <p className="font-sans text-[12px] uppercase tracking-[0.04em] text-ink-black">Direct Press</p>
+                <p className="mt-1 font-serif text-[36px] text-ink-black">{feed.summary.bySource["direct-rss"] ?? 0}</p>
+              </div>
+              <div>
+                <p className="font-sans text-[12px] uppercase tracking-[0.04em] text-ink-black">With Images</p>
+                <p className="mt-1 font-serif text-[36px] text-ink-black">{feed.summary.withImages ?? 0}</p>
               </div>
               <div>
                 <p className="font-sans text-[12px] uppercase tracking-[0.04em] text-ink-black">Reddit Viral</p>
                 <p className="mt-1 font-serif text-[36px] text-ink-black">{feed.summary.bySource.reddit}</p>
               </div>
               <div>
-                <p className="font-sans text-[12px] uppercase tracking-[0.04em] text-ink-black">Google News</p>
-                <p className="mt-1 font-serif text-[36px] text-ink-black">{feed.summary.bySource["google-news"]}</p>
-              </div>
-              <div>
-                <p className="font-sans text-[12px] uppercase tracking-[0.04em] text-ink-black">Google Trends</p>
-                <p className="mt-1 font-serif text-[36px] text-ink-black">{feed.summary.bySource["google-trends"]}</p>
+                <p className="font-sans text-[12px] uppercase tracking-[0.04em] text-ink-black">News + Trends</p>
+                <p className="mt-1 font-serif text-[36px] text-ink-black">{feed.summary.bySource["google-news"] + feed.summary.bySource["google-trends"]}</p>
               </div>
             </div>
           )}

@@ -1,6 +1,6 @@
 {
   "site": "SolisMode",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "policy": "Track provenance for every editorial studio photograph and sunlit gallery lookbook plate.",
   "assets": [
     {
@@ -20,10 +20,32 @@
       "license": "Original Studio Asset",
       "sourceUrl": "https://solismode.com/styling/sandwich-method-minimalist-linen-outfits",
       "status": "active"
+    },
+    {
+      "file": "public/images/radar/every-outfit-kate-middleton-has-worn-on-christmas-day.webp",
+      "source": "Vogue",
+      "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
+      "attribution": "Editorial reference image via Vogue (https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks)",
+      "license": "Third-Party Editorial Reference — Review Before Commercial Ad Scaling",
+      "licenseStatus": "editorial-reference-review",
+      "sourceUrl": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
+      "sourceArticleUrl": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
+      "sourceImageUrl": "https://assets.vogue.com/photos/658467081b84bf1439e16a32/master/pass/CCHRISTMAS-ECHAN-HOLDER.jpg",
+      "sourcePublisher": "Vogue",
+      "downloadedAt": "2026-12-26",
+      "status": "active"
     }
   ],
   "recommendedApis": [
-    { "name": "Pexels API", "envVar": "PEXELS_API_KEY", "license": "Pexels License (Free commercial use)" },
-    { "name": "Unsplash API", "envVar": "UNSPLASH_ACCESS_KEY", "license": "Unsplash License (Free commercial use)" }
+    {
+      "name": "Pexels API",
+      "envVar": "PEXELS_API_KEY",
+      "license": "Pexels License (Free commercial use)"
+    },
+    {
+      "name": "Unsplash API",
+      "envVar": "UNSPLASH_ACCESS_KEY",
+      "license": "Unsplash License (Free commercial use)"
+    }
   ]
 }
