@@ -5,7 +5,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "About SolisMode",
   description:
-    "How SolisMode evaluates Belgian flax linen, Grade-A Mongolian cashmere, brand sizing accuracy, and timeless capsule wardrobe proportions for modern dressers.",
+    "SolisMode is an independent fashion knowledge blog covering seasonal color trends, style archetypes, fashion history, and natural textile heritage.",
   path: "/about",
 });
 
@@ -20,26 +20,26 @@ export default function AboutPage() {
       </h1>
       <div className="solis-prose prose prose-stone mt-8">
         <p>
-          <strong>{SITE_NAME}</strong> is an independent fashion and textile
-          journal helping readers in the US, UK, Canada, and Australia build
-          calm, durable wardrobes anchored in natural fibers rather than
-          disposable trend cycles.
+          <strong>{SITE_NAME}</strong> is an independent fashion knowledge and
+          style-trend blog. We explore seasonal color trends, dressing
+          archetypes, fashion history, silhouette theory, and natural textile
+          craft—we do <strong>not</strong> operate a retail storefront on this
+          site.
         </p>
-        <h2>How We Review Fit &amp; Fabric</h2>
+        <h2>What We Study</h2>
         <p>
-          Every capsule edit and brand dossier documents concrete textile data:
-          fabric GSM weave weight, wool and cashmere micron diameters (such as
-          14–15.5 micron Grade-A cashmere vs. 15–18.5 micron extra-fine merino),
-          honest synthetic blend percentages, and clear sizing guidance (
-          <code>Runs Small</code>, <code>True to Size</code>, or{" "}
-          <code>Relaxed / Large</code>).
+          Each essay distills runway shifts, cultural aesthetics, and textile
+          fundamentals: fiber origins, Belgian flax GSM weave weights, cashmere
+          and merino micron counts, tonal layering formulas, and enduring
+          garment proportions.
         </p>
-        <h2>Contact &amp; Transparency</h2>
+        <h2>External References &amp; Transparency</h2>
         <p>
-          Editorial notes and sizing updates may be sent to{" "}
-          <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>. Please review our{" "}
-          <Link href="/affiliate-disclosure">affiliate disclosure</Link> for how
-          reader-supported shop links work.
+          Where relevant, articles link outward to fashion houses, archives, or
+          partner websites so readers can explore further. Editorial notes may
+          be sent to <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>. Please
+          review our <Link href="/affiliate-disclosure">affiliate disclosure</Link>{" "}
+          for how reader-supported referral links work.
         </p>
       </div>
     </div>

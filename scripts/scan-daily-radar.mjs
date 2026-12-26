@@ -18,12 +18,12 @@ const SITE_CONFIG = {
     { name: "Who What Wear", url: "https://www.whowhatwear.com/feeds.xml" },
   ],
   googleNewsQueries: [
-    "capsule wardrobe minimalist fashion",
-    "linen dress OR cashmere sweater brand",
-    "quiet luxury styling timeless fashion",
+    "fashion color trends 2026 OR 2027 runway palette",
+    "fashion aesthetic OR style movement quiet luxury minimalism",
+    "fashion history OR silhouette proportion textile guide",
   ],
   trendsGeos: ["US", "GB"],
-  subreddits: ["capsulewardrobe", "femalefashionadvice", "ethicalfashion", "malefashionadvice"],
+  subreddits: ["fashionhistory", "femalefashionadvice", "capsulewardrobe", "malefashionadvice"],
   nicheKeywords: [
     "capsule",
     "wardrobe",
@@ -68,31 +68,47 @@ const SITE_CONFIG = {
     "sustainable",
     "ethical",
     "basics",
+    "color trend",
+    "runway",
+    "aesthetic",
+    "silhouette",
+    "monochrome",
+    "palette",
+    "fashion history",
+    "parisian",
+    "scandinavian",
+    "menswear",
+    "womenswear",
+    "editorial",
+    "street style",
+    "pantone",
+    "trend",
+    "archive",
   ],
   siloRules: [
     {
       silo: "fabrics",
       keywords: ["linen", "cashmere", "merino", "wool", "silk", "cotton", "fabric", "fabrics", "material", "textile", "gsm", "pilling", "care", "wash", "knitwear"],
       angle: (title) =>
-        `Rewrite "${shortTitle(title)}" as a natural-fiber guide covering breathability, micron/GSM weight, care longevity, and wash testing.`,
+        `Write an educational textile-knowledge essay on "${shortTitle(title)}" explaining fiber origins, drape, seasonal breathability, and craft heritage.`,
     },
     {
       silo: "brands",
-      keywords: ["sezane", "everlane", "quince", "cos", "uniqlo", "aritzia", "brand", "sizing", "fit", "quality", "worth it", "review"],
+      keywords: ["sezane", "everlane", "quince", "cos", "uniqlo", "aritzia", "brand", "sizing", "fit", "quality", "worth it", "review", "fashion history", "archive", "house"],
       angle: (title) =>
-        `Turn "${shortTitle(title)}" into an honest brand fit report with our runs-small/true/large scale, construction checks, and durability notes.`,
+        `Explore "${shortTitle(title)}" as a fashion-culture and design-heritage story analyzing house aesthetics and silhouette codes—no retail storefront pitch.`,
     },
     {
       silo: "capsules",
-      keywords: ["capsule", "wardrobe", "minimalist", "packing", "essentials", "pieces", "seasonal", "closet", "sustainable", "ethical"],
+      keywords: ["capsule", "wardrobe", "minimalist", "packing", "essentials", "pieces", "seasonal", "closet", "sustainable", "ethical", "parisian", "scandinavian", "aesthetic"],
       angle: (title) =>
-        `Adapt "${shortTitle(title)}" into a cohesive 10–14 piece capsule edit mapped to US/UK seasons and fresh 2:3 Pinterest Pin concepts.`,
+        `Distill "${shortTitle(title)}" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.`,
     },
     {
       silo: "styling",
-      keywords: ["outfit", "outfits", "proportion", "proportions", "styling", "trench", "coat", "layering", "quiet luxury", "silhouette", "tailoring", "dress", "blazer"],
+      keywords: ["outfit", "outfits", "proportion", "proportions", "styling", "trench", "coat", "layering", "quiet luxury", "silhouette", "tailoring", "dress", "blazer", "color trend", "runway", "monochrome", "palette", "street style", "pantone", "trend"],
       angle: (title) =>
-        `Distill "${shortTitle(title)}" into a visual silhouette and proportion breakdown designed for timeless everyday wear and Pinterest saves.`,
+        `Turn "${shortTitle(title)}" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.`,
     },
   ],
 };

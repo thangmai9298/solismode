@@ -1,8 +1,8 @@
 export const SITE_NAME = "SolisMode";
 export const SITE_TAGLINE =
-  "Capsule Wardrobes, Brand Fit Reviews & Natural Fabrics";
+  "Fashion Knowledge, Color Trends & Timeless Style Movements";
 export const SITE_DESCRIPTION =
-  "Editorial wardrobe journal specializing in timeless capsule planning, honest brand sizing reviews, tonal styling guides, and Belgian flax linen, cashmere, and merino fabric care.";
+  "Independent fashion and style blog exploring seasonal color trends, dressing philosophies, silhouette proportions, and natural textile heritage.";
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://solismode.com"
 ).replace(/\/+$/, "");
@@ -11,7 +11,7 @@ export const SITE_LOCALE = "en_US";
 export const SITE_EMAIL = "editorial@solismode.com";
 
 export const AFFILIATE_DISCLOSURE_SHORT =
-  "SolisMode is reader-supported. Some shop links inside our capsule edits and fit reviews are affiliate links—we may earn a modest commission at no added cost to you.";
+  "SolisMode is an independent fashion knowledge blog. We do not sell clothing directly; some outbound links to fashion houses or external retailers are referral links that may earn a modest commission at no added cost to you.";
 
 export const AFFILIATE_REL = "sponsored nofollow noopener";
 
@@ -31,42 +31,42 @@ export const SILOS: Record<SiloSlug, SiloDefinition> = {
   capsules: {
     slug: "capsules",
     path: "/capsules",
-    label: "Capsule Wardrobes",
-    shortLabel: "Capsules",
-    eyebrow: "Seasonal Edits",
-    title: "Curated Capsule Wardrobes",
+    label: "Style Archetypes",
+    shortLabel: "Archetypes",
+    eyebrow: "Wardrobe Philosophies",
+    title: "Style Archetypes & Capsule Concepts",
     description:
-      "Streamlined 12-to-15-piece seasonal edits grounded in natural fibers, cohesive warm palettes, and effortless US/UK/CA/AU travel versatility.",
+      "Essays breaking down minimalist dressing philosophies, seasonal color harmonies, and enduring wardrobe archetypes across climates.",
   },
   brands: {
     slug: "brands",
     path: "/brands",
-    label: "Brand Fit Reviews",
-    shortLabel: "Brands",
-    eyebrow: "Sizing Dossiers",
-    title: "Honest Brand Fit & Quality Reviews",
+    label: "Fashion Culture",
+    shortLabel: "Culture",
+    eyebrow: "Houses & Heritage",
+    title: "Fashion Houses, Aesthetics & Style Notes",
     description:
-      "Unfiltered sizing notes, fabric composition checks, and garment-weight evaluations across modern wardrobe labels.",
+      "Editorial profiles of contemporary houses, silhouette heritage, sizing cultures, and the design DNA shaping modern dressing.",
   },
   styling: {
     slug: "styling",
     path: "/styling",
-    label: "Styling & Proportions",
-    shortLabel: "Styling",
-    eyebrow: "Pinterest Lookbooks",
-    title: "Tonal Styling & Proportion Guides",
+    label: "Color & Trends",
+    shortLabel: "Color & Trends",
+    eyebrow: "Trends & Proportions",
+    title: "Seasonal Color Trends & Silhouette Theory",
     description:
-      "Vertical 2:3 outfit pairings, petite-and-tall hemline ratios, and warm neutral color harmonies designed to save and reference.",
+      "Trending color palettes, proportion rules, tonal layering essays, and vertical 2:3 lookbook studies inspired by runway and street style.",
   },
   fabrics: {
     slug: "fabrics",
     path: "/fabrics",
-    label: "Natural Fabrics",
-    shortLabel: "Fabrics",
-    eyebrow: "Textile Archive",
-    title: "Natural Fiber & Care Guides",
+    label: "Textile Knowledge",
+    shortLabel: "Textiles",
+    eyebrow: "Fibers & Craft",
+    title: "Natural Textile & Fabric Knowledge",
     description:
-      "GSM weave weights, cashmere and merino micron counts, pilling science, and garment-care rituals that make natural textiles last decades.",
+      "Textile education covering flax linen weaves, cashmere and merino micron grades, natural drape, fiber history, and longevity care.",
   },
 };
 

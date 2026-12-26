@@ -87,13 +87,14 @@ export default function HomePage() {
 
       {/* 2. Editorial Body Block on Canvas White — Narrow 560px column */}
       <section className="w-full bg-canvas-white px-6 py-16 sm:px-10">
-        <p className="label-tracked text-ink-black">What We Curate</p>
+        <p className="label-tracked text-ink-black">Editorial Focus</p>
         <div className="mt-6 max-w-[560px]">
           <p className="font-serif text-[20px] leading-[1.35] tracking-[0.02em] text-ink-black">
-            SolisMode is a sunlit wardrobe journal built around fewer pieces and
-            verifiable natural fibers. We document Belgian flax linen GSM weights,
-            Grade-A Mongolian cashmere microns, honest sizing dossiers, and tonal
-            2:3 outfit pairings designed to endure seasons rather than trends.
+            SolisMode is an independent fashion knowledge blog exploring seasonal
+            color trends, timeless style movements, silhouette theory, and
+            natural textile heritage. We do not sell clothing here—instead, we
+            document dressing ideas and link outward to trusted cultural and
+            design references.
           </p>
           <Link
             href="/about"
@@ -125,7 +126,7 @@ export default function HomePage() {
       {/* 4. 2-Column Editorial Portfolio Grid — Warm Linen (#eee5da) band, 48px gap */}
       <section className="w-full bg-warm-linen px-6 py-14 sm:px-10">
         <p className="label-tracked mb-8 text-ink-black">
-          Capsules &amp; Brand Dossiers
+          Style Movements &amp; Fashion Culture
         </p>
         <div className="grid gap-x-12 gap-y-12 md:grid-cols-2">
           {firstPair.map((article) => (
@@ -137,7 +138,7 @@ export default function HomePage() {
       {/* 5. 2-Column Editorial Portfolio Grid — Driftwood (#d8d0c5) band */}
       <section className="w-full bg-driftwood px-6 py-14 sm:px-10">
         <p className="label-tracked mb-8 text-ink-black">
-          Proportions &amp; Natural Textiles
+          Color Trends &amp; Textile Knowledge
         </p>
         <div className="grid gap-x-12 gap-y-12 md:grid-cols-2">
           {secondPair.map((article) => (

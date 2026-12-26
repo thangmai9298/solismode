@@ -14,7 +14,7 @@ interface ShopTheLookStripProps {
 }
 
 export function ShopTheLookStrip({
-  title = "Shop the Edit",
+  title = "External Style References",
   items,
 }: ShopTheLookStripProps) {
   return (
@@ -27,7 +27,7 @@ export function ShopTheLookStrip({
           {title}
         </h3>
         <span className="font-sans text-[14px] tracking-[0.04em] text-ink-black">
-          FTC Affiliate Links
+          Curated Off-Site References
         </span>
       </div>
 
@@ -51,10 +51,9 @@ export function ShopTheLookStrip({
                 {item.fabric}
               </p>
             </div>
-            <div className="flex items-center justify-between font-sans text-[15px] tracking-[0.04em]">
-              <span>{item.price}</span>
+            <div className="flex items-center justify-end font-sans text-[13px] tracking-[0.04em]">
               <span className="font-semibold uppercase group-hover:underline">
-                View
+                Explore External Source →
               </span>
             </div>
           </a>
