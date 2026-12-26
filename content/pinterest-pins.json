@@ -444,6 +444,48 @@
       "altText": "Capsule footwear guide pin pairing neutral minimalist flats and loafers with wide-leg European flax linen trousers.",
       "palette": ["#FFFFFF", "#EEE5DA", "#D8D0C5", "#000000"],
       "publishWindow": "May (summer capsule peak)"
+    },
+    {
+      "id": "jp-tailoring-1",
+      "articlePath": "/brands/japanese-minimalist-tailoring-silhouette-heritage",
+      "boardId": "cashmere-linen-brand-reviews",
+      "filename": "japanese-minimalist-tailoring-silhouette-heritage-pin-1.png",
+      "template": "editorial-arch",
+      "title": "Japanese Minimalist Tailoring | Architectural Coat Heritage | Style Guide",
+      "description": "Discover how historic Japanese flat-panel tailoring, negative space (ma), and heavyweight cotton weaves inspired modern minimalist outerwear and monochrome style.",
+      "overlayHeadline": "Japanese Tailoring DNA",
+      "overlaySubhead": "Architectural Silhouette",
+      "altText": "Vertical 2:3 editorial pin illustrating Japanese minimalist tailoring heritage featuring late 18th-century Kaji shozoku outerwear.",
+      "palette": ["#FAF7F2", "#D8D0C5", "#4A453F", "#18181B"],
+      "publishWindow": "August (autumn outerwear planning)"
+    },
+    {
+      "id": "jp-tailoring-2",
+      "articlePath": "/brands/japanese-minimalist-tailoring-silhouette-heritage",
+      "boardId": "quiet-luxury-winter-workwear",
+      "filename": "japanese-minimalist-tailoring-silhouette-heritage-pin-2.png",
+      "template": "lookbook-split",
+      "title": "Unisex Minimalist Proportions | Relaxed Coat Styling | Quiet Wardrobe",
+      "description": "Balance dropped shoulders and straight geometric outerwear with crisp wide-leg or tapered monochrome trousers for timeless quiet minimalist proportions.",
+      "overlayHeadline": "Volume & Negative Space",
+      "overlaySubhead": "Relaxed Coat Balance",
+      "altText": "Lookbook pin breaking down relaxed Japanese outerwear proportions across neutral charcoal, stone, and ecru.",
+      "palette": ["#EEE5DA", "#D8DDC6", "#5E584F", "#18181B"],
+      "publishWindow": "September (fall layering)"
+    },
+    {
+      "id": "jp-tailoring-3",
+      "articlePath": "/brands/japanese-minimalist-tailoring-silhouette-heritage",
+      "boardId": "belgian-linen-hemp-fabrics",
+      "filename": "japanese-minimalist-tailoring-silhouette-heritage-pin-3.png",
+      "template": "textile-card",
+      "title": "Monochrome Workwear Fabrics | Sashiko Cotton & Bast Weaves | Textile Notes",
+      "description": "Study why heavyweight matte twill, indigo-dyed cotton, and natural bast fibers elevate monochrome outfits through tactile surface depth without bold prints.",
+      "overlayHeadline": "Matte Workwear Weaves",
+      "overlaySubhead": "Indigo, Twill & Sashiko",
+      "altText": "Textile knowledge pin summarizing heavyweight Japanese workwear weaves and earth-tone monochrome dye pairings.",
+      "palette": ["#FFFFFF", "#EEE5DA", "#3C4650", "#18181B"],
+      "publishWindow": "October (winter texture edit)"
     }
   ]
 }

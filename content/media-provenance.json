@@ -97,6 +97,15 @@
       "license": "Editorial Reference — Review Before Commercial Ad Scaling",
       "sourceUrl": "https://www.whowhatwear.com/beauty/miami-art-basel-beauty-routine",
       "status": "active"
+    },
+    {
+      "file": "public/images/articles/japanese-minimalist-tailoring-silhouette-heritage.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "Firefighter's Suit (Kaji shōzoku)",
+      "attribution": "Japanese, late 1700s · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/2020.423",
+      "status": "active"
     }
   ],
   "recommendedApis": [

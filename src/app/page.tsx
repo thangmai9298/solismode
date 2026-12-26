@@ -4,7 +4,7 @@ import { getAllBoards } from "@/lib/pinterest";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SILO_LIST, withBasePath } from "@/lib/site";
 import { buildMetadata, buildWebsiteJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { ArticleCard } from "@/components/article/ArticleCard";
+import { EditorialFilterBar } from "@/components/home/EditorialFilterBar";
 
 export const metadata = buildMetadata({
   title: `${SITE_NAME} — ${SITE_TAGLINE}`,
@@ -21,9 +21,6 @@ export default function HomePage() {
   const heroRight =
     articles.find((a) => a.slug === "sandwich-method-minimalist-linen-outfits") ||
     articles[1];
-
-  const firstPair = articles.filter((a) => a.silo === "capsules" || a.silo === "brands");
-  const secondPair = articles.filter((a) => a.silo === "styling" || a.silo === "fabrics");
 
   return (
     <>
@@ -116,47 +113,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. Category Filter Index — Pale Sage (#d8ddc6) full-bleed, printed table of contents */}
-      <section className="w-full bg-pale-sage px-6 py-12 sm:px-10">
-        <div className="flex flex-wrap items-baseline gap-x-8 gap-y-4 font-sans text-[16px] leading-[1.2] tracking-[0.04em] text-ink-black">
-          {SILO_LIST.map((silo) => {
-            const count = articles.filter((a) => a.silo === silo.slug).length;
-            return (
-              <Link
-                key={silo.slug}
-                href={silo.path}
-                className="hover:underline hover:underline-offset-4"
-              >
-                {silo.label} ({count})
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* 4. 2-Column Editorial Portfolio Grid — Warm Linen (#eee5da) band, 48px gap */}
-      <section className="w-full bg-warm-linen px-6 py-14 sm:px-10">
-        <p className="label-tracked mb-8 text-ink-black">
-          Style Movements &amp; Fashion Culture
-        </p>
-        <div className="grid gap-x-12 gap-y-12 md:grid-cols-2">
-          {firstPair.map((article) => (
-            <ArticleCard key={`${article.silo}-${article.slug}`} article={article} />
-          ))}
-        </div>
-      </section>
-
-      {/* 5. 2-Column Editorial Portfolio Grid — Driftwood (#d8d0c5) band */}
-      <section className="w-full bg-driftwood px-6 py-14 sm:px-10">
-        <p className="label-tracked mb-8 text-ink-black">
-          Color Trends &amp; Textile Knowledge
-        </p>
-        <div className="grid gap-x-12 gap-y-12 md:grid-cols-2">
-          {secondPair.map((article) => (
-            <ArticleCard key={`${article.silo}-${article.slug}`} article={article} />
-          ))}
-        </div>
-      </section>
+      {/* 3–5. Minimalist Filter Index + Default Warm Linen / Driftwood Editorial Bands */}
+      <EditorialFilterBar articles={articles} silos={SILO_LIST} />
 
       {/* 6. Olive Stone (#afb371) Pinterest FOUND Boards Index */}
       <section className="w-full bg-olive-stone px-6 py-14 sm:px-10">
