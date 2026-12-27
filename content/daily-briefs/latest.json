@@ -1,8 +1,8 @@
 {
   "site": "SolisMode",
   "domain": "solismode.com",
-  "date": "2026-12-26",
-  "scannedAt": "2026-12-26T11:39:09+07:00",
+  "date": "2026-12-27",
+  "scannedAt": "2026-12-27T13:54:27+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -31,7 +31,7 @@
     },
     "google-news": {
       "ok": true,
-      "fetched": 22,
+      "fetched": 21,
       "errors": []
     },
     "google-trends": {
@@ -42,12 +42,12 @@
   },
   "items": [
     {
-      "id": "press-82a991178bec",
-      "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
-      "url": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
+      "id": "press-06a41d6b0027",
+      "title": "Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspire Your New Year’s Eve Outfit",
+      "url": "https://www.vogue.com/article/street-styles-most-sparkling-looks-to-inspire-your-holiday-dressing",
       "source": "direct-rss",
       "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-25T11:13:43.000Z",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Vogue · Image ready",
@@ -57,25 +57,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Every Outfit Kate Middleton Has Worn on Christmas Day From her burgundy…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Turn \"Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspir…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
         "outfit",
         "outfits",
-        "coat",
-        "dress",
+        "style",
+        "street style",
         "editorial"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/658467081b84bf1439e16a32/master/pass/CCHRISTMAS-ECHAN-HOLDER.jpg",
+      "imageUrl": "https://assets.vogue.com/photos/679ba92f35ce7c93e5511142/master/pass/PARIS%20COUTURE_FW25_Streetstyle_DAY3phil%20oh30.jpg",
       "imageSourceDomain": "assets.vogue.com",
-      "summary": "From her burgundy Catherine Walker coat dress to her plaid Miu Miu coat, Kate Middleton, the Princess of Wales, never fails to nail the Christmas Day dress code. See all of Kate Middleton’s Christmas Day outfits to date."
+      "summary": "How to be the brightest star in the room this NYE? Wear something that glitters."
     },
     {
-      "id": "press-175064252a73",
-      "title": "The Most-Saved Vogue Runway Images of 2026",
-      "url": "https://www.vogue.com/slideshow/the-most-saved-images-of-2026",
+      "id": "press-799328a852f1",
+      "title": "30+ Best After Christmas Sales of 2026 to Shop Right Now",
+      "url": "https://www.vogue.com/article/after-christmas-sales-2026",
       "source": "direct-rss",
       "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Vogue · Image ready",
@@ -85,17 +85,17 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"The Most-Saved Vogue Runway Images of 2026 These were the most-saved im…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Adapt \"30+ Best After Christmas Sales of 2026 to Shop Right Now Looking for th…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "runway",
+        "fashion",
         "editorial",
-        "most-saved",
-        "vogue",
-        "images"
+        "christmas",
+        "sales",
+        "2026"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/69ab25b5e452a143d3a973d5/master/pass/00046-givenchy-fall-2026-ready-to-wear-credit-brand.jpg",
+      "imageUrl": "https://assets.vogue.com/photos/6b294a8b43efbf26d79f7330/master/pass/TOTEME_ECOM_SEASONAL_BAGS_SS26_262-WAL0107-LE0206-136_ROAM_LEATHER_TOTE_GREEN__1925.jpg",
       "imageSourceDomain": "assets.vogue.com",
-      "summary": "These were the most-saved images of 2026 on the Vogue app."
+      "summary": "Looking for the best after Christmas sales? With discounts up to 70% off, we curated the best fashion sales—from Net-a-Porter to Nordstrom, Shopbop, and more."
     },
     {
       "id": "press-da29e30cd9f6",
@@ -126,68 +126,96 @@
       "summary": "Outfit ideas that give this staple a cosmopolitan touch"
     },
     {
-      "id": "press-24e22269e59a",
-      "title": "The Cable-Knit Sweater: A Polo Ralph Lauren Gift That Always Gets It Right",
-      "url": "https://www.harpersbazaar.com/fashion/a74726846/the-cable-knit-sweater-a-polo-ralph-lauren-gift-that-always-gets-it-right/",
-      "source": "direct-rss",
-      "sourceLabel": "Harper's Bazaar",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Harper's Bazaar · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"The Cable-Knit Sweater: A Polo Ralph Lauren Gift That Always Gets It Ri…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "style",
-        "sweater",
-        "editorial",
-        "cable-knit",
-        "polo"
-      ],
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/1615204d-0d67-4627-b01b-a80fb1243cf3.jpg",
-      "imageSourceDomain": "hips.hearstapps.com",
-      "summary": "Some things never go out of style. This is one of them."
-    },
-    {
-      "id": "press-90795a55fe2e",
-      "title": "Louisa Jacobson, “Triple Gemini” and Star of <i><em>The Gilded Age</em></i>, on Her Fashion Evolution",
-      "url": "https://www.harpersbazaar.com/fashion/designers/a74762841/louisa-jacobson-the-good-buy/",
-      "source": "direct-rss",
-      "sourceLabel": "Harper's Bazaar",
-      "publishedAt": "2026-12-23T15:01:20.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Harper's Bazaar · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"Louisa Jacobson, “Triple Gemini” and Star of <i><em>The Gilded Age</em>…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "style",
-        "editorial",
-        "louisa",
-        "jacobson"
-      ],
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/799989d6-19cd-4f87-9490-521870ec6349.jpg",
-      "imageSourceDomain": "hips.hearstapps.com",
-      "summary": "The actor joins Bazaar ’s podcast to discuss her love of leather and how her style and her identity go hand in hand"
-    },
-    {
-      "id": "press-dcca0573f037",
-      "title": "Starting in 2027, Cool Girls Will Wear This Accessory to Make All-Black Outfits More Interesting",
-      "url": "https://www.whowhatwear.com/fashion/street-style/colorful-sweater-styling",
+      "id": "press-fbeb1f1522a5",
+      "title": "The Results Are In: These Are the 12 Best-Selling Fashion Buys of 2026",
+      "url": "https://www.whowhatwear.com/fashion/shopping/best-selling-fashion-items-2026",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "publishedAt": "2026-12-27T06:20:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"The Results Are In: These Are the 12 Best-Selling Fashion Buys of 2026…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "results",
+        "these",
+        "best-selling"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/wNuCYGsgaWWz5Qw3DUGSX3-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "We've run the numbers, dug into the data, and cross-checked the results. It's official: These are the twelve best-selling fashion items of 2026. Here at Who What Wear we don't pluck ideas (and bestsellers) out of nowh…"
+    },
+    {
+      "id": "press-d417d577a902",
+      "title": "These 7 Fashion Colour Combinations Are Setting the Chicest Tone for 2027",
+      "url": "https://www.whowhatwear.com/fashion/trends/fashion-colour-combinations-2027",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-27T06:15:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"These 7 Fashion Colour Combinations Are Setting the Chicest Tone for 20…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "these",
+        "colour",
+        "combinations"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/JQgbnBVxLQ5E23qgidqaXE-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "If last year's trending colour combinations intrigued you, you're in for a visual treat this coming year, too. The fashion colour combinations of 2027 are lively and unique, but impressively well-balanced, and after s…"
+    },
+    {
+      "id": "press-cedc119c6ce6",
+      "title": "The Art of Elevating Drawstring Trousers (Yes, It Is Possible)",
+      "url": "https://www.whowhatwear.com/fashion/outfit-ideas/drawstring-trouser-outfits",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-27T06:10:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"The Art of Elevating Drawstring Trousers (Yes, It Is Possible) These fi…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "outfits",
+        "trousers",
+        "editorial",
+        "elevating",
+        "drawstring"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/hXBC5mVJTw8SEfZmBX7Nn4-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "These five outfits prove it!"
+    },
+    {
+      "id": "press-3e1c8c69e435",
+      "title": "If You're Going to Wear Leggings in 2027, Wear Them Like This, This, and This",
+      "url": "https://www.whowhatwear.com/fashion/outfit-ideas/leggings-outfit-ideas-2027",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-27T06:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -197,157 +225,45 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"Starting in 2027, Cool Girls Will Wear This Accessory to Make All-Black…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "rewriteAngle": "Distill \"If You're Going to Wear Leggings in 2027, Wear Them Like This, This, an…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
       "keywords": [
-        "outfits",
-        "fashion",
+        "wardrobe",
         "editorial",
-        "starting",
-        "2027"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Tb69fNAdz6Fd6vnmYayFT3-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "2027 is the year we leave minimalism behind. While there will always be a time and a place for classic essentials—think white tees and a really good pair of jeans—personality-driven fashion is replacing unassuming neu…"
-    },
-    {
-      "id": "press-3418e44b7ae7",
-      "title": "I Spent 5 Days at Art Basel Miami, Here's Every Outfit and Beauty Product I Packed",
-      "url": "https://www.whowhatwear.com/beauty/miami-art-basel-beauty-routine",
-      "source": "direct-rss",
-      "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Who What Wear · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"I Spent 5 Days at Art Basel Miami, Here's Every Outfit and Beauty Produ…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
-      "keywords": [
-        "outfit",
-        "editorial",
-        "spent",
-        "days",
-        "basel"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/8UisfHDW92Trpec52QCeVA-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Five days, a lot of art, and even more outfit changes."
-    },
-    {
-      "id": "press-ae01d2bbca55",
-      "title": "Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So Much Chicer",
-      "url": "https://www.whowhatwear.com/beauty/nails/cranberry-nails-trend",
-      "source": "direct-rss",
-      "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Who What Wear · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
-      "keywords": [
-        "outfit",
-        "editorial",
-        "burgundy",
-        "nails",
-        "lovely"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZD3eAgzrBQPyaENS4eBKKQ-1920-80.png",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "When it comes to fall/winter-coded nail colors , burgundy is the undisputed crown jewel. The rich, moody wine complements all skin tones, nail lengths, and occasions, and it adds a sophisticated touch to any outfit. B…"
-    },
-    {
-      "id": "gnews-001a06973e28",
-      "title": "These Spring Trends Are Proof That Fashion Is Fun Again",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NXNvalNvUkpIdXd3OEFqQ1QxRHR0Z29EM1E2Zkl3dkEweE9zazVlb2VNS2M5Z01TdXZhRlZGaWN4ckxuZGRUdk16TENfekUzQ3VYOFlNNVM3SEFRZWlqZ3lSdUlwc2FQUTNZdF9MWU5tem9nSFFvOHpn?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · The Zoe Report",
-      "publishedAt": "2026-12-25T13:00:25.000Z",
-      "hotScore": 89,
-      "engagement": {
-        "metric": "Google News · The Zoe Report",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"These Spring Trends Are Proof That Fashion Is Fun Again\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "editorial",
-        "these",
-        "spring",
-        "trends"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-0c60d6d9d45c",
-      "title": "Where Women Wear the Pants. Native women of Montenegro wearing the Baggy Turkish trousers so common in the Balkans. Although they have on a semi Moslem costume, these women are christians which accounts for the lack of a veil. (1920)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnhBTmd1aUNpLUJqTXI2SGg0OVZIcndrOEJka3o4TmsyRkhlNHhMdnpvX3NHdFlPdlpRbWg3QkJXSnlLdEtLR0hsTEdCaENTNnlUT2lWTzJUWmNoc3B2b0hWSVRVcFU0d1cydER2X1R5eHhyNXN4Rjhzekx1dU15aWxiNElWcFllOTgzdmVodGZTSnlITUN3RzZKZTVpZmo2Y3c?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-23T14:59:44.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"Where Women Wear the Pants. Native women of Montenegro wearing the Bagg…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "trousers",
-        "fashionhistory",
-        "women",
+        "going",
         "wear",
-        "pants"
+        "leggings"
       ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/teVwnUroyCgL5TdU9vgcVM-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "The secret to making leggings look chic in 2027 has very little to do with the leggings themselves and almost everything to do with what you wear them with. The casual wardrobe staple is getting the polished treatment…"
     },
     {
-      "id": "reddit-idx-c1dd795c452e",
-      "title": "The Arisaid (a draped garment historically worn in Scotland in the 17th and 18th century (and probably earlier) as part of traditional female Highland dress.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2hXZDI1NU5tVDc2YzJYRGtrX25KM19zZFV1bDBocm1DbUNweWJyOVlxRWJSclRzdXZpSnlPa2pBczR6WTNNOXRPa21lajJJeUJ6WHNCcDRHd3VlV2dkekhvWHphTUV1OHV5OFdfb09POXdnVUMyTUFUanBPWGVpRENjX3M3YUFLVzNGUTJIS0RyTXBKaDU5RHptNjQzdF82NGt5cEljNHl1QmM?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-23T19:31:49.000Z",
-      "hotScore": 88,
+      "id": "press-50c8e5dc14db",
+      "title": "Sienna Miller Knows This Is the Only Boot Style That Works With Tricky Knee-Length Skirts",
+      "url": "https://www.whowhatwear.com/fashion/celebrity-style/sienna-miller-knee-high-boots-knee-skirt-outfits-2026",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-27T06:00:00.000Z",
+      "hotScore": 98,
       "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
+        "metric": "Who What Wear · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"The Arisaid (a draped garment historically worn in Scotland in the 17th…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Adapt \"Sienna Miller Knows This Is the Only Boot Style That Works With Tricky…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "dress",
-        "fashionhistory",
-        "arisaid",
-        "draped",
-        "garment"
+        "style",
+        "editorial",
+        "sienna",
+        "miller",
+        "knows"
       ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/o2qeaqgh8JEo48dkFGHBG7-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "If there’s one skirt length we’re going to be seeing a lot more of in 2027, it’s the \"awkward\" knee-length . If you thought for one moment that it was starting to feel \"samey\", Prada's S/S '27 show comprised of 63 loo…"
     },
     {
       "id": "reddit-idx-23abde48a317",
@@ -371,6 +287,34 @@
         "wardrobe",
         "capsulewardrobe",
         "4-season"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-001a06973e28",
+      "title": "These Spring Trends Are Proof That Fashion Is Fun Again",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NXNvalNvUkpIdXd3OEFqQ1QxRHR0Z29EM1E2Zkl3dkEweE9zazVlb2VNS2M5Z01TdXZhRlZGaWN4ckxuZGRUdk16TENfekUzQ3VYOFlNNVM3SEFRZWlqZ3lSdUlwc2FQUTNZdF9MWU5tem9nSFFvOHpn?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · The Zoe Report",
+      "publishedAt": "2026-12-25T13:00:25.000Z",
+      "hotScore": 86,
+      "engagement": {
+        "metric": "Google News · The Zoe Report",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"These Spring Trends Are Proof That Fashion Is Fun Again\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "these",
+        "spring",
+        "trends"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -427,6 +371,118 @@
         "augusta",
         "auctions",
         "beer"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-c1dd795c452e",
+      "title": "The Arisaid (a draped garment historically worn in Scotland in the 17th and 18th century (and probably earlier) as part of traditional female Highland dress.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2hXZDI1NU5tVDc2YzJYRGtrX25KM19zZFV1bDBocm1DbUNweWJyOVlxRWJSclRzdXZpSnlPa2pBczR6WTNNOXRPa21lajJJeUJ6WHNCcDRHd3VlV2dkekhvWHphTUV1OHV5OFdfb09POXdnVUMyTUFUanBPWGVpRENjX3M3YUFLVzNGUTJIS0RyTXBKaDU5RHptNjQzdF82NGt5cEljNHl1QmM?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-23T19:31:49.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"The Arisaid (a draped garment historically worn in Scotland in the 17th…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "dress",
+        "fashionhistory",
+        "arisaid",
+        "draped",
+        "garment"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-0c60d6d9d45c",
+      "title": "Where Women Wear the Pants. Native women of Montenegro wearing the Baggy Turkish trousers so common in the Balkans. Although they have on a semi Moslem costume, these women are christians which accounts for the lack of a veil. (1920)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnhBTmd1aUNpLUJqTXI2SGg0OVZIcndrOEJka3o4TmsyRkhlNHhMdnpvX3NHdFlPdlpRbWg3QkJXSnlLdEtLR0hsTEdCaENTNnlUT2lWTzJUWmNoc3B2b0hWSVRVcFU0d1cydER2X1R5eHhyNXN4Rjhzekx1dU15aWxiNElWcFllOTgzdmVodGZTSnlITUN3RzZKZTVpZmo2Y3c?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-23T14:59:44.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"Where Women Wear the Pants. Native women of Montenegro wearing the Bagg…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "trousers",
+        "fashionhistory",
+        "women",
+        "wear",
+        "pants"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-20d8090e68e2",
+      "title": "Man's wool felt bicorne hat with silk ribbon cockade, French, c. 1790.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU1Z5RndXb0FqeWd1VWZFV3UtaTFqdTlDLWsxRGtrNExrWkNuTmtscElkX3JqcURhdjNGaW1uRmpKZFlqd3J4R2RFWk5pcXNGendvVW82MV80WU9uZnAzMEV5Z0xsMThaVk9Ncm1yWXo0MmpSbWdDWmtKSDF4LWpvVzlNeVR2Mk92SG9MMWpZeDJkWGhlV0x2OEtrdDFUWmdoS3BV?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-23T02:54:34.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"Man's wool felt bicorne hat with silk ribbon cockade, French, c. 1790.\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
+      "keywords": [
+        "wool",
+        "silk",
+        "fashionhistory",
+        "felt",
+        "bicorne"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-f242c1627653",
+      "title": "Evening dress of dark red silk faille with black beaded appliques, the bodice with broad cummerbund-like waistband to front which narrows to the back, Chantilly lace overlay; the matching skirt with black bead appliques and deep lace flounce to hem, c. 1900",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMEU1Wi1oaEFiOHN2cWdvaUE5MmZNaXZNeUplWV9RUnp0d0I2VmE1MF9wSEZLQmRtcHlaSkxCN00ybnVZbElxQ2stOFhuWlItc2dONmFZZVV0N0xWWklCdDNsTXQ0Zm1nWlZhcklNOUEwT0hTdDhoeExGdXBfWDRRTWJfZ2gwRldUNVYtLXBCWU1fTzRxY0lsblNMMmRNT2dydEFKZUcyX25MZw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-23T14:30:12.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"Evening dress of dark red silk faille with black beaded appliques, the…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
+      "keywords": [
+        "silk",
+        "dress",
+        "fashionhistory",
+        "evening",
+        "dark"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -517,61 +573,6 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-451f390a9daa",
-      "title": "Are there any alternatives to fabric shavers?",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0U5ZGJ4S1gzaHVUNmZxcDBGTXM5UlhHRkllQ3A0MHZSbG1ZOTNTV1Bwbmo4UjZwNUNUbTBiM2FrMnRVYnNONTJMblJlNERLMU9aUUZxZl8zQjc3UVlmNjZKWlQyZF9DLXREWk9DWDI5MWpRaldCLW5FaFNWWTBIaWJkSzlxQThpaUw1anUwOXlvYWQ5WjhpOXNBNjFJRzFtMFVPNVZ4OUI5T00?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/femalefashionadvice",
-      "publishedAt": "2026-12-18T05:31:04.000Z",
-      "hotScore": 82,
-      "engagement": {
-        "metric": "Trending thread · r/femalefashionadvice",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "fabrics",
-      "rewriteAngle": "Write an educational textile-knowledge essay on \"Are there any alternatives to fabric shavers?\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
-      "keywords": [
-        "fabric",
-        "femalefashionadvice",
-        "alternatives",
-        "shavers"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-015b275c445e",
-      "title": "Wool coat color help",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGZEemN3QlFjaUVnREstRHNJa0d5Q1M5ejJ2ck51Q1ZpMEx3aFpUeEgxYUFlczlnczd4YW85Sk9CYll5ZkJkVVlNbHphU0w4WDhObjBfdWdXTFRzYUFrc2JEeVF0WGVjcnd1N3pnVkx1X0tGbTlFRWVGYUFnMmJnMEV2ZEZQQQ?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/capsulewardrobe",
-      "publishedAt": "2026-12-18T15:28:48.000Z",
-      "hotScore": 82,
-      "engagement": {
-        "metric": "Trending thread · r/capsulewardrobe",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "fabrics",
-      "rewriteAngle": "Write an educational textile-knowledge essay on \"Wool coat color help\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
-      "keywords": [
-        "wool",
-        "coat",
-        "capsulewardrobe",
-        "color",
-        "help"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
       "id": "reddit-idx-f87a9ce29a11",
       "title": "I'm THIS close to perfecting my knitwear collection",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNjJ1OUJOUHdKakJkRG1kMnRQajFjRnZ5VXlmZDFjN1VQcV9mejBiQlhMSF9hMDhBSVNGT3pzX3NiN3NSU3BvT0tsbVhNQ1YwbXlqUzluR3o1TzJuelNDSUZfMDZKUXR1M21YS2tMc1VWMzFwVkx3MzRZMVlvbHF2QzZDakZHdTJJUHhCalU3aTZja1FVcnMwQVhMeTlkWDF6c1dVVm1maVBIbk91Ync?oc=5",
@@ -605,7 +606,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjVKd1VRV0NXQzhsNGRuT1J4RkNJdTRzWUhiMkt0VnZ2U0lTOGhfVWt4MXhKMDR2Wmp5TUJMS0NGaWp0Q1lVVzdZb09LOHNwN2lLbTRmdUJFZlUxQjlXdDRuYVNZSmJsWlNlWUMyRm1vT1R5Q1hRZ2swZ21hOUpjNG43NTRKMjdNcWUwWndfOXZyYU9OX2hCRndzeWQ5dw?oc=5",
       "source": "google-news",
       "sourceLabel": "Google News · Harper's BAZAAR",
-      "publishedAt": "2026-12-18T18:59:21.000Z",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
       "hotScore": 80,
       "engagement": {
         "metric": "Google News · Harper's BAZAAR",
@@ -628,60 +629,60 @@
       "summary": null
     },
     {
-      "id": "gtrends-us-eca4d4905eed",
-      "title": "yaxel lendeborg — Meet the men behind Podziemski’s breakout Warriors season",
-      "url": "https://www.mercurynews.com/2026/12/20/brandin-podziemski-warriors-breakout-john-justin-van-lieu-curry/",
+      "id": "gtrends-us-2ee092e90dd8",
+      "title": "snl tonight host — Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details",
+      "url": "https://www.imdb.com/news/ni66168627/?ref_=nm_nwr_1",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T04:20:00.000Z",
+      "publishedAt": "2026-12-27T06:40:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "1000+ searches (US)",
+        "metric": "200+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "1000+"
+        "approxTraffic": "200+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"yaxel lendeborg Meet the men behind Podziemski’s breakout Warriors seas…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"snl tonight host Is SNL New Tonight? (December 26, 2026)? Host, Musical…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "yaxel",
-        "lendeborg",
-        "meet"
+        "tonight",
+        "host",
+        "december"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzb0sZjFQ58NolVoKaw-XRWI1p1yogdAYlDcg5V2IetTJM7qX_BY7uFHaLQbI",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWsKZGWo4GxeriYuV2FXABIpS6ID0mfunLVYLkq5q0SOVQN4E7eNXlbfTIdLk",
       "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Meet the men behind Podziemski’s breakout Warriors season"
+      "summary": "Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details"
     },
     {
-      "id": "gtrends-us-992ddb6ca5e4",
-      "title": "saturday nfl games — CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports",
-      "url": "https://collegefootballplayoff.com/news/2026/12/22/r1-viewership",
+      "id": "gtrends-us-52e33c1a5b2b",
+      "title": "california lottery — Lottery ticket worth $25 million sold in California",
+      "url": "https://www.ktvu.com/news/25-million-lottery-ticket-california",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T04:20:00.000Z",
+      "publishedAt": "2026-12-27T06:40:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "1000+ searches (US)",
+        "metric": "100+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "1000+"
+        "approxTraffic": "100+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"saturday nfl games CFP First Round Scores 10 Million Average Viewers ac…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"california lottery Lottery ticket worth $25 million sold in California\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "saturday",
-        "games",
-        "first"
+        "california",
+        "lottery",
+        "ticket"
       ],
-      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdF6BI9dB6_PX9IVofQpLIVc31nIabcGuOEv9i7J3U4D_He7-ntog3w4AfXMA",
-      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
-      "summary": "CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports"
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaxhyJ4UonQVEf2vdwNRiJ-v0jL1-KMVbje2dRD4s00cSoD7HfNSIoofF2f2g",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "Lottery ticket worth $25 million sold in California"
     }
   ]
 }
