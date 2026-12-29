@@ -1,8 +1,8 @@
 {
   "site": "SolisMode",
   "domain": "solismode.com",
-  "date": "2026-12-28",
-  "scannedAt": "2026-12-28T14:50:52+07:00",
+  "date": "2026-12-29",
+  "scannedAt": "2026-12-29T14:56:06+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 21,
+    "nicheMatches": 22,
     "withImages": 10
   },
   "sources": {
@@ -23,9 +23,10 @@
     },
     "reddit": {
       "ok": true,
-      "fetched": 18,
+      "fetched": 12,
       "mode": "google-index",
       "errors": [
+        "r/femalefashionadvice: direct(HTTP 403 Blocked for https://www.reddit.com/r/femalefashionadvice/top.json?t=day&limit=10&raw_json=1) / index(HTTP 429 Too Many Requests for https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Ffemalefashionadvice%20when%3A14d&hl=en-US&gl=US&ceid=US:en)",
         "r/malefashionadvice: direct(HTTP 403 Blocked for https://www.reddit.com/r/malefashionadvice/top.json?t=day&limit=10&raw_json=1) / index(0 results)"
       ]
     },
@@ -42,12 +43,68 @@
   },
   "items": [
     {
-      "id": "press-651eed27654c",
-      "title": "When French Girls Are Bored of Jeans, They Turn to These 6 Chic Alts",
-      "url": "https://www.whowhatwear.com/fashion/denim/french-girl-anti-jeans-trends-2027",
+      "id": "press-52412822933a",
+      "title": "How to Style a Puffer Jacket This Winter—8 Outfit Ideas to Re-create",
+      "url": "https://www.vogue.com/article/puffer-coat-outfit-ideas",
+      "source": "direct-rss",
+      "sourceLabel": "Vogue",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Vogue · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"How to Style a Puffer Jacket This Winter—8 Outfit Ideas to Re-create Pu…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "outfit",
+        "style",
+        "editorial",
+        "puffer",
+        "jacket"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b23f05d77d328f60f511bed/master/pass/121726_puffercoatstryp.jpg",
+      "imageSourceDomain": "assets.vogue.com",
+      "summary": "Puffer up! Take notes on how to wear the puffer jacket this season with eight Vogue-approved outfit ideas plus our favorite styles to shop this season."
+    },
+    {
+      "id": "press-fa45c156df04",
+      "title": "Forget Playing It Safe—the Best Winter Outfits Start With Leopard Print",
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74714438/how-to-style-leopard-coats/",
+      "source": "direct-rss",
+      "sourceLabel": "Harper's Bazaar",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Harper's Bazaar · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"Forget Playing It Safe—the Best Winter Outfits Start With Leopard Print…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "outfits",
+        "editorial",
+        "forget",
+        "playing",
+        "safe"
+      ],
+      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/f9b50d5d-9dfe-4617-afdf-bf59a30f10bf.jpg",
+      "imageSourceDomain": "hips.hearstapps.com",
+      "summary": "Consider this your invitation to get wilder with your outerwear"
+    },
+    {
+      "id": "press-5de212dc5804",
+      "title": "7 French Shoe Brands Parisians Legitimately Wear",
+      "url": "https://www.whowhatwear.com/fashion/shoes/best-french-shoe-brands",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-28T06:15:00.000Z",
+      "publishedAt": "2026-12-29T06:15:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -57,25 +114,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"When French Girls Are Bored of Jeans, They Turn to These 6 Chic Alts Ha…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Turn \"7 French Shoe Brands Parisians Legitimately Wear When it comes to the m…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "style",
-        "denim",
+        "outfits",
+        "fashion",
         "editorial",
         "french",
-        "girls"
+        "shoe"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/xHDCAM8kf7WAX4wQSMyjvJ-1920-80.jpg",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/SXoWsffrwnQYizzt3gwxNH-1920-80.png",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Hands up,. who has an overly dependent relationship with their jeans ? Both of mine have gone flying into the air. But while our favourite denim has plenty of plus points—easy to style, incredibly comfortable and the…"
+      "summary": "When it comes to the most fashionable places, France no doubt holds a position at the top. Not only is the French fashion set well-versed in putting together exceptional outfits, but French fashion brands are notewort…"
     },
     {
-      "id": "press-08130834556e",
-      "title": "Fashion Insiders Are Already Wearing What Will Be 2027's Chicest Shoes",
-      "url": "https://www.whowhatwear.com/fashion/shoes/viral-designer-shoes-2027",
+      "id": "press-fe863d929263",
+      "title": "Any Proper Jewelry Box in 2027 Requires This Timeless Item",
+      "url": "https://www.whowhatwear.com/fashion/jewelry/long-pearl-necklace-trend-2027",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "publishedAt": "2026-12-29T06:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -85,25 +142,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"Fashion Insiders Are Already Wearing What Will Be 2027's Chicest Shoes…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Adapt \"Any Proper Jewelry Box in 2027 Requires This Timeless Item The fashion…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
         "fashion",
         "editorial",
-        "insiders",
-        "already",
-        "wearing"
+        "proper",
+        "jewelry",
+        "2027"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/LNjNvsLbzJTTbUJkqyPDL9-1920-80.png",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/mCyh5s8nTnAAfdWHKTtD3M-1920-80.png",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Get in—let's go shopping."
+      "summary": "The fashion crowd has spoken."
     },
     {
-      "id": "press-7227ca570775",
-      "title": "Cooler Than a V-Neck, Sexier Than a Cardigan—This Buzzy Sweater Trend Will Be Everywhere in 2027",
-      "url": "https://www.whowhatwear.com/fashion/celebrity-style/zip-up-cardigan-trend-elsa-hosk",
+      "id": "press-80a999a6d349",
+      "title": "These Are the Freshest Pairs of Levi's Jeans Fashion People Will Wear in 2027",
+      "url": "https://www.whowhatwear.com/fashion/shopping/best-levis-jeans-winter-2027",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-27T23:53:35.000Z",
+      "publishedAt": "2026-12-28T22:22:41.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -113,45 +170,17 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Cooler Than a V-Neck, Sexier Than a Cardigan—This Buzzy Sweater Trend W…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Adapt \"These Are the Freshest Pairs of Levi's Jeans Fashion People Will Wear i…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "sweater",
-        "trend",
-        "editorial",
-        "cooler",
-        "v-neck"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/TptuRHNwmLW926dAYcsGcG-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Elsa Hosk just demo'd it."
-    },
-    {
-      "id": "press-f7ed1670b026",
-      "title": "From Paris to New York: Every Good Capsule Wardrobe Includes This Timeless Skirt Style",
-      "url": "https://www.whowhatwear.com/fashion/skirts/best-column-skirts",
-      "source": "direct-rss",
-      "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-27T21:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Who What Wear · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"From Paris to New York: Every Good Capsule Wardrobe Includes This Timel…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
-      "keywords": [
-        "capsule",
-        "wardrobe",
         "fashion",
-        "style",
-        "trend"
+        "editorial",
+        "these",
+        "freshest",
+        "pairs"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/QDgMBxs8U5EaE7pA7yeGvY-1920-80.jpg",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/MdmzumuuVKhPeRiKoAECea-1920-80.jpg",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "It's official: the skirt is the hot new trend. While skirts aren't anything new, the light in which the fashion world views them is. Thanks to the Prada spring/summer 202 7 show, the skirt has become the entire premis…"
+      "summary": "It girls from Oslo to NYC agree."
     },
     {
       "id": "press-da29e30cd9f6",
@@ -238,40 +267,12 @@
       "summary": "The actor joins Bazaar ’s podcast to discuss her love of leather and how her style and her identity go hand in hand"
     },
     {
-      "id": "press-d3cba948e66c",
-      "title": "9 Best Table Runners From Sustainable Brands (2027)",
-      "url": "https://www.thegoodtrade.com/features/tablecloths-table-runners/",
-      "source": "direct-rss",
-      "sourceLabel": "The Good Trade",
-      "publishedAt": "2026-12-23T22:48:51.000Z",
-      "hotScore": 92,
-      "engagement": {
-        "metric": "The Good Trade · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"9 Best Table Runners From Sustainable Brands (2027) Decorate your dream…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "style",
-        "editorial",
-        "table",
-        "runners",
-        "sustainable"
-      ],
-      "imageUrl": "https://www.thegoodtrade.com/wp-content/uploads/2024/12/geometry-2-scaled.webp",
-      "imageSourceDomain": "thegoodtrade.com",
-      "summary": "Decorate your dream dining space with these tablecloths and runners, all from brands simultaneously focused on sustainability and style. The post 9 Best Table Runners From Sustainable Brands (2027) appeared first on T…"
-    },
-    {
-      "id": "reddit-idx-2a781b7dad9d",
-      "title": "Cotton under clothes actually does keep your body much cooler in hot and humid weather.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHIzZGRCaEJLeU05cjJqYmJZNzVnQ0tNNS1aSW9oS0JpUWNXWHZ0a015M2g1SmptMVJfYUcxV0Q1Tm1aUlA1SVR5QWthd21NT29YcTB4VnhXcUtwQXAyVFdDQTd1OGt4OV9TVHlwb3BlSmp1UDE3Z0E4WGJNQjdwak10SlB0RWxnQ1pJcmJrWVBfNnlxSmYwYUpCeUZXTVpLNVZOd2YycDB2YWM?oc=5",
+      "id": "reddit-idx-51ec2c5a76be",
+      "title": "2 different uniforms for air hostes. Not sure of the airlines but the two show very different routes as far as fashion was concerned. Late 1960s early 1970s. Kodachrome slides",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlJsYzFxN2hEd2p4Xzluakk5Tzk1c1M3d1dkRWtqcHVIdG9QaEJVSTRYRW9PZzFxX1Z1UHRmcHdGWjZfYmQ3Y2QzbHZGOGQyTU8tU05UdWtsWVY2aS00Q1ZOR1lpaHNRaFVONHVZS2tOUy1rNUwtUjdfN1p4YnBoLXhnV19BcExremdKZFBQbmcwODhEdURzR0hFWm9jV0tTWm40ZDJvUUE?oc=5",
       "source": "reddit",
       "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-28T02:53:25.000Z",
+      "publishedAt": "2026-12-28T21:01:14.000Z",
       "hotScore": 91,
       "engagement": {
         "metric": "Trending thread · r/fashionhistory",
@@ -280,14 +281,69 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "fabrics",
-      "rewriteAngle": "Write an educational textile-knowledge essay on \"Cotton under clothes actually does keep your body much cooler in hot an…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"2 different uniforms for air hostes. Not sure of the airlines but the t…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "cotton",
+        "fashion",
         "fashionhistory",
-        "under",
-        "clothes",
-        "actually"
+        "different",
+        "uniforms",
+        "hostes"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-1e6d1b0b5b21",
+      "title": "The Changing Pace of Fashion",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTldoZGZUZnRjZjcwY2xvS3JJdkFyRlZ4VFJwREtscUhMTmVIRHJIVU5wYWlxNjduVDhpb29hZnZHM1dGaVU1Mk9EQTBmOWdObkdBTlREdmpGNlRXRDhUM3V4Zjl0VENFUVNfQm5FS0ktcjVLTTBQbw?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · LUXUO",
+      "publishedAt": "2026-12-29T07:09:37.000Z",
+      "hotScore": 89,
+      "engagement": {
+        "metric": "Google News · LUXUO",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"The Changing Pace of Fashion\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "changing",
+        "pace"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-42bc64013569",
+      "title": "The fashion forecast for 2027 is anything but predictable",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFNfVF9DdXhuUlRpSm5udks4Q0IteHVwQTBLUU1VdG5zVHNVWXFueTlyM3NzemJhb2x5RE9aTDdwcG5wUU1WYjl5QUUtWjBxU1RRXzBqUk5LRjktTFRBZGNDd1lPdTlMeWJDOFR0SjZwNEUweGcyZHZEM0N6VG9XZ0E3VHc?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Luxebook India",
+      "publishedAt": "2026-12-29T05:51:12.000Z",
+      "hotScore": 89,
+      "engagement": {
+        "metric": "Google News · Luxebook India",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"The fashion forecast for 2027 is anything but predictable\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "forecast",
+        "2027",
+        "anything"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -300,7 +356,7 @@
       "source": "google-news",
       "sourceLabel": "Google News · https://lookonline.com/",
       "publishedAt": "2026-12-27T18:49:48.000Z",
-      "hotScore": 89,
+      "hotScore": 86,
       "engagement": {
         "metric": "Google News · https://lookonline.com/",
         "upvotes": null,
@@ -316,62 +372,6 @@
         "poetics",
         "everyday",
         "2027"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-001a06973e28",
-      "title": "These Spring Trends Are Proof That Fashion Is Fun Again",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NXNvalNvUkpIdXd3OEFqQ1QxRHR0Z29EM1E2Zkl3dkEweE9zazVlb2VNS2M5Z01TdXZhRlZGaWN4ckxuZGRUdk16TENfekUzQ3VYOFlNNVM3SEFRZWlqZ3lSdUlwc2FQUTNZdF9MWU5tem9nSFFvOHpn?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · The Zoe Report",
-      "publishedAt": "2026-12-25T13:00:25.000Z",
-      "hotScore": 86,
-      "engagement": {
-        "metric": "Google News · The Zoe Report",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"These Spring Trends Are Proof That Fashion Is Fun Again\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "editorial",
-        "these",
-        "spring",
-        "trends"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-96e883244a6b",
-      "title": "Augusta Auctions - BEER COUTURE CELERY SILK GOWN, PARIS, c. 1902",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazJoNVlldzlISVBiRHE4bXRyM0F2eUl1by16NzY3RkNxLXdmbjROZERxamxLcWUxSmhUNURMUmlLX2hGOVlOOWlsdW9BWkhTOEpyeHVlalhnTkRtTWxZa0lRcWZ6eDUzamcyTkJEUUpfOGJEUlF0NzNlSVFaWlU5TFlLbjc1RGJ0RjhCMzRSN1RCQ1FtQzVoeUhqYzRkVEJqbWRNTmhUSQ?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-21T18:37:51.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "fabrics",
-      "rewriteAngle": "Write an educational textile-knowledge essay on \"Augusta Auctions - BEER COUTURE CELERY SILK GOWN, PARIS, c. 1902\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
-      "keywords": [
-        "silk",
-        "fashionhistory",
-        "augusta",
-        "auctions",
-        "beer"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -406,12 +406,12 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-0c60d6d9d45c",
-      "title": "Where Women Wear the Pants. Native women of Montenegro wearing the Baggy Turkish trousers so common in the Balkans. Although they have on a semi Moslem costume, these women are christians which accounts for the lack of a veil. (1920)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnhBTmd1aUNpLUJqTXI2SGg0OVZIcndrOEJka3o4TmsyRkhlNHhMdnpvX3NHdFlPdlpRbWg3QkJXSnlLdEtLR0hsTEdCaENTNnlUT2lWTzJUWmNoc3B2b0hWSVRVcFU0d1cydER2X1R5eHhyNXN4Rjhzekx1dU15aWxiNElWcFllOTgzdmVodGZTSnlITUN3RzZKZTVpZmo2Y3c?oc=5",
+      "id": "reddit-idx-8d926d80bd7f",
+      "title": "The perfect Christmas dinner dress (1824–26)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMjYwUzk2TjZKeGlRYmlTOG1OSnREYUVqdmxaeFpLUXM4UlBGcmp2QXd5b0lKUENLZTg2aU4wU0hvNnZxUWhQX1FSeVd4WERtMWlqdHcyZzFXTDFnckc2VGR3Sm9wcjRFYXJTSkxFaEY1M0dxU05jSGkyeHVZUGhlWUplUWtwbmVvN3BFR3hQVlZDWXA4RE03Sk5QSFVaRDVV?oc=5",
       "source": "reddit",
       "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-23T14:59:44.000Z",
+      "publishedAt": "2026-12-24T23:28:11.000Z",
       "hotScore": 85,
       "engagement": {
         "metric": "Trending thread · r/fashionhistory",
@@ -421,53 +421,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"Where Women Wear the Pants. Native women of Montenegro wearing the Bagg…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Turn \"The perfect Christmas dinner dress (1824–26)\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "trousers",
+        "dress",
         "fashionhistory",
-        "women",
-        "wear",
-        "pants"
+        "perfect",
+        "christmas",
+        "dinner"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-26c23535dc55",
-      "title": "Winter travel outfits and shoes",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclNmNmhnaFYzWDdsa2x5VTVHZ3d4bER2bUQ1ZXYxcVk2MXpacUV5WVBNbk12UlJkTVZmZzlLSjZuV1RQS3VGZ0I5QVRET2c3ekpJbHBJZEliUjFDN05KblpFcDNnSHJ4ZmFqOTYwbDJ1ZnhKbm9Na282UTdsTy1rMFRLTUswdDFiOHJSNkZnTWhzbHFhLUZyTFJ3?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/femalefashionadvice",
-      "publishedAt": "2026-12-23T00:13:29.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/femalefashionadvice",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Winter travel outfits and shoes\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
-      "keywords": [
-        "outfits",
-        "femalefashionadvice",
-        "winter",
-        "travel",
-        "shoes"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-23abde48a317",
-      "title": "4-season capsule wardrobe",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2hJd0N6NktGTnNHSzI1b001bHhMamtnV2hTVFFBMUVYZ1U2Rlg4bE5yaGQzNXV4WnBQM2JCbmdtQm55dWlKTDcwYXV4SmJkX0xUTVlZT0JwM2xFYkNYTUVKMGxhd0dvRmF0ZS1BMjUzOWpkWUtUX29MUmpwYjdnU2RjNk4wX2pPVVlB?oc=5",
+      "id": "reddit-idx-59b91868d52f",
+      "title": "Capsule leisure - quick outfits for low motivation days",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0J3LWlQcWV5RXhIWXY4aEVINzBadVJMLTBFcVpXdG9xXzZuNlRZd1Y1dEhkdllpOS1mMUVmMmFNNkpLbTQ4UWZYMlBNVzhMQlN2Ni1tRzZMampRTGtpdGRETnkyMnBEZGpVckhiU241VnQycnJsbVphb1ZTcW5xV0ZVR0YzdFRTZ203Z2tFT2JKbkEtaW1HUGpYaUNlTjBmem13OTVBMGRDSEE?oc=5",
       "source": "reddit",
       "sourceLabel": "r/capsulewardrobe",
-      "publishedAt": "2026-12-24T08:27:52.000Z",
+      "publishedAt": "2026-12-24T15:16:01.000Z",
       "hotScore": 85,
       "engagement": {
         "metric": "Trending thread · r/capsulewardrobe",
@@ -477,40 +449,41 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"4-season capsule wardrobe\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "rewriteAngle": "Distill \"Capsule leisure - quick outfits for low motivation days\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
       "keywords": [
         "capsule",
-        "wardrobe",
+        "outfits",
         "capsulewardrobe",
-        "4-season"
+        "leisure",
+        "quick"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gnews-c4f6f287a777",
-      "title": "10 Fashion Trends Celebrity Stylists Say Will Define 2027",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FVjBmUFNncWdKREJqUFE2RFlQNEpUblZGekg4WmFfT21QWkxXUXgzUjJuLXVLOVE3ckpkcnZ5anZaZXJyTWtUMjd6XzdkaVRnX0hxdS1JbHB3aks2eDNaR0ItdUN0aVFMdFhJ?oc=5",
+      "id": "gnews-001a06973e28",
+      "title": "These Spring Trends Are Proof That Fashion Is Fun Again",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NXNvalNvUkpIdXd3OEFqQ1QxRHR0Z29EM1E2Zkl3dkEweE9zazVlb2VNS2M5Z01TdXZhRlZGaWN4ckxuZGRUdk16TENfekUzQ3VYOFlNNVM3SEFRZWlqZ3lSdUlwc2FQUTNZdF9MWU5tem9nSFFvOHpn?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · Elite Traveler",
-      "publishedAt": "2026-12-22T06:04:11.000Z",
+      "sourceLabel": "Google News · The Zoe Report",
+      "publishedAt": "2026-12-25T13:00:25.000Z",
       "hotScore": 83,
       "engagement": {
-        "metric": "Google News · Elite Traveler",
+        "metric": "Google News · The Zoe Report",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"10 Fashion Trends Celebrity Stylists Say Will Define 2027\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Adapt \"These Spring Trends Are Proof That Fashion Is Fun Again\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
         "fashion",
         "editorial",
-        "trends",
-        "celebrity",
-        "stylists"
+        "these",
+        "spring",
+        "trends"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -545,28 +518,28 @@
       "summary": null
     },
     {
-      "id": "gnews-1c805fa6c96b",
-      "title": "5 party bag trends you'll see everywhere this winter, for the easiest way to nail day-to-night style",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdTVGcmJUeWp0cGx6Rkg2Ymoybmg4RFpMbHEwbGVGbDFsOWpWVFl3eXNQUjNXZlJJVHJCcmdpSDM0eWwwdjhidUhWNC1hX0FZaDhjS0JOZWoxNTlVNFJDeTM1aEhrR1V3eElIa0tzODhpWnZRcWRWRjltZGlTYzhDUDdrUQ?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Cosmopolitan",
-      "publishedAt": "2026-12-24T08:02:44.000Z",
-      "hotScore": 83,
+      "id": "reddit-idx-96e883244a6b",
+      "title": "Augusta Auctions - BEER COUTURE CELERY SILK GOWN, PARIS, c. 1902",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazJoNVlldzlISVBiRHE4bXRyM0F2eUl1by16NzY3RkNxLXdmbjROZERxamxLcWUxSmhUNURMUmlLX2hGOVlOOWlsdW9BWkhTOEpyeHVlalhnTkRtTWxZa0lRcWZ6eDUzamcyTkJEUUpfOGJEUlF0NzNlSVFaWlU5TFlLbjc1RGJ0RjhCMzRSN1RCQ1FtQzVoeUhqYzRkVEJqbWRNTmhUSQ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-21T18:37:51.000Z",
+      "hotScore": 82,
       "engagement": {
-        "metric": "Google News · Cosmopolitan",
+        "metric": "Trending thread · r/fashionhistory",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"5 party bag trends you'll see everywhere this winter, for the easiest w…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"Augusta Auctions - BEER COUTURE CELERY SILK GOWN, PARIS, c. 1902\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
       "keywords": [
-        "style",
-        "editorial",
-        "party",
-        "trends",
-        "everywhere"
+        "silk",
+        "fashionhistory",
+        "augusta",
+        "auctions",
+        "beer"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -601,68 +574,91 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-267b588cc2c8",
-      "title": "What outerwear are folks wearing with thick inner layers?",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdHdJTHBxUUdTMHRLc1ctQ3BjcGEzcGhTcW1kZ0JQOWpndHZMYzlaTEEzZjhoeV8wS1hkRDJQTDZRTllaYUNtRGZ6M3Q5RGRyYkxzRF9CcHVISlB5YnRnMkhON0pfMTE3NkwtOVF6bHliVzJpWW9jZm1aWGlITTA1bVpmM1VhSl9LSzlCTC1fa2ROU1E0UTJYdWNuS21SRTNsTkFvcEk5X2RmNHFZZnY3U3pn?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/femalefashionadvice",
-      "publishedAt": "2026-12-27T21:02:04.000Z",
-      "hotScore": 81,
+      "id": "gtrends-gb-f615bc3eb62b",
+      "title": "television — Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (GB)",
+      "publishedAt": "2026-12-29T07:40:00.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Trending thread · r/femalefashionadvice",
+        "metric": "100+ searches (GB)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "100+"
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"television Millions of UK televisions may stop working in 2038 owing to…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "style",
+        "gb",
+        "trend",
+        "television",
+        "millions"
+      ],
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4rcMeDdhzLFCJcWcUa_K7kuVUD1uAH43fQqdCnnmB0AmUV-xnFm-Pq6G3Uig",
+      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
+      "summary": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug"
+    },
+    {
+      "id": "reddit-idx-0d0a7c546fab",
+      "title": "When was this taken?",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1hEZHRzMjQ2RWstRjdIZENsZnpPVl9ZRS1uTmwxLVJ6WWg2NVBrejlxcHJjaG9FVVFhY0hoa3NBUWJWa3R3cXBxOHJQMWlBbUJobkY3eXR2VUZxd3R2UnpvZDJDN1ExaExhZnk0N0p5a0lXcHI4dk1OSVlGUzVBN0xfZw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-27T02:28:14.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"What outerwear are folks wearing with thick inner layers?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Adapt \"When was this taken?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "femalefashionadvice",
-        "outerwear",
-        "folks",
-        "wearing",
-        "thick"
+        "fashionhistory",
+        "taken"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gtrends-us-e1e5f5c0bb88",
-      "title": "us attacks cuba — US launches strike on Cuba, Trump says",
-      "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-28T07:20:00.000Z",
-      "hotScore": 67,
+      "id": "reddit-idx-e87dedcea506",
+      "title": "Are these worth it?",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEdsZkg0Q05EN2pDZFF0cW9BWEVLN2VSZmJycnVZNTlyNjRpUllheGRTaURRRXNfV1h1WHlmR0JySGhrR1NpLWVkbjV2OVZIdmJjelZmNnE4b21DSXA3cUZfOWNDZXRnM2VEenVpQUYyb1dnTEdOR052SnVIQ2FDMTYycw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-27T02:51:13.000Z",
+      "hotScore": 78,
       "engagement": {
-        "metric": "20000+ searches (US)",
+        "metric": "Trending thread · r/capsulewardrobe",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "20000+"
+        "approxTraffic": null
       },
-      "relevance": "macro-trend",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"us attacks cuba US launches strike on Cuba, Trump says\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "relevance": "niche-match",
+      "suggestedSilo": "brands",
+      "rewriteAngle": "Explore \"Are these worth it?\" as a fashion-culture and design-heritage story analyzing house aesthetics and silhouette codes—no retail storefront pitch.",
       "keywords": [
-        "us",
-        "trend",
-        "attacks",
-        "cuba",
-        "launches"
+        "capsulewardrobe",
+        "these",
+        "worth"
       ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg",
-      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "US launches strike on Cuba, Trump says"
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
-      "id": "gtrends-us-466ce444b1a6",
-      "title": "guy ritchie — ‘Goodfellas’ Meets Guy Ritchie in HBO Max’s 2-Part Crime Thriller",
-      "url": "https://collider.com/city-of-god-the-fight-rages-on-hbo-max-crime-thriller-goodfellas-meets-guy-ritchie/",
+      "id": "gtrends-us-3fe2fb734138",
+      "title": "mark ruffalo — Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-28T07:30:00.000Z",
+      "publishedAt": "2026-12-29T07:40:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "100+ searches (US)",
@@ -672,17 +668,17 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"guy ritchie ‘Goodfellas’ Meets Guy Ritchie in HBO Max’s 2-Part Crime Th…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"mark ruffalo Novelist William Kennedy, who made Albany his muse, dies a…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "ritchie",
-        "goodfellas",
-        "meets"
+        "mark",
+        "ruffalo",
+        "novelist"
       ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeOyGNVk0ifgfHx8cVJU4B5vXXOa1EfARXa1zks0gBI45rmSdBCecrAwXjXu4",
-      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "‘Goodfellas’ Meets Guy Ritchie in HBO Max’s 2-Part Crime Thriller"
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w",
+      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
+      "summary": "Novelist William Kennedy, who made Albany his muse, dies at 98"
     }
   ]
 }
