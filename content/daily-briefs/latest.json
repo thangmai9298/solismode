@@ -1,8 +1,8 @@
 {
   "site": "SolisMode",
   "domain": "solismode.com",
-  "date": "2026-12-29",
-  "scannedAt": "2026-12-29T14:56:06+07:00",
+  "date": "2026-12-30",
+  "scannedAt": "2026-12-30T14:42:23+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 22,
+    "nicheMatches": 21,
     "withImages": 10
   },
   "sources": {
@@ -23,10 +23,9 @@
     },
     "reddit": {
       "ok": true,
-      "fetched": 12,
+      "fetched": 18,
       "mode": "google-index",
       "errors": [
-        "r/femalefashionadvice: direct(HTTP 403 Blocked for https://www.reddit.com/r/femalefashionadvice/top.json?t=day&limit=10&raw_json=1) / index(HTTP 429 Too Many Requests for https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Ffemalefashionadvice%20when%3A14d&hl=en-US&gl=US&ceid=US:en)",
         "r/malefashionadvice: direct(HTTP 403 Blocked for https://www.reddit.com/r/malefashionadvice/top.json?t=day&limit=10&raw_json=1) / index(0 results)"
       ]
     },
@@ -43,12 +42,40 @@
   },
   "items": [
     {
-      "id": "press-52412822933a",
-      "title": "How to Style a Puffer Jacket This Winter—8 Outfit Ideas to Re-create",
-      "url": "https://www.vogue.com/article/puffer-coat-outfit-ideas",
+      "id": "press-f3ed70f4aaf5",
+      "title": "This Year’s Five Smallest Styling Tricks With the Biggest Impact",
+      "url": "https://www.vogue.com/article/this-years-five-smallest-styling-tricks-with-the-biggest-impact",
       "source": "direct-rss",
       "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Vogue · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"This Year’s Five Smallest Styling Tricks With the Biggest Impact New ye…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "keywords": [
+        "wardrobe",
+        "styling",
+        "editorial",
+        "year",
+        "five"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b219c5aac8f1e97f664776a/master/pass/Alex_Collage%20(1).jpg",
+      "imageSourceDomain": "assets.vogue.com",
+      "summary": "New year, new you? Don't scrap the closet completely—sometimes all your wardrobe needs is a subtle styling trick. Check out our favorite trends we hope to take into 2027."
+    },
+    {
+      "id": "press-ef47ec4cfd08",
+      "title": "5 Wedding Dress Trends We Spotted on Vogue Brides in 2026",
+      "url": "https://www.vogue.com/article/top-wedding-dress-trends-vogue-brides-2026",
+      "source": "direct-rss",
+      "sourceLabel": "Vogue",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Vogue · Image ready",
@@ -58,25 +85,53 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"How to Style a Puffer Jacket This Winter—8 Outfit Ideas to Re-create Pu…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Turn \"5 Wedding Dress Trends We Spotted on Vogue Brides in 2026 Planning a we…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "outfit",
-        "style",
+        "dress",
         "editorial",
-        "puffer",
-        "jacket"
+        "wedding",
+        "trends",
+        "spotted"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b23f05d77d328f60f511bed/master/pass/121726_puffercoatstryp.jpg",
+      "imageUrl": "https://assets.vogue.com/photos/6b33af7ebaaf1229e4b05af9/master/pass/AllisonSimu-VogueFinal-046%20(1).jpg",
       "imageSourceDomain": "assets.vogue.com",
-      "summary": "Puffer up! Take notes on how to wear the puffer jacket this season with eight Vogue-approved outfit ideas plus our favorite styles to shop this season."
+      "summary": "Planning a wedding? Look to Vogue brides for inspiration: From re-imagined minis to classic ballgowns, these are the 2026 wedding dress trends worth bookmarking for your own day."
     },
     {
-      "id": "press-fa45c156df04",
-      "title": "Forget Playing It Safe—the Best Winter Outfits Start With Leopard Print",
-      "url": "https://www.harpersbazaar.com/fashion/trends/a74714438/how-to-style-leopard-coats/",
+      "id": "press-410c3024e2e4",
+      "title": "The 7 Holy Grail Vintage Pieces The Vogue Editors Are Hunting For in 2027",
+      "url": "https://www.vogue.com/article/seven-holy-grail-vintage-items-for-2027",
+      "source": "direct-rss",
+      "sourceLabel": "Vogue",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Vogue · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"The 7 Holy Grail Vintage Pieces The Vogue Editors Are Hunting For in 20…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "holy",
+        "grail",
+        "vintage"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b240571a3d3ed12ba1bf4eb/master/pass/GettyImages-104429140.jpg",
+      "imageSourceDomain": "assets.vogue.com",
+      "summary": "Seven staffers reveal the second-hand fashion they’re coveting for the new year, from Phoebe Philo-era Céline to Prada skirts."
+    },
+    {
+      "id": "press-1953919b1a1c",
+      "title": "7 Ways to Style Your Hiking Boots This Winter",
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74718044/how-to-style-hiking-boots-winter-outfits/",
       "source": "direct-rss",
       "sourceLabel": "Harper's Bazaar",
-      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "publishedAt": "2026-12-29T16:52:15.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Harper's Bazaar · Image ready",
@@ -86,25 +141,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Forget Playing It Safe—the Best Winter Outfits Start With Leopard Print…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Adapt \"7 Ways to Style Your Hiking Boots This Winter The pragmatic footwear ge…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "outfits",
+        "fashion",
+        "style",
         "editorial",
-        "forget",
-        "playing",
-        "safe"
+        "ways",
+        "hiking"
       ],
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/f9b50d5d-9dfe-4617-afdf-bf59a30f10bf.jpg",
+      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/609fb358-cbea-4a1e-92e0-cfbcff28d907.jpg",
       "imageSourceDomain": "hips.hearstapps.com",
-      "summary": "Consider this your invitation to get wilder with your outerwear"
+      "summary": "The pragmatic footwear gets a fashion touch"
     },
     {
-      "id": "press-5de212dc5804",
-      "title": "7 French Shoe Brands Parisians Legitimately Wear",
-      "url": "https://www.whowhatwear.com/fashion/shoes/best-french-shoe-brands",
+      "id": "press-3dc9bfd7005a",
+      "title": "If You’re Still Wearing Brown With Cream, You Need to See This Colour Combination",
+      "url": "https://www.whowhatwear.com/fashion/red-brown-fashion-colour-combination-2027",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-29T06:15:00.000Z",
+      "publishedAt": "2026-12-30T06:10:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -113,26 +168,82 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"7 French Shoe Brands Parisians Legitimately Wear When it comes to the m…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"If You’re Still Wearing Brown With Cream, You Need to See This Colour C…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
       "keywords": [
+        "wardrobe",
+        "editorial",
+        "still",
+        "wearing",
+        "brown"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/dLVpxFubYftrmvCY2BnhWf-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "There are few things I enjoy more than discovering a new colour combination that makes me look at the contents of my wardrobe a little differently. After all, one of the easiest ways to breathe new life into the cloth…"
+    },
+    {
+      "id": "press-ca51704a5a3d",
+      "title": "How It Girls—Yes, You, Kendall Jenner—Will Wear Field Jackets in 2027",
+      "url": "https://www.whowhatwear.com/fashion/outerwear/field-jacket-outfits-2027",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-30T06:05:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"How It Girls—Yes, You, Kendall Jenner—Will Wear Field Jackets in 2027 I…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "keywords": [
+        "wardrobe",
+        "fashion",
+        "style",
+        "menswear",
+        "trend"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/3CcnXWcvRWUB2SZa5FcFsA-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "If there’s one outerwear trend I’m carrying into 2027, it’s the field jacket. With fashion’s ongoing affinity for menswear-inspired dressing and practical wardrobe staples, the utilitarian style feels particularly rel…"
+    },
+    {
+      "id": "press-e9c8ccd11174",
+      "title": "Is This the Most Elegant Outfit Ever? 6 Outfits That Make a Strong Case",
+      "url": "https://www.whowhatwear.com/fashion/outfit-ideas/button-down-shirt-column-skirt-outfit",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"Is This the Most Elegant Outfit Ever? 6 Outfits That Make a Strong Case…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "keywords": [
+        "wardrobe",
+        "outfit",
         "outfits",
-        "fashion",
         "editorial",
-        "french",
-        "shoe"
+        "most"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/SXoWsffrwnQYizzt3gwxNH-1920-80.png",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/gxbtzryDMWJ9o8rbQ68sy5-1920-80.png",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "When it comes to the most fashionable places, France no doubt holds a position at the top. Not only is the French fashion set well-versed in putting together exceptional outfits, but French fashion brands are notewort…"
+      "summary": "Two wardrobe staples, one seriously elegant outfit."
     },
     {
-      "id": "press-fe863d929263",
-      "title": "Any Proper Jewelry Box in 2027 Requires This Timeless Item",
-      "url": "https://www.whowhatwear.com/fashion/jewelry/long-pearl-necklace-trend-2027",
+      "id": "press-bd3e107dc700",
+      "title": "If You Love Elsa Hosk's Style, These Are the 31 Things to Buy in 2027",
+      "url": "https://www.whowhatwear.com/fashion/shopping/elsa-hosk-inspired-shopping-list-2027",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-29T06:00:00.000Z",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -141,139 +252,27 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"Any Proper Jewelry Box in 2027 Requires This Timeless Item The fashion…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "editorial",
-        "proper",
-        "jewelry",
-        "2027"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/mCyh5s8nTnAAfdWHKTtD3M-1920-80.png",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "The fashion crowd has spoken."
-    },
-    {
-      "id": "press-80a999a6d349",
-      "title": "These Are the Freshest Pairs of Levi's Jeans Fashion People Will Wear in 2027",
-      "url": "https://www.whowhatwear.com/fashion/shopping/best-levis-jeans-winter-2027",
-      "source": "direct-rss",
-      "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-28T22:22:41.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Who What Wear · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"These Are the Freshest Pairs of Levi's Jeans Fashion People Will Wear i…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "editorial",
-        "these",
-        "freshest",
-        "pairs"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/MdmzumuuVKhPeRiKoAECea-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "It girls from Oslo to NYC agree."
-    },
-    {
-      "id": "press-da29e30cd9f6",
-      "title": "How to Style Your Puffer Jacket This Winter",
-      "url": "https://www.harpersbazaar.com/fashion/trends/a74633287/how-to-style-puffer-jackets/",
-      "source": "direct-rss",
-      "sourceLabel": "Harper's Bazaar",
-      "publishedAt": "2026-12-24T13:00:00.000Z",
-      "hotScore": 95,
-      "engagement": {
-        "metric": "Harper's Bazaar · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"How to Style Your Puffer Jacket This Winter Outfit ideas that give this…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "suggestedSilo": "brands",
+      "rewriteAngle": "Explore \"If You Love Elsa Hosk's Style, These Are the 31 Things to Buy in 2027 I…\" as a fashion-culture and design-heritage story analyzing house aesthetics and silhouette codes—no retail storefront pitch.",
       "keywords": [
         "outfit",
         "style",
+        "styling",
         "editorial",
-        "puffer",
-        "jacket"
+        "love"
       ],
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/hbz-puffer-styling-lead-6920c52140f73.png",
-      "imageSourceDomain": "hips.hearstapps.com",
-      "summary": "Outfit ideas that give this staple a cosmopolitan touch"
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/kmkvf9VUYVDnPN9uCNkMWa-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "If there’s anyone whose outfit dumps have me scrolling through every slide, it’s Elsa Hosk. Whether the model is styling pieces from her namesake brand, Helsa, sharing a vacation roundup, or having a one-look street s…"
     },
     {
-      "id": "press-24e22269e59a",
-      "title": "The Cable-Knit Sweater: A Polo Ralph Lauren Gift That Always Gets It Right",
-      "url": "https://www.harpersbazaar.com/fashion/a74726846/the-cable-knit-sweater-a-polo-ralph-lauren-gift-that-always-gets-it-right/",
-      "source": "direct-rss",
-      "sourceLabel": "Harper's Bazaar",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "hotScore": 95,
-      "engagement": {
-        "metric": "Harper's Bazaar · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"The Cable-Knit Sweater: A Polo Ralph Lauren Gift That Always Gets It Ri…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "style",
-        "sweater",
-        "editorial",
-        "cable-knit",
-        "polo"
-      ],
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/1615204d-0d67-4627-b01b-a80fb1243cf3.jpg",
-      "imageSourceDomain": "hips.hearstapps.com",
-      "summary": "Some things never go out of style. This is one of them."
-    },
-    {
-      "id": "press-90795a55fe2e",
-      "title": "Louisa Jacobson, “Triple Gemini” and Star of <i><em>The Gilded Age</em></i>, on Her Fashion Evolution",
-      "url": "https://www.harpersbazaar.com/fashion/designers/a74762841/louisa-jacobson-the-good-buy/",
-      "source": "direct-rss",
-      "sourceLabel": "Harper's Bazaar",
-      "publishedAt": "2026-12-23T15:01:20.000Z",
-      "hotScore": 95,
-      "engagement": {
-        "metric": "Harper's Bazaar · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"Louisa Jacobson, “Triple Gemini” and Star of <i><em>The Gilded Age</em>…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "style",
-        "editorial",
-        "louisa",
-        "jacobson"
-      ],
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/799989d6-19cd-4f87-9490-521870ec6349.jpg",
-      "imageSourceDomain": "hips.hearstapps.com",
-      "summary": "The actor joins Bazaar ’s podcast to discuss her love of leather and how her style and her identity go hand in hand"
-    },
-    {
-      "id": "reddit-idx-51ec2c5a76be",
-      "title": "2 different uniforms for air hostes. Not sure of the airlines but the two show very different routes as far as fashion was concerned. Late 1960s early 1970s. Kodachrome slides",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlJsYzFxN2hEd2p4Xzluakk5Tzk1c1M3d1dkRWtqcHVIdG9QaEJVSTRYRW9PZzFxX1Z1UHRmcHdGWjZfYmQ3Y2QzbHZGOGQyTU8tU05UdWtsWVY2aS00Q1ZOR1lpaHNRaFVONHVZS2tOUy1rNUwtUjdfN1p4YnBoLXhnV19BcExremdKZFBQbmcwODhEdURzR0hFWm9jV0tTWm40ZDJvUUE?oc=5",
+      "id": "reddit-idx-2a781b7dad9d",
+      "title": "Cotton under clothes actually does keep your body much cooler in hot and humid weather.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHIzZGRCaEJLeU05cjJqYmJZNzVnQ0tNNS1aSW9oS0JpUWNXWHZ0a015M2g1SmptMVJfYUcxV0Q1Tm1aUlA1SVR5QWthd21NT29YcTB4VnhXcUtwQXAyVFdDQTd1OGt4OV9TVHlwb3BlSmp1UDE3Z0E4WGJNQjdwak10SlB0RWxnQ1pJcmJrWVBfNnlxSmYwYUpCeUZXTVpLNVZOd2YycDB2YWM?oc=5",
       "source": "reddit",
       "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-28T21:01:14.000Z",
-      "hotScore": 91,
+      "publishedAt": "2026-12-28T02:53:25.000Z",
+      "hotScore": 88,
       "engagement": {
         "metric": "Trending thread · r/fashionhistory",
         "upvotes": null,
@@ -281,69 +280,42 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"2 different uniforms for air hostes. Not sure of the airlines but the t…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"Cotton under clothes actually does keep your body much cooler in hot an…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
       "keywords": [
-        "fashion",
+        "cotton",
         "fashionhistory",
-        "different",
-        "uniforms",
-        "hostes"
+        "under",
+        "clothes",
+        "actually"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gnews-1e6d1b0b5b21",
-      "title": "The Changing Pace of Fashion",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTldoZGZUZnRjZjcwY2xvS3JJdkFyRlZ4VFJwREtscUhMTmVIRHJIVU5wYWlxNjduVDhpb29hZnZHM1dGaVU1Mk9EQTBmOWdObkdBTlREdmpGNlRXRDhUM3V4Zjl0VENFUVNfQm5FS0ktcjVLTTBQbw?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · LUXUO",
-      "publishedAt": "2026-12-29T07:09:37.000Z",
-      "hotScore": 89,
+      "id": "reddit-idx-0c44a843eae9",
+      "title": "Broad Shoulder Women Fashion Advice?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzRxdmg1MndvX2gtTkRURWF4R2Nwa044dkRveGRoRDItT2JCUGk0bDFxMUdyNjhxSlh2YzBKdFNVZWh6TEVJY0NUalc5dHpqN05oNHp2WkRjTUlqeG9NYUxDOU1PaXphbmZKb0loenlna0FWc3c5ZkxPQWYzdVJUbklSZXU3dFJ5S0xIM1VSLTg5RFJPeDBRams0M05Nb00?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2026-12-27T21:43:02.000Z",
+      "hotScore": 88,
       "engagement": {
-        "metric": "Google News · LUXUO",
+        "metric": "Trending thread · r/femalefashionadvice",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"The Changing Pace of Fashion\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Adapt \"Broad Shoulder Women Fashion Advice?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
         "fashion",
-        "editorial",
-        "changing",
-        "pace"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-42bc64013569",
-      "title": "The fashion forecast for 2027 is anything but predictable",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFNfVF9DdXhuUlRpSm5udks4Q0IteHVwQTBLUU1VdG5zVHNVWXFueTlyM3NzemJhb2x5RE9aTDdwcG5wUU1WYjl5QUUtWjBxU1RRXzBqUk5LRjktTFRBZGNDd1lPdTlMeWJDOFR0SjZwNEUweGcyZHZEM0N6VG9XZ0E3VHc?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Luxebook India",
-      "publishedAt": "2026-12-29T05:51:12.000Z",
-      "hotScore": 89,
-      "engagement": {
-        "metric": "Google News · Luxebook India",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"The fashion forecast for 2027 is anything but predictable\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "editorial",
-        "forecast",
-        "2027",
-        "anything"
+        "femalefashionadvice",
+        "broad",
+        "shoulder",
+        "women"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -372,6 +344,33 @@
         "poetics",
         "everyday",
         "2027"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-1e6d1b0b5b21",
+      "title": "The Changing Pace of Fashion",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTldoZGZUZnRjZjcwY2xvS3JJdkFyRlZ4VFJwREtscUhMTmVIRHJIVU5wYWlxNjduVDhpb29hZnZHM1dGaVU1Mk9EQTBmOWdObkdBTlREdmpGNlRXRDhUM3V4Zjl0VENFUVNfQm5FS0ktcjVLTTBQbw?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · LUXUO",
+      "publishedAt": "2026-12-29T07:09:37.000Z",
+      "hotScore": 86,
+      "engagement": {
+        "metric": "Google News · LUXUO",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"The Changing Pace of Fashion\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "changing",
+        "pace"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -434,6 +433,33 @@
       "summary": null
     },
     {
+      "id": "reddit-idx-23abde48a317",
+      "title": "4-season capsule wardrobe",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2hJd0N6NktGTnNHSzI1b001bHhMamtnV2hTVFFBMUVYZ1U2Rlg4bE5yaGQzNXV4WnBQM2JCbmdtQm55dWlKTDcwYXV4SmJkX0xUTVlZT0JwM2xFYkNYTUVKMGxhd0dvRmF0ZS1BMjUzOWpkWUtUX29MUmpwYjdnU2RjNk4wX2pPVVlB?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-24T08:27:52.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/capsulewardrobe",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"4-season capsule wardrobe\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "keywords": [
+        "capsule",
+        "wardrobe",
+        "capsulewardrobe",
+        "4-season"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "reddit-idx-59b91868d52f",
       "title": "Capsule leisure - quick outfits for low motivation days",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0J3LWlQcWV5RXhIWXY4aEVINzBadVJMLTBFcVpXdG9xXzZuNlRZd1Y1dEhkdllpOS1mMUVmMmFNNkpLbTQ4UWZYMlBNVzhMQlN2Ni1tRzZMampRTGtpdGRETnkyMnBEZGpVckhiU241VnQycnJsbVphb1ZTcW5xV0ZVR0YzdFRTZ203Z2tFT2JKbkEtaW1HUGpYaUNlTjBmem13OTVBMGRDSEE?oc=5",
@@ -490,40 +516,40 @@
       "summary": null
     },
     {
-      "id": "gnews-df20b3c8e27b",
-      "title": "Sorry, Not Sorry—These 38 Opulent Nordstrom Finds Put \"Quiet Luxury\" To Bed",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX2xBSWJhSHhoZ19HY1V2VzkxU0V6aGZQd3Z3RDl3NjUyUXZXUkY5ZVhpQTZGeFJzT19COVZFTGlaTzg2d3BQdmkyaTBodnc3aWs1a200MHlpemRnTEtleWNhcnFCa3NpV0hWVC1CbU9UYnQ3SDRwcW5wUWkwRjVlWDFWdU1RQW1wdHE4?oc=5",
+      "id": "gnews-1c805fa6c96b",
+      "title": "5 party bag trends you'll see everywhere this winter, for the easiest way to nail day-to-night style",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdTVGcmJUeWp0cGx6Rkg2Ymoybmg4RFpMbHEwbGVGbDFsOWpWVFl3eXNQUjNXZlJJVHJCcmdpSDM0eWwwdjhidUhWNC1hX0FZaDhjS0JOZWoxNTlVNFJDeTM1aEhrR1V3eElIa0tzODhpWnZRcWRWRjltZGlTYzhDUDdrUQ?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · Who What Wear",
-      "publishedAt": "2026-12-22T21:33:24.000Z",
+      "sourceLabel": "Google News · Cosmopolitan",
+      "publishedAt": "2026-12-24T08:02:44.000Z",
       "hotScore": 83,
       "engagement": {
-        "metric": "Google News · Who What Wear",
+        "metric": "Google News · Cosmopolitan",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Sorry, Not Sorry—These 38 Opulent Nordstrom Finds Put \"Quiet Luxury\" To…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Adapt \"5 party bag trends you'll see everywhere this winter, for the easiest w…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "quiet luxury",
+        "style",
         "editorial",
-        "sorry",
-        "these",
-        "opulent"
+        "party",
+        "trends",
+        "everywhere"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-96e883244a6b",
-      "title": "Augusta Auctions - BEER COUTURE CELERY SILK GOWN, PARIS, c. 1902",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazJoNVlldzlISVBiRHE4bXRyM0F2eUl1by16NzY3RkNxLXdmbjROZERxamxLcWUxSmhUNURMUmlLX2hGOVlOOWlsdW9BWkhTOEpyeHVlalhnTkRtTWxZa0lRcWZ6eDUzamcyTkJEUUpfOGJEUlF0NzNlSVFaWlU5TFlLbjc1RGJ0RjhCMzRSN1RCQ1FtQzVoeUhqYzRkVEJqbWRNTmhUSQ?oc=5",
+      "id": "reddit-idx-a5105b502a22",
+      "title": "Deep teal silk velvet evening coat from the collection of Lucy Cordice, 1870-1900",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemdwOVBsVlliakhrZU55QjcxUktuOHRNS3E4OUdBRmVMaVZJRW5jbVQ3ZXpvYzV1eEdsbGs4aklLaVlYNFQ1ZXgtbXlBTFg4UmZRWjl3S2ZlVUxkYmtGVXduX0l3MVQ0bmVGSF9DYmtNWHprUllpZlh3bEpWdlJiWHBFcXNqdDNRYkdyWk9SMmFOSjRQNlFIT3hIbEdJSGVMY0tV?oc=5",
       "source": "reddit",
       "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-21T18:37:51.000Z",
+      "publishedAt": "2026-12-22T22:14:55.000Z",
       "hotScore": 82,
       "engagement": {
         "metric": "Trending thread · r/fashionhistory",
@@ -533,132 +559,81 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "fabrics",
-      "rewriteAngle": "Write an educational textile-knowledge essay on \"Augusta Auctions - BEER COUTURE CELERY SILK GOWN, PARIS, c. 1902\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"Deep teal silk velvet evening coat from the collection of Lucy Cordice,…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
       "keywords": [
         "silk",
+        "coat",
         "fashionhistory",
-        "augusta",
-        "auctions",
-        "beer"
+        "deep",
+        "teal"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-9f1491577b92",
-      "title": "a capsule wardrobe for a four-season climate",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXlnMTFxTWd3T2F1VEFRRW5fZlhLTWtqVW8yZUZSVmlSOVZOcDQ1VFpnN0puaEhYVW5uWE5kaWtpT1dtRnVWYjhOYkYxSUlydVRoV09OSkJleG1hS2M2YnA0d3c3dGdBX3JRam9fWFhJVnJndjAzVnkxbWVwZ0FHbTB3TmF4ZkJiLWp0TUhjQ0NOMGtmTndaSkdGSmU2c1haM3pfaQ?oc=5",
+      "id": "reddit-idx-26c23535dc55",
+      "title": "Winter travel outfits and shoes",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclNmNmhnaFYzWDdsa2x5VTVHZ3d4bER2bUQ1ZXYxcVk2MXpacUV5WVBNbk12UlJkTVZmZzlLSjZuV1RQS3VGZ0I5QVRET2c3ekpJbHBJZEliUjFDN05KblpFcDNnSHJ4ZmFqOTYwbDJ1ZnhKbm9Na282UTdsTy1rMFRLTUswdDFiOHJSNkZnTWhzbHFhLUZyTFJ3?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/capsulewardrobe",
-      "publishedAt": "2026-12-18T08:00:58.000Z",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2026-12-23T00:13:29.000Z",
       "hotScore": 82,
       "engagement": {
-        "metric": "Trending thread · r/capsulewardrobe",
+        "metric": "Trending thread · r/femalefashionadvice",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"a capsule wardrobe for a four-season climate\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"Winter travel outfits and shoes\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "capsule",
-        "wardrobe",
-        "capsulewardrobe",
-        "four-season",
-        "climate"
+        "outfits",
+        "femalefashionadvice",
+        "winter",
+        "travel",
+        "shoes"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gtrends-gb-f615bc3eb62b",
-      "title": "television — Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (GB)",
-      "publishedAt": "2026-12-29T07:40:00.000Z",
+      "id": "gnews-7b584448f1b7",
+      "title": "Oscar de la Renta and the Floral Trend Colors of 2027",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUk0xbTZfRS1qR2RPd1dHdUN4Q2pTN09NbFVldVo1OTZVdFpQNmtzTW8zaGZVdG95bVlBOFNEclJTOXZ6RmphczNMUWlVUnFnSS03YlR2dmR2ZnFzeXJ6dzV0ZHQ1SHNGR0pDTFJqbVkzMTdJVUE?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Thursd",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
       "hotScore": 80,
       "engagement": {
-        "metric": "100+ searches (GB)",
+        "metric": "Google News · Thursd",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "100+"
+        "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"television Millions of UK televisions may stop working in 2038 owing to…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Turn \"Oscar de la Renta and the Floral Trend Colors of 2027\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "style",
-        "gb",
         "trend",
-        "television",
-        "millions"
-      ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4rcMeDdhzLFCJcWcUa_K7kuVUD1uAH43fQqdCnnmB0AmUV-xnFm-Pq6G3Uig",
-      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug"
-    },
-    {
-      "id": "reddit-idx-0d0a7c546fab",
-      "title": "When was this taken?",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1hEZHRzMjQ2RWstRjdIZENsZnpPVl9ZRS1uTmwxLVJ6WWg2NVBrejlxcHJjaG9FVVFhY0hoa3NBUWJWa3R3cXBxOHJQMWlBbUJobkY3eXR2VUZxd3R2UnpvZDJDN1ExaExhZnk0N0p5a0lXcHI4dk1OSVlGUzVBN0xfZw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-27T02:28:14.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"When was this taken?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashionhistory",
-        "taken"
+        "editorial",
+        "oscar",
+        "renta",
+        "floral"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-e87dedcea506",
-      "title": "Are these worth it?",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEdsZkg0Q05EN2pDZFF0cW9BWEVLN2VSZmJycnVZNTlyNjRpUllheGRTaURRRXNfV1h1WHlmR0JySGhrR1NpLWVkbjV2OVZIdmJjelZmNnE4b21DSXA3cUZfOWNDZXRnM2VEenVpQUYyb1dnTEdOR052SnVIQ2FDMTYycw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/capsulewardrobe",
-      "publishedAt": "2026-12-27T02:51:13.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/capsulewardrobe",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "brands",
-      "rewriteAngle": "Explore \"Are these worth it?\" as a fashion-culture and design-heritage story analyzing house aesthetics and silhouette codes—no retail storefront pitch.",
-      "keywords": [
-        "capsulewardrobe",
-        "these",
-        "worth"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gtrends-us-3fe2fb734138",
-      "title": "mark ruffalo — Novelist William Kennedy, who made Albany his muse, dies at 98",
-      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "id": "gtrends-us-ff5bf3335356",
+      "title": "stable ronaldo — Streamer begins 72-hour isolation in white room with no phone and canned chicken for food",
+      "url": "https://www.newsbreak.com/the-mirror-us-1900780/5098270799371-streamer-begins-72-hour-isolation-in-white-room-with-no-phone-and-canned-chicken-for-food",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-29T07:40:00.000Z",
+      "publishedAt": "2026-12-30T07:30:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "100+ searches (US)",
@@ -668,17 +643,45 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"mark ruffalo Novelist William Kennedy, who made Albany his muse, dies a…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"stable ronaldo Streamer begins 72-hour isolation in white room with no…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "mark",
-        "ruffalo",
-        "novelist"
+        "stable",
+        "ronaldo",
+        "streamer"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w",
-      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Novelist William Kennedy, who made Albany his muse, dies at 98"
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPLcd1FnxGVGkC1M2XHlsD2IQnWIwAysTIgh_UI_CH-8cAOb9ISmYzReiWK6U",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "Streamer begins 72-hour isolation in white room with no phone and canned chicken for food"
+    },
+    {
+      "id": "gtrends-us-1e26ac14845b",
+      "title": "wendy's — Court to consider sale of 215 Meritage restaurants",
+      "url": "https://www.woodtv.com/news/grand-rapids/court-to-consider-sale-of-215-meritage-restaurants/",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-30T07:20:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "2000+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "2000+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Macro fashion pulse: monitor \"wendy's Court to consider sale of 215 Meritage restaurants\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "keywords": [
+        "us",
+        "trend",
+        "wendy",
+        "court",
+        "consider"
+      ],
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfMC38aB7ysLg_VHtlBSX2b5SKUORRan1KsGvkBFlckxsGWohtGZJ-V9mGDsg",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "Court to consider sale of 215 Meritage restaurants"
     }
   ]
 }
