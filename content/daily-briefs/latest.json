@@ -1,8 +1,8 @@
 {
   "site": "SolisMode",
   "domain": "solismode.com",
-  "date": "2026-12-30",
-  "scannedAt": "2026-12-30T14:42:23+07:00",
+  "date": "2026-12-31",
+  "scannedAt": "2026-12-31T14:45:31+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -42,40 +42,40 @@
   },
   "items": [
     {
-      "id": "press-f3ed70f4aaf5",
-      "title": "This Year’s Five Smallest Styling Tricks With the Biggest Impact",
-      "url": "https://www.vogue.com/article/this-years-five-smallest-styling-tricks-with-the-biggest-impact",
+      "id": "press-19590daf4ae1",
+      "title": "Avocado’s Wool Mattress Topper Improved My Sleep (2027 Review)",
+      "url": "https://www.thegoodtrade.com/features/reviews-avocado-topper/",
       "source": "direct-rss",
-      "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "sourceLabel": "The Good Trade",
+      "publishedAt": "2026-12-30T23:47:01.000Z",
       "hotScore": 98,
       "engagement": {
-        "metric": "Vogue · Image ready",
+        "metric": "The Good Trade · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"This Year’s Five Smallest Styling Tricks With the Biggest Impact New ye…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"Avocado’s Wool Mattress Topper Improved My Sleep (2027 Review) Our edit…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
       "keywords": [
-        "wardrobe",
-        "styling",
+        "wool",
         "editorial",
-        "year",
-        "five"
+        "avocado",
+        "mattress",
+        "topper"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b219c5aac8f1e97f664776a/master/pass/Alex_Collage%20(1).jpg",
-      "imageSourceDomain": "assets.vogue.com",
-      "summary": "New year, new you? Don't scrap the closet completely—sometimes all your wardrobe needs is a subtle styling trick. Check out our favorite trends we hope to take into 2027."
+      "imageUrl": "https://www.thegoodtrade.com/wp-content/uploads/2023/06/Avocado-mattress-topper-1-scaled.jpg",
+      "imageSourceDomain": "thegoodtrade.com",
+      "summary": "Our editor reviews Avocado's wool mattress topper to see if it offers adequate cooling for nighttime sweats. The post Avocado’s Wool Mattress Topper Improved My Sleep (2027 Review) appeared first on The Good Trade ."
     },
     {
-      "id": "press-ef47ec4cfd08",
-      "title": "5 Wedding Dress Trends We Spotted on Vogue Brides in 2026",
-      "url": "https://www.vogue.com/article/top-wedding-dress-trends-vogue-brides-2026",
+      "id": "press-11429e482bcd",
+      "title": "Vogue Editors’ Favorite Celebrity Style Moments of 2026",
+      "url": "https://www.vogue.com/article/vogue-editors-favorite-celebrity-style-moments-of-2026",
       "source": "direct-rss",
       "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "publishedAt": "2026-12-30T13:44:39.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Vogue · Image ready",
@@ -85,25 +85,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"5 Wedding Dress Trends We Spotted on Vogue Brides in 2026 Planning a we…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Turn \"Vogue Editors’ Favorite Celebrity Style Moments of 2026 The gowns we ga…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "dress",
+        "outfits",
+        "style",
+        "street style",
         "editorial",
-        "wedding",
-        "trends",
-        "spotted"
+        "vogue"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b33af7ebaaf1229e4b05af9/master/pass/AllisonSimu-VogueFinal-046%20(1).jpg",
+      "imageUrl": "https://assets.vogue.com/photos/6b22c8b27f107b1f27c8dfa9/master/pass/Joan%20(2).jpg",
       "imageSourceDomain": "assets.vogue.com",
-      "summary": "Planning a wedding? Look to Vogue brides for inspiration: From re-imagined minis to classic ballgowns, these are the 2026 wedding dress trends worth bookmarking for your own day."
+      "summary": "The gowns we gasped at, the street style we wanted to steal: Of the thousands of celebrity outfits that crossed our desks in 2026, these are the ones that stayed with us."
     },
     {
-      "id": "press-410c3024e2e4",
-      "title": "The 7 Holy Grail Vintage Pieces The Vogue Editors Are Hunting For in 2027",
-      "url": "https://www.vogue.com/article/seven-holy-grail-vintage-items-for-2027",
+      "id": "press-be1b549bc8e3",
+      "title": "The Best Model-Off-Duty Style of 2026",
+      "url": "https://www.vogue.com/slideshow/model-off-duty-style-2026",
       "source": "direct-rss",
       "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Vogue · Image ready",
@@ -112,18 +112,74 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"The 7 Holy Grail Vintage Pieces The Vogue Editors Are Hunting For in 20…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"The Best Model-Off-Duty Style of 2026 For those looking for some new ou…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "fashion",
+        "outfit",
+        "style",
         "editorial",
-        "holy",
-        "grail",
-        "vintage"
+        "model-off-duty",
+        "2026"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b240571a3d3ed12ba1bf4eb/master/pass/GettyImages-104429140.jpg",
+      "imageUrl": "https://assets.vogue.com/photos/6b2180ed728bb35c5335362b/master/pass/2297149841",
       "imageSourceDomain": "assets.vogue.com",
-      "summary": "Seven staffers reveal the second-hand fashion they’re coveting for the new year, from Phoebe Philo-era Céline to Prada skirts."
+      "summary": "For those looking for some new outfit inspiration, fear not, for there won’t be a dearth of model-off-duty style for long: couture week kicks off in January."
+    },
+    {
+      "id": "press-c0a24eab68ac",
+      "title": "Some Meditations On Getting Dressed In 2027",
+      "url": "https://www.harpersbazaar.com/fashion/a74782417/2027-editor-personal-style-resolutions/",
+      "source": "direct-rss",
+      "sourceLabel": "Harper's Bazaar",
+      "publishedAt": "2026-12-30T20:10:04.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Harper's Bazaar · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"Some Meditations On Getting Dressed In 2027 Our editors share their sty…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "style",
+        "editorial",
+        "meditations",
+        "getting",
+        "dressed"
+      ],
+      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/8941adee-39d6-41bb-919d-dd6d55e1c73e.jpg",
+      "imageSourceDomain": "hips.hearstapps.com",
+      "summary": "Our editors share their style resolutions for the new year"
+    },
+    {
+      "id": "press-0ee3ad6b65d5",
+      "title": "Sweaters and Jeans Are a Classic Pairing—Here’s How to Style Them in 2027",
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74723466/how-to-style-sweaters-with-jeans/",
+      "source": "direct-rss",
+      "sourceLabel": "Harper's Bazaar",
+      "publishedAt": "2026-12-30T16:50:54.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Harper's Bazaar · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"Sweaters and Jeans Are a Classic Pairing—Here’s How to Style Them in 20…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "outfit",
+        "style",
+        "editorial",
+        "sweaters",
+        "jeans"
+      ],
+      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/718ec655-650d-4c95-81d4-e7796c849300.jpg",
+      "imageSourceDomain": "hips.hearstapps.com",
+      "summary": "8 outfit ideas that you can wear throughout the winter season and beyond"
     },
     {
       "id": "press-1953919b1a1c",
@@ -154,12 +210,12 @@
       "summary": "The pragmatic footwear gets a fashion touch"
     },
     {
-      "id": "press-3dc9bfd7005a",
-      "title": "If You’re Still Wearing Brown With Cream, You Need to See This Colour Combination",
-      "url": "https://www.whowhatwear.com/fashion/red-brown-fashion-colour-combination-2027",
+      "id": "press-d41800ccff00",
+      "title": "8 Non-Negotiables in the French Woman's 2027 Capsule Wardrobe",
+      "url": "https://www.whowhatwear.com/fashion/french-capsule-wardrobe-2027",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-30T06:10:00.000Z",
+      "publishedAt": "2026-12-31T06:20:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -169,25 +225,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"If You’re Still Wearing Brown With Cream, You Need to See This Colour C…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "rewriteAngle": "Distill \"8 Non-Negotiables in the French Woman's 2027 Capsule Wardrobe Early ado…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
       "keywords": [
+        "capsule",
         "wardrobe",
         "editorial",
-        "still",
-        "wearing",
-        "brown"
+        "non-negotiables",
+        "french"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/dLVpxFubYftrmvCY2BnhWf-1920-80.jpg",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/cwMeW93M7e867HkQ6Azftk-1920-80.jpg",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "There are few things I enjoy more than discovering a new colour combination that makes me look at the contents of my wardrobe a little differently. After all, one of the easiest ways to breathe new life into the cloth…"
+      "summary": "Early adopters in every sense."
     },
     {
-      "id": "press-ca51704a5a3d",
-      "title": "How It Girls—Yes, You, Kendall Jenner—Will Wear Field Jackets in 2027",
-      "url": "https://www.whowhatwear.com/fashion/outerwear/field-jacket-outfits-2027",
+      "id": "press-0761d9a2d222",
+      "title": "Stylish Women in Their 50s Don't Follow Trends; They Start Them: 6 They're Wearing Now",
+      "url": "https://www.whowhatwear.com/fashion/trends/fashion-trends-over-50s",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-30T06:05:00.000Z",
+      "publishedAt": "2026-12-31T06:15:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -196,82 +252,26 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"How It Girls—Yes, You, Kendall Jenner—Will Wear Field Jackets in 2027 I…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"Stylish Women in Their 50s Don't Follow Trends; They Start Them: 6 They…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "wardrobe",
         "fashion",
-        "style",
-        "menswear",
-        "trend"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/3CcnXWcvRWUB2SZa5FcFsA-1920-80.png",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "If there’s one outerwear trend I’m carrying into 2027, it’s the field jacket. With fashion’s ongoing affinity for menswear-inspired dressing and practical wardrobe staples, the utilitarian style feels particularly rel…"
-    },
-    {
-      "id": "press-e9c8ccd11174",
-      "title": "Is This the Most Elegant Outfit Ever? 6 Outfits That Make a Strong Case",
-      "url": "https://www.whowhatwear.com/fashion/outfit-ideas/button-down-shirt-column-skirt-outfit",
-      "source": "direct-rss",
-      "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-30T06:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Who What Wear · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"Is This the Most Elegant Outfit Ever? 6 Outfits That Make a Strong Case…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
-      "keywords": [
-        "wardrobe",
-        "outfit",
-        "outfits",
         "editorial",
-        "most"
+        "stylish",
+        "women",
+        "their"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/gxbtzryDMWJ9o8rbQ68sy5-1920-80.png",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/im8k2pELduAE2fuZX8ydYc-1920-80.png",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Two wardrobe staples, one seriously elegant outfit."
+      "summary": "Fashion people with experience."
     },
     {
-      "id": "press-bd3e107dc700",
-      "title": "If You Love Elsa Hosk's Style, These Are the 31 Things to Buy in 2027",
-      "url": "https://www.whowhatwear.com/fashion/shopping/elsa-hosk-inspired-shopping-list-2027",
-      "source": "direct-rss",
-      "sourceLabel": "Who What Wear",
-      "publishedAt": "2026-12-30T06:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Who What Wear · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "brands",
-      "rewriteAngle": "Explore \"If You Love Elsa Hosk's Style, These Are the 31 Things to Buy in 2027 I…\" as a fashion-culture and design-heritage story analyzing house aesthetics and silhouette codes—no retail storefront pitch.",
-      "keywords": [
-        "outfit",
-        "style",
-        "styling",
-        "editorial",
-        "love"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/kmkvf9VUYVDnPN9uCNkMWa-1920-80.png",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "If there’s anyone whose outfit dumps have me scrolling through every slide, it’s Elsa Hosk. Whether the model is styling pieces from her namesake brand, Helsa, sharing a vacation roundup, or having a one-look street s…"
-    },
-    {
-      "id": "reddit-idx-2a781b7dad9d",
-      "title": "Cotton under clothes actually does keep your body much cooler in hot and humid weather.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHIzZGRCaEJLeU05cjJqYmJZNzVnQ0tNNS1aSW9oS0JpUWNXWHZ0a015M2g1SmptMVJfYUcxV0Q1Tm1aUlA1SVR5QWthd21NT29YcTB4VnhXcUtwQXAyVFdDQTd1OGt4OV9TVHlwb3BlSmp1UDE3Z0E4WGJNQjdwak10SlB0RWxnQ1pJcmJrWVBfNnlxSmYwYUpCeUZXTVpLNVZOd2YycDB2YWM?oc=5",
+      "id": "reddit-idx-e01b624bad32",
+      "title": "Paco Rabanne Gladiator Dress, Paris, 1967-70",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1Rzck5UZ1M0RGhSZFdyTTFSZnUwTm1PM1F0a3oyQXJsTjg1ekdzSHVoMUJ2VW9OTmlPdnM3ZzVhREhXWFFlTW1vdC1XdE5wSTNsNGthNk9iTFBrVkl3SWQ4Rll5SDZCT2FoZ1pfUFQ4LVVRZkVELWRjUk9DUUswTEZKdXZ6WjQzNy1zWENqS1V0cHFrc3BnTHVUbjhTTmd1?oc=5",
       "source": "reddit",
       "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-28T02:53:25.000Z",
+      "publishedAt": "2026-12-29T21:41:06.000Z",
       "hotScore": 88,
       "engagement": {
         "metric": "Trending thread · r/fashionhistory",
@@ -280,26 +280,26 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "fabrics",
-      "rewriteAngle": "Write an educational textile-knowledge essay on \"Cotton under clothes actually does keep your body much cooler in hot an…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"Paco Rabanne Gladiator Dress, Paris, 1967-70\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "cotton",
+        "dress",
         "fashionhistory",
-        "under",
-        "clothes",
-        "actually"
+        "paco",
+        "rabanne",
+        "gladiator"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-0c44a843eae9",
-      "title": "Broad Shoulder Women Fashion Advice?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzRxdmg1MndvX2gtTkRURWF4R2Nwa044dkRveGRoRDItT2JCUGk0bDFxMUdyNjhxSlh2YzBKdFNVZWh6TEVJY0NUalc5dHpqN05oNHp2WkRjTUlqeG9NYUxDOU1PaXphbmZKb0loenlna0FWc3c5ZkxPQWYzdVJUbklSZXU3dFJ5S0xIM1VSLTg5RFJPeDBRams0M05Nb00?oc=5",
+      "id": "reddit-idx-c3e3f9eaa90e",
+      "title": "Where to find extremely fresh celebrity street style content?",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWhrNkZsUzIzSnc3U2VBZ2tDam5HU29pMWE1dnBndF9VcGlpaFBnZjBvR0ZabHlSdWItTkRaV3B6MzdaN0gtOGRwYkRuSS1sMGVjZzYwaTVVM2c5T2VleWNMZGtqdm5adHhINFhwU2E1ZWE5ZUV2RFQtd0NEd1VaMjZNYXVPS0xWd1l6eEpFZm9aTHpIbDBBazgxbHBLeHRZNGpKN2N4dG5HakltV1E?oc=5",
       "source": "reddit",
       "sourceLabel": "r/femalefashionadvice",
-      "publishedAt": "2026-12-27T21:43:02.000Z",
+      "publishedAt": "2026-12-29T20:56:47.000Z",
       "hotScore": 88,
       "engagement": {
         "metric": "Trending thread · r/femalefashionadvice",
@@ -309,41 +309,13 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"Broad Shoulder Women Fashion Advice?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Turn \"Where to find extremely fresh celebrity street style content?\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "fashion",
+        "style",
+        "street style",
         "femalefashionadvice",
-        "broad",
-        "shoulder",
-        "women"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-6b4c0c86e1aa",
-      "title": "The Poetics of the Everyday: Why 2027 Fashion is Embracing Real Life",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSTFLN2Vab0VqZ3pNZmJUcFpzUEVwMkN1MnhFWkVzUkNuM0h6cXFybUFPcGVjNkxKWFVicGpkUkpoSDJjbzZxcm5pVGRmdUJ1Szh6c2xMdTQwYlc0TTZZMEZ4MmtDREZPaHU1MnU0MnRDU2IzTUc1V0M0SEpoeFRXVmFHQ18xZlZaWl8yNmg3b1hhaEd5cWc?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · https://lookonline.com/",
-      "publishedAt": "2026-12-27T18:49:48.000Z",
-      "hotScore": 86,
-      "engagement": {
-        "metric": "Google News · https://lookonline.com/",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"The Poetics of the Everyday: Why 2027 Fashion is Embracing Real Life\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "editorial",
-        "poetics",
-        "everyday",
-        "2027"
+        "find",
+        "extremely"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -371,34 +343,6 @@
         "editorial",
         "changing",
         "pace"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-c1dd795c452e",
-      "title": "The Arisaid (a draped garment historically worn in Scotland in the 17th and 18th century (and probably earlier) as part of traditional female Highland dress.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2hXZDI1NU5tVDc2YzJYRGtrX25KM19zZFV1bDBocm1DbUNweWJyOVlxRWJSclRzdXZpSnlPa2pBczR6WTNNOXRPa21lajJJeUJ6WHNCcDRHd3VlV2dkekhvWHphTUV1OHV5OFdfb09POXdnVUMyTUFUanBPWGVpRENjX3M3YUFLVzNGUTJIS0RyTXBKaDU5RHptNjQzdF82NGt5cEljNHl1QmM?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-23T19:31:49.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"The Arisaid (a draped garment historically worn in Scotland in the 17th…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
-      "keywords": [
-        "dress",
-        "fashionhistory",
-        "arisaid",
-        "draped",
-        "garment"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -433,27 +377,28 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-23abde48a317",
-      "title": "4-season capsule wardrobe",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2hJd0N6NktGTnNHSzI1b001bHhMamtnV2hTVFFBMUVYZ1U2Rlg4bE5yaGQzNXV4WnBQM2JCbmdtQm55dWlKTDcwYXV4SmJkX0xUTVlZT0JwM2xFYkNYTUVKMGxhd0dvRmF0ZS1BMjUzOWpkWUtUX29MUmpwYjdnU2RjNk4wX2pPVVlB?oc=5",
+      "id": "reddit-idx-0c44a843eae9",
+      "title": "Broad Shoulder Women Fashion Advice?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzRxdmg1MndvX2gtTkRURWF4R2Nwa044dkRveGRoRDItT2JCUGk0bDFxMUdyNjhxSlh2YzBKdFNVZWh6TEVJY0NUalc5dHpqN05oNHp2WkRjTUlqeG9NYUxDOU1PaXphbmZKb0loenlna0FWc3c5ZkxPQWYzdVJUbklSZXU3dFJ5S0xIM1VSLTg5RFJPeDBRams0M05Nb00?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/capsulewardrobe",
-      "publishedAt": "2026-12-24T08:27:52.000Z",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2026-12-27T21:43:02.000Z",
       "hotScore": 85,
       "engagement": {
-        "metric": "Trending thread · r/capsulewardrobe",
+        "metric": "Trending thread · r/femalefashionadvice",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"4-season capsule wardrobe\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"Broad Shoulder Women Fashion Advice?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "capsule",
-        "wardrobe",
-        "capsulewardrobe",
-        "4-season"
+        "fashion",
+        "femalefashionadvice",
+        "broad",
+        "shoulder",
+        "women"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -516,6 +461,34 @@
       "summary": null
     },
     {
+      "id": "gnews-6b4c0c86e1aa",
+      "title": "The Poetics of the Everyday: Why 2027 Fashion is Embracing Real Life",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSTFLN2Vab0VqZ3pNZmJUcFpzUEVwMkN1MnhFWkVzUkNuM0h6cXFybUFPcGVjNkxKWFVicGpkUkpoSDJjbzZxcm5pVGRmdUJ1Szh6c2xMdTQwYlc0TTZZMEZ4MmtDREZPaHU1MnU0MnRDU2IzTUc1V0M0SEpoeFRXVmFHQ18xZlZaWl8yNmg3b1hhaEd5cWc?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · https://lookonline.com/",
+      "publishedAt": "2026-12-27T18:49:48.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · https://lookonline.com/",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Adapt \"The Poetics of the Everyday: Why 2027 Fashion is Embracing Real Life\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "keywords": [
+        "fashion",
+        "editorial",
+        "poetics",
+        "everyday",
+        "2027"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "gnews-1c805fa6c96b",
       "title": "5 party bag trends you'll see everywhere this winter, for the easiest way to nail day-to-night style",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdTVGcmJUeWp0cGx6Rkg2Ymoybmg4RFpMbHEwbGVGbDFsOWpWVFl3eXNQUjNXZlJJVHJCcmdpSDM0eWwwdjhidUhWNC1hX0FZaDhjS0JOZWoxNTlVNFJDeTM1aEhrR1V3eElIa0tzODhpWnZRcWRWRjltZGlTYzhDUDdrUQ?oc=5",
@@ -544,12 +517,12 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-a5105b502a22",
-      "title": "Deep teal silk velvet evening coat from the collection of Lucy Cordice, 1870-1900",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemdwOVBsVlliakhrZU55QjcxUktuOHRNS3E4OUdBRmVMaVZJRW5jbVQ3ZXpvYzV1eEdsbGs4aklLaVlYNFQ1ZXgtbXlBTFg4UmZRWjl3S2ZlVUxkYmtGVXduX0l3MVQ0bmVGSF9DYmtNWHprUllpZlh3bEpWdlJiWHBFcXNqdDNRYkdyWk9SMmFOSjRQNlFIT3hIbEdJSGVMY0tV?oc=5",
+      "id": "reddit-idx-c1dd795c452e",
+      "title": "The Arisaid (a draped garment historically worn in Scotland in the 17th and 18th century (and probably earlier) as part of traditional female Highland dress.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2hXZDI1NU5tVDc2YzJYRGtrX25KM19zZFV1bDBocm1DbUNweWJyOVlxRWJSclRzdXZpSnlPa2pBczR6WTNNOXRPa21lajJJeUJ6WHNCcDRHd3VlV2dkekhvWHphTUV1OHV5OFdfb09POXdnVUMyTUFUanBPWGVpRENjX3M3YUFLVzNGUTJIS0RyTXBKaDU5RHptNjQzdF82NGt5cEljNHl1QmM?oc=5",
       "source": "reddit",
       "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-22T22:14:55.000Z",
+      "publishedAt": "2026-12-23T19:31:49.000Z",
       "hotScore": 82,
       "engagement": {
         "metric": "Trending thread · r/fashionhistory",
@@ -558,42 +531,70 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "fabrics",
-      "rewriteAngle": "Write an educational textile-knowledge essay on \"Deep teal silk velvet evening coat from the collection of Lucy Cordice,…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"The Arisaid (a draped garment historically worn in Scotland in the 17th…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "silk",
-        "coat",
+        "dress",
         "fashionhistory",
-        "deep",
-        "teal"
+        "arisaid",
+        "draped",
+        "garment"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-26c23535dc55",
-      "title": "Winter travel outfits and shoes",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclNmNmhnaFYzWDdsa2x5VTVHZ3d4bER2bUQ1ZXYxcVk2MXpacUV5WVBNbk12UlJkTVZmZzlLSjZuV1RQS3VGZ0I5QVRET2c3ekpJbHBJZEliUjFDN05KblpFcDNnSHJ4ZmFqOTYwbDJ1ZnhKbm9Na282UTdsTy1rMFRLTUswdDFiOHJSNkZnTWhzbHFhLUZyTFJ3?oc=5",
+      "id": "reddit-idx-9f1491577b92",
+      "title": "a capsule wardrobe for a four-season climate",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXlnMTFxTWd3T2F1VEFRRW5fZlhLTWtqVW8yZUZSVmlSOVZOcDQ1VFpnN0puaEhYVW5uWE5kaWtpT1dtRnVWYjhOYkYxSUlydVRoV09OSkJleG1hS2M2YnA0d3c3dGdBX3JRam9fWFhJVnJndjAzVnkxbWVwZ0FHbTB3TmF4ZkJiLWp0TUhjQ0NOMGtmTndaSkdGSmU2c1haM3pfaQ?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/femalefashionadvice",
-      "publishedAt": "2026-12-23T00:13:29.000Z",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
       "hotScore": 82,
       "engagement": {
-        "metric": "Trending thread · r/femalefashionadvice",
+        "metric": "Trending thread · r/capsulewardrobe",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"a capsule wardrobe for a four-season climate\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "keywords": [
+        "capsule",
+        "wardrobe",
+        "capsulewardrobe",
+        "four-season",
+        "climate"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-0739a14aaebe",
+      "title": "Portrait of Caubvick, a 17-year-old Labrador Inuk woman (c. 1772); unknown artist, Hunterian Museum. She wears a fur-trimmed parka with striped cuffs, a headband, and long beaded earrings.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT3ZPZ3FXZk1uUkZBRVd4TF9CTzFUNFl3eTVKVlZ0Nmt5UzRzVlZIZmJia1haOUNNN3gyaVNrTWZ2QXM4RzI0RkhlZER2d1RVWlJxRTNDOV9HUVVHcVpSSkd0cUNRZWdTUjYwbi1lbjVwOUFLVlZsWHhZTzI1Y3N5R0JIN2tzNlJ4MkZBY2tMSHZ5U1BxeFhaSDFFN21vSm83Uk1nSHZDTQ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-31T03:07:26.000Z",
+      "hotScore": 81,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Winter travel outfits and shoes\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Adapt \"Portrait of Caubvick, a 17-year-old Labrador Inuk woman (c. 1772); unkn…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "outfits",
-        "femalefashionadvice",
-        "winter",
-        "travel",
-        "shoes"
+        "fashionhistory",
+        "portrait",
+        "caubvick",
+        "17-year-old",
+        "labrador"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -628,60 +629,60 @@
       "summary": null
     },
     {
-      "id": "gtrends-us-ff5bf3335356",
-      "title": "stable ronaldo — Streamer begins 72-hour isolation in white room with no phone and canned chicken for food",
-      "url": "https://www.newsbreak.com/the-mirror-us-1900780/5098270799371-streamer-begins-72-hour-isolation-in-white-room-with-no-phone-and-canned-chicken-for-food",
+      "id": "gtrends-us-b0363a3d262f",
+      "title": "lake tahoe snow storm — ‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+      "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-30T07:30:00.000Z",
+      "publishedAt": "2026-12-31T07:30:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "100+ searches (US)",
+        "metric": "200+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "100+"
+        "approxTraffic": "200+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"stable ronaldo Streamer begins 72-hour isolation in white room with no…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"lake tahoe snow storm ‘Extreme’ Avalanche Threat in California Prompts…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "stable",
-        "ronaldo",
-        "streamer"
+        "lake",
+        "tahoe",
+        "snow"
       ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPLcd1FnxGVGkC1M2XHlsD2IQnWIwAysTIgh_UI_CH-8cAOb9ISmYzReiWK6U",
-      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "Streamer begins 72-hour isolation in white room with no phone and canned chicken for food"
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1exkP52tLxMFocEN8euuNNsuajjnQwxMne-Bhnzab5DuYBlOVknLh1CHVzo",
+      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
+      "summary": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe"
     },
     {
-      "id": "gtrends-us-1e26ac14845b",
-      "title": "wendy's — Court to consider sale of 215 Meritage restaurants",
-      "url": "https://www.woodtv.com/news/grand-rapids/court-to-consider-sale-of-215-meritage-restaurants/",
+      "id": "gtrends-us-e8f9b2093a79",
+      "title": "bar — What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
+      "url": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-30T07:20:00.000Z",
+      "publishedAt": "2026-12-31T07:30:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "2000+ searches (US)",
+        "metric": "200+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "2000+"
+        "approxTraffic": "200+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"wendy's Court to consider sale of 215 Meritage restaurants\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Macro fashion pulse: monitor \"bar What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
       "keywords": [
         "us",
         "trend",
-        "wendy",
-        "court",
-        "consider"
+        "happened",
+        "aired",
+        "harry"
       ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfMC38aB7ysLg_VHtlBSX2b5SKUORRan1KsGvkBFlckxsGWohtGZJ-V9mGDsg",
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREcC5eHD3dfg69frygqYIQKwslzP93wK_FRVm-ob3YTVhMui2nRYIqk2Dv7bo",
       "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "Court to consider sale of 215 Meritage restaurants"
+      "summary": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series"
     }
   ]
 }
