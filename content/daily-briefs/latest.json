@@ -1,8 +1,8 @@
 {
   "site": "SolisMode",
   "domain": "solismode.com",
-  "date": "2027-01-01",
-  "scannedAt": "2027-01-01T14:56:02+07:00",
+  "date": "2027-01-02",
+  "scannedAt": "2027-01-02T14:35:34+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 21,
+    "nicheMatches": 22,
     "withImages": 10
   },
   "sources": {
@@ -23,16 +23,15 @@
     },
     "reddit": {
       "ok": true,
-      "fetched": 12,
+      "fetched": 18,
       "mode": "google-index",
       "errors": [
-        "r/femalefashionadvice: direct(HTTP 403 Blocked for https://www.reddit.com/r/femalefashionadvice/top.json?t=day&limit=10&raw_json=1) / index(HTTP 429 Too Many Requests for https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Ffemalefashionadvice%20when%3A14d&hl=en-US&gl=US&ceid=US:en)",
         "r/malefashionadvice: direct(HTTP 403 Blocked for https://www.reddit.com/r/malefashionadvice/top.json?t=day&limit=10&raw_json=1) / index(0 results)"
       ]
     },
     "google-news": {
       "ok": true,
-      "fetched": 20,
+      "fetched": 19,
       "errors": []
     },
     "google-trends": {
@@ -43,12 +42,12 @@
   },
   "items": [
     {
-      "id": "press-cda067d573a2",
-      "title": "The Most Memorable Celebrity Couple Style From 2026",
-      "url": "https://www.vogue.com/slideshow/memorable-celebrity-couple-style-2026",
+      "id": "press-bfb1be76ec69",
+      "title": "A Yaser Shaw Scarf Is the Shortcut to Olsen Style",
+      "url": "https://www.vogue.com/article/yaser-shaw-scarf-olsen-style",
       "source": "direct-rss",
       "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
+      "publishedAt": "2027-01-01T14:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Vogue · Image ready",
@@ -58,25 +57,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"The Most Memorable Celebrity Couple Style From 2026 What is 2026’s answ…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Adapt \"A Yaser Shaw Scarf Is the Shortcut to Olsen Style Forget the wine-stain…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
         "style",
-        "denim",
         "editorial",
-        "most",
-        "memorable"
+        "yaser",
+        "shaw",
+        "scarf"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b11d3a2a27b0b463452a9bc/master/pass/2283020171",
+      "imageUrl": "https://assets.vogue.com/photos/6b11c938f9979db0517cf040/master/pass/Goff_Mary_Kate_and__4857187.jpg",
       "imageSourceDomain": "assets.vogue.com",
-      "summary": "What is 2026’s answer to Britney and Justin’s matching denim or Posh and Becks’ purple wedding get-ups?"
+      "summary": "Forget the wine-stained handbags. Mary-Kate and Ashley Olsen’s favourite accessory is a handmade Kashmiri shawl."
     },
     {
-      "id": "press-8248c561cbb0",
-      "title": "“It Was for Real Life, but With Some Drama”—Michael Kors on His Favorite Fashion Collection",
-      "url": "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
+      "id": "press-b58037efbf3a",
+      "title": "Celebrity Style From 2007 Proves That Some Things Never Change",
+      "url": "https://www.vogue.com/slideshow/celebrity-style-2007-look-back",
       "source": "direct-rss",
       "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Vogue · Image ready",
@@ -86,73 +85,45 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"“It Was for Real Life, but With Some Drama”—Michael Kors on His Favorit…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Adapt \"Celebrity Style From 2007 Proves That Some Things Never Change It’s bee…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
+        "style",
+        "editorial",
+        "celebrity",
+        "2007",
+        "proves"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b11e50000e8bfe23438f9b7/master/pass/2231102182",
+      "imageSourceDomain": "assets.vogue.com",
+      "summary": "It’s been two decades since the first iPhone launched, the final Harry Potter novel came out, and Rihanna released “Umbrella.” But some things aren’t so different!"
+    },
+    {
+      "id": "press-c312c4a81af7",
+      "title": "13 Vogue Editors Share Their 2027 Fashion Resolutions",
+      "url": "https://www.vogue.com/article/vogue-editors-share-2027-fashion-resolutions",
+      "source": "direct-rss",
+      "sourceLabel": "Vogue",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Vogue · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"13 Vogue Editors Share Their 2027 Fashion Resolutions In 2027, the Vogu…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "keywords": [
+        "wardrobe",
+        "outfits",
         "fashion",
         "editorial",
-        "real",
-        "life",
-        "drama"
+        "vogue"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b29607f3de0cf7793507137/master/pass/GettyImages-1939562970.jpg",
+      "imageUrl": "https://assets.vogue.com/photos/6b219b288a84fd150f7ce6e0/master/pass/VO0526_Pajama_01.jpg",
       "imageSourceDomain": "assets.vogue.com",
-      "summary": "Michael Kors on why this 1975 collection by Halston remains a touchstone."
-    },
-    {
-      "id": "press-7bdacab80179",
-      "title": "Our Favorite Celebrity Runway Cameos of 2026",
-      "url": "https://www.vogue.com/article/2026-best-celebrity-runway-cameos",
-      "source": "direct-rss",
-      "sourceLabel": "Vogue",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Vogue · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Our Favorite Celebrity Runway Cameos of 2026 From Tom Brady in Times Sq…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
-      "keywords": [
-        "runway",
-        "editorial",
-        "favorite",
-        "celebrity",
-        "cameos"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b244e72a3d3ed12ba1c044a/master/pass/Alex_12.17.jpg",
-      "imageSourceDomain": "assets.vogue.com",
-      "summary": "From Tom Brady in Times Square for Gucci to Chloë Sevigny at Miu Miu, a look back at our favorite celebrity runway cameos of the year."
-    },
-    {
-      "id": "press-7bab02a2b589",
-      "title": "The Evening Jacket Is the New Going-Out Top",
-      "url": "https://www.harpersbazaar.com/fashion/trends/a74763138/evening-jacket-trend/",
-      "source": "direct-rss",
-      "sourceLabel": "Harper's Bazaar",
-      "publishedAt": "2026-12-31T16:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Harper's Bazaar · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"The Evening Jacket Is the New Going-Out Top The season’s biggest outerw…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
-      "keywords": [
-        "trend",
-        "editorial",
-        "evening",
-        "jacket",
-        "going-out"
-      ],
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/d607c676-cf37-4500-b99d-32c76d45ea03.jpg",
-      "imageSourceDomain": "hips.hearstapps.com",
-      "summary": "The season’s biggest outerwear trend gives after-dark dressing a tailored twist"
+      "summary": "In 2027, the Vogue staff hopes to focus on wardrobe building blocks, adopt a uniform, and plan their outfits ahead of time."
     },
     {
       "id": "press-0ee3ad6b65d5",
@@ -183,40 +154,40 @@
       "summary": "8 outfit ideas that you can wear throughout the winter season and beyond"
     },
     {
-      "id": "press-1953919b1a1c",
-      "title": "7 Ways to Style Your Hiking Boots This Winter",
-      "url": "https://www.harpersbazaar.com/fashion/trends/a74718044/how-to-style-hiking-boots-winter-outfits/",
+      "id": "press-855f79aa08b8",
+      "title": "H&M’s First Drop of 2027 Has Arrived—21 Impossibly Chic Buys That Could Pass for Designer",
+      "url": "https://www.whowhatwear.com/fashion/shopping/hm-new-in-january-2027",
       "source": "direct-rss",
-      "sourceLabel": "Harper's Bazaar",
-      "publishedAt": "2026-12-29T16:52:15.000Z",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2027-01-02T07:00:00.000Z",
       "hotScore": 98,
       "engagement": {
-        "metric": "Harper's Bazaar · Image ready",
+        "metric": "Who What Wear · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"7 Ways to Style Your Hiking Boots This Winter The pragmatic footwear ge…\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"H&M’s First Drop of 2027 Has Arrived—21 Impossibly Chic Buys That Could…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
       "keywords": [
-        "fashion",
-        "style",
+        "knitwear",
+        "denim",
         "editorial",
-        "ways",
-        "hiking"
+        "first",
+        "drop"
       ],
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/609fb358-cbea-4a1e-92e0-cfbcff28d907.jpg",
-      "imageSourceDomain": "hips.hearstapps.com",
-      "summary": "The pragmatic footwear gets a fashion touch"
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/fnc5krjBhRQySeHAqgnJZP-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "From sculptural denim silhouettes to luxurious-looking knitwear, H&M’s first arrivals of 2027 are making a compelling case for a particularly chic year ahead."
     },
     {
-      "id": "press-eb379da525b0",
-      "title": "These Stylish, Cold-Weather Basics Are About to Become Fashion People's Most-Worn Pieces",
-      "url": "https://www.whowhatwear.com/fashion/shopping/best-cold-weather-basics-2027",
+      "id": "press-4c9b3489b24a",
+      "title": "7 January-Coded Trainer Outfits Making Me Forget All About My Boots",
+      "url": "https://www.whowhatwear.com/fashion/shopping/trainer-outfit-ideas-january-2027",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2027-01-01T07:15:00.000Z",
+      "publishedAt": "2027-01-02T06:20:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -226,25 +197,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"These Stylish, Cold-Weather Basics Are About to Become Fashion People's…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "rewriteAngle": "Distill \"7 January-Coded Trainer Outfits Making Me Forget All About My Boots Tra…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
       "keywords": [
-        "fashion",
+        "wardrobe",
+        "outfits",
+        "style",
         "editorial",
-        "these",
-        "stylish",
-        "cold-weather"
+        "january-coded"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/jnhEGFr8KHaLdCpkjfkiv3-1920-80.jpg",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/FNdha2xRB28JhwmQGTEEsA-1920-80.png",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "January, we're ready for you."
+      "summary": "Trainers might be a staple wardrobe item for the majority of us, but do you ever feel as though you reach for them out of convenience more often than as a deliberate style choice? I recently found myself leaving my go…"
     },
     {
-      "id": "press-c141d6b80e8d",
-      "title": "The Simple, Anti-Trend Outfits I'm Going to Rely On This Year and Beyond",
-      "url": "https://www.whowhatwear.com/fashion/outfit-ideas/classic-outfit-formulas-2027",
+      "id": "press-e39bab674fbc",
+      "title": "Navy Is a French-Girl Favourite—6 Colours They're Wearing It With in 2027",
+      "url": "https://www.whowhatwear.com/fashion/outfit-ideas/french-style-navy-outfits-2027",
       "source": "direct-rss",
       "sourceLabel": "Who What Wear",
-      "publishedAt": "2027-01-01T06:20:00.000Z",
+      "publishedAt": "2027-01-02T06:15:00.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Who What Wear · Image ready",
@@ -253,70 +224,97 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"The Simple, Anti-Trend Outfits I'm Going to Rely On This Year and Beyon…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"Navy Is a French-Girl Favourite—6 Colours They're Wearing It With in 20…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
       "keywords": [
-        "outfits",
-        "trend",
+        "parisian",
         "editorial",
-        "simple",
-        "anti-trend"
+        "navy",
+        "french-girl",
+        "favourite"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/vjSyWxkLYcGoSeDWRrXdDD-1920-80.png",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/fSWuQ7RYeomhMN5hbfHhLa-1920-80.png",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "For my fellow minimalists."
+      "summary": "A Parisian's favourite shade."
     },
     {
-      "id": "reddit-idx-ae4605988294",
-      "title": "\"Firework\" dress made of black tulle covered in multicoloured paillettes in firework cascades, lined in blue taffeta, 1945 ✨",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLURlUXNIeDRiRDJNbjhOa01WNTMyNndOejFPbjI2SVR0cWwzcmhhTm42X1pVSWgtUkhuVjRZS3hBQkhHa2gya09XLXEteUh6bVNWOXFVMWFEQzdCd2J4VVJDRWpJZGUtRFk1SDZ0NC1YWVFrbkFxcFZINVRKWXU0M29KMHRUS2VMdVlpOTJGUUIwd0pxUl9scjY0UFpZNV90dW1YeEl3?oc=5",
+      "id": "press-94908fe6f08e",
+      "title": "Already Bored of Cashmere Sweaters? Quick! Try This Elevated Alt Instead",
+      "url": "https://www.whowhatwear.com/fashion/jumpers-sweaters/best-brushed-cashmere-sweaters",
+      "source": "direct-rss",
+      "sourceLabel": "Who What Wear",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Who What Wear · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"Already Bored of Cashmere Sweaters? Quick! Try This Elevated Alt Instea…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
+      "keywords": [
+        "cashmere",
+        "editorial",
+        "already",
+        "bored",
+        "sweaters"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/vaVpGsQZC5ywcdkzP8UNqU-1920-80.png",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Fluffier texture, same luxurious feel."
+    },
+    {
+      "id": "reddit-idx-d9bc8fe8636c",
+      "title": "What are your fashion goals for 2027?",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSEpIaVYwOWxyVTNURHE3VlI5ZE9ERXVDQU9RdWFIOEt1cGVPcWNfSGJER1hwR290b1F5VFRURm5aN3RGWmJSTktmM0lkanlHVExORFRqU1d1LWZ5aDdNTURXVEFWRFpLRHZSUDZVeDN4M3Y5TDM3S3JuVS1aMFRjUnNOcC1YUmJNVVZnSnRuTXZqd1JYYmd4Q2NxVjFvMmps?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-31T14:30:11.000Z",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2027-01-01T20:26:26.000Z",
       "hotScore": 91,
       "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
+        "metric": "Trending thread · r/femalefashionadvice",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"\"Firework\" dress made of black tulle covered in multicoloured paillette…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Adapt \"What are your fashion goals for 2027?\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "dress",
-        "fashionhistory",
-        "firework",
-        "made",
-        "black"
+        "fashion",
+        "femalefashionadvice",
+        "goals",
+        "2027"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-e01b624bad32",
-      "title": "Paco Rabanne Gladiator Dress, Paris, 1967-70",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1Rzck5UZ1M0RGhSZFdyTTFSZnUwTm1PM1F0a3oyQXJsTjg1ekdzSHVoMUJ2VW9OTmlPdnM3ZzVhREhXWFFlTW1vdC1XdE5wSTNsNGthNk9iTFBrVkl3SWQ4Rll5SDZCT2FoZ1pfUFQ4LVVRZkVELWRjUk9DUUswTEZKdXZ6WjQzNy1zWENqS1V0cHFrc3BnTHVUbjhTTmd1?oc=5",
+      "id": "reddit-idx-48a0d8c788de",
+      "title": "How do you actually learn fashion, build a solid wardrobe and basic overall style ?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHM2YXFQR2hHaFZpNDk2RTQxZUxiaTFoeV81Zl8yYllWSDk3OENKRWd1NDB3eFk0Q1NwbFdjaDkwZzhWQnhlZG02VTQwZWZ6YW4tRmlRMnltdzJPS25mRVdVRkVnbkhWNEs2c2lEZF91MmxieUh5WkRVUGYyUGR0NE93Z1gxczM1dlQzcE1DV2MxNzY2YjZ4OEVTRjQ2ZDNnNTlQQ2FXdm1DUQ?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-29T21:41:06.000Z",
-      "hotScore": 88,
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2027-01-02T03:41:35.000Z",
+      "hotScore": 91,
       "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
+        "metric": "Trending thread · r/capsulewardrobe",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"Paco Rabanne Gladiator Dress, Paris, 1967-70\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"How do you actually learn fashion, build a solid wardrobe and basic ove…\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
       "keywords": [
-        "dress",
-        "fashionhistory",
-        "paco",
-        "rabanne",
-        "gladiator"
+        "wardrobe",
+        "fashion",
+        "style",
+        "capsulewardrobe",
+        "actually"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -351,13 +349,152 @@
       "summary": null
     },
     {
+      "id": "reddit-idx-ae4605988294",
+      "title": "\"Firework\" dress made of black tulle covered in multicoloured paillettes in firework cascades, lined in blue taffeta, 1945 ✨",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLURlUXNIeDRiRDJNbjhOa01WNTMyNndOejFPbjI2SVR0cWwzcmhhTm42X1pVSWgtUkhuVjRZS3hBQkhHa2gya09XLXEteUh6bVNWOXFVMWFEQzdCd2J4VVJDRWpJZGUtRFk1SDZ0NC1YWVFrbkFxcFZINVRKWXU0M29KMHRUS2VMdVlpOTJGUUIwd0pxUl9scjY0UFpZNV90dW1YeEl3?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-31T14:30:11.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"\"Firework\" dress made of black tulle covered in multicoloured paillette…\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "dress",
+        "fashionhistory",
+        "firework",
+        "made",
+        "black"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-e01b624bad32",
+      "title": "Paco Rabanne Gladiator Dress, Paris, 1967-70",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1Rzck5UZ1M0RGhSZFdyTTFSZnUwTm1PM1F0a3oyQXJsTjg1ekdzSHVoMUJ2VW9OTmlPdnM3ZzVhREhXWFFlTW1vdC1XdE5wSTNsNGthNk9iTFBrVkl3SWQ4Rll5SDZCT2FoZ1pfUFQ4LVVRZkVELWRjUk9DUUswTEZKdXZ6WjQzNy1zWENqS1V0cHFrc3BnTHVUbjhTTmd1?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-29T21:41:06.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"Paco Rabanne Gladiator Dress, Paris, 1967-70\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "dress",
+        "fashionhistory",
+        "paco",
+        "rabanne",
+        "gladiator"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-2a781b7dad9d",
+      "title": "Cotton under clothes actually does keep your body much cooler in hot and humid weather.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHIzZGRCaEJLeU05cjJqYmJZNzVnQ0tNNS1aSW9oS0JpUWNXWHZ0a015M2g1SmptMVJfYUcxV0Q1Tm1aUlA1SVR5QWthd21NT29YcTB4VnhXcUtwQXAyVFdDQTd1OGt4OV9TVHlwb3BlSmp1UDE3Z0E4WGJNQjdwak10SlB0RWxnQ1pJcmJrWVBfNnlxSmYwYUpCeUZXTVpLNVZOd2YycDB2YWM?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/fashionhistory",
+      "publishedAt": "2026-12-28T02:53:25.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/fashionhistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "fabrics",
+      "rewriteAngle": "Write an educational textile-knowledge essay on \"Cotton under clothes actually does keep your body much cooler in hot an…\" explaining fiber origins, drape, seasonal breathability, and craft heritage.",
+      "keywords": [
+        "cotton",
+        "fashionhistory",
+        "under",
+        "clothes",
+        "actually"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-c3e3f9eaa90e",
+      "title": "Where to find extremely fresh celebrity street style content?",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWhrNkZsUzIzSnc3U2VBZ2tDam5HU29pMWE1dnBndF9VcGlpaFBnZjBvR0ZabHlSdWItTkRaV3B6MzdaN0gtOGRwYkRuSS1sMGVjZzYwaTVVM2c5T2VleWNMZGtqdm5adHhINFhwU2E1ZWE5ZUV2RFQtd0NEd1VaMjZNYXVPS0xWd1l6eEpFZm9aTHpIbDBBazgxbHBLeHRZNGpKN2N4dG5HakltV1E?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/femalefashionadvice",
+      "publishedAt": "2026-12-29T20:56:47.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/femalefashionadvice",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Turn \"Where to find extremely fresh celebrity street style content?\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "keywords": [
+        "style",
+        "street style",
+        "femalefashionadvice",
+        "find",
+        "extremely"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-4e3f7b9e9f58",
+      "title": "Started logging my wardrobe",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUJwbVh1Zi0zUUJwWHZ5WkU1TDdkWm9lMllIaDFBNjlDYjdSN0RmRlhITTRmYmNWMnpKQklTRklWTTN4dFFHSUJqeHBGVVpQOTlWbDVTZlJSTTFCVkQ1MlYwUzFUclVpa0Npb0NPR2FtZkxOQ3RoVTBiT0Z4WXFjZEtpanNjR3RGVDA0RENIRQ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/capsulewardrobe",
+      "publishedAt": "2026-12-26T17:12:43.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/capsulewardrobe",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "capsules",
+      "rewriteAngle": "Distill \"Started logging my wardrobe\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
+      "keywords": [
+        "wardrobe",
+        "capsulewardrobe",
+        "started",
+        "logging"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "gnews-0ee1d14cce2a",
       "title": "Fashion’s New Favorite Color Is Coming for Your Interiors, Too",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVndublA3YTJQRjBhcHNTakZ0LXF0WWNSa1Jxa1NhRklWZjlqWUJTaUF2Z3U4RHlKQm16a1NiMlMtcFpodjA2MWlRSFRxLXB0TEh4VENoeWJra2pkS3V5N01tWTB1UnNsVGc?oc=5",
       "source": "google-news",
       "sourceLabel": "Google News · Vogue",
       "publishedAt": "2026-12-29T08:00:00.000Z",
-      "hotScore": 86,
+      "hotScore": 83,
       "engagement": {
         "metric": "Google News · Vogue",
         "upvotes": null,
@@ -373,62 +510,6 @@
         "favorite",
         "color",
         "coming"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-001a06973e28",
-      "title": "These Spring Trends Are Proof That Fashion Is Fun Again",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NXNvalNvUkpIdXd3OEFqQ1QxRHR0Z29EM1E2Zkl3dkEweE9zazVlb2VNS2M5Z01TdXZhRlZGaWN4ckxuZGRUdk16TENfekUzQ3VYOFlNNVM3SEFRZWlqZ3lSdUlwc2FQUTNZdF9MWU5tem9nSFFvOHpn?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · The Zoe Report",
-      "publishedAt": "2026-12-25T13:00:25.000Z",
-      "hotScore": 83,
-      "engagement": {
-        "metric": "Google News · The Zoe Report",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"These Spring Trends Are Proof That Fashion Is Fun Again\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "editorial",
-        "these",
-        "spring",
-        "trends"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-1bed0da181b4",
-      "title": "7 Fashion Colour Combinations for Your Chicest Year Yet",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDQtUXNDTFlZcU5BdERXM25qd3JxeGtNUHdGV213NFExY0NOMWZHN3RtZ3RSZlRibU5ocEtEZjRma2pnSWdaWHFKR1lOdkJJaUsza3RBRnhGQ2t2enFLN1lmQmxoekF4MGxNZzNNMzUxUHBHNW5NSnIyX0dsS2hvbg?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Who What Wear",
-      "publishedAt": "2026-12-27T06:19:43.000Z",
-      "hotScore": 83,
-      "engagement": {
-        "metric": "Google News · Who What Wear",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"7 Fashion Colour Combinations for Your Chicest Year Yet\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
-      "keywords": [
-        "fashion",
-        "editorial",
-        "colour",
-        "combinations",
-        "chicest"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -490,195 +571,116 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-8d926d80bd7f",
-      "title": "The perfect Christmas dinner dress (1824–26)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMjYwUzk2TjZKeGlRYmlTOG1OSnREYUVqdmxaeFpLUXM4UlBGcmp2QXd5b0lKUENLZTg2aU4wU0hvNnZxUWhQX1FSeVd4WERtMWlqdHcyZzFXTDFnckc2VGR3Sm9wcjRFYXJTSkxFaEY1M0dxU05jSGkyeHVZUGhlWUplUWtwbmVvN3BFR3hQVlZDWXA4RE03Sk5QSFVaRDVV?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-24T23:28:11.000Z",
-      "hotScore": 82,
+      "id": "gnews-001a06973e28",
+      "title": "These Spring Trends Are Proof That Fashion Is Fun Again",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NXNvalNvUkpIdXd3OEFqQ1QxRHR0Z29EM1E2Zkl3dkEweE9zazVlb2VNS2M5Z01TdXZhRlZGaWN4ckxuZGRUdk16TENfekUzQ3VYOFlNNVM3SEFRZWlqZ3lSdUlwc2FQUTNZdF9MWU5tem9nSFFvOHpn?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · The Zoe Report",
+      "publishedAt": "2026-12-25T13:00:25.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
+        "metric": "Google News · The Zoe Report",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Turn \"The perfect Christmas dinner dress (1824–26)\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
+      "rewriteAngle": "Adapt \"These Spring Trends Are Proof That Fashion Is Fun Again\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "dress",
-        "fashionhistory",
-        "perfect",
-        "christmas",
-        "dinner"
+        "fashion",
+        "editorial",
+        "these",
+        "spring",
+        "trends"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-59b91868d52f",
-      "title": "Capsule leisure - quick outfits for low motivation days",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0J3LWlQcWV5RXhIWXY4aEVINzBadVJMLTBFcVpXdG9xXzZuNlRZd1Y1dEhkdllpOS1mMUVmMmFNNkpLbTQ4UWZYMlBNVzhMQlN2Ni1tRzZMampRTGtpdGRETnkyMnBEZGpVckhiU241VnQycnJsbVphb1ZTcW5xV0ZVR0YzdFRTZ203Z2tFT2JKbkEtaW1HUGpYaUNlTjBmem13OTVBMGRDSEE?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/capsulewardrobe",
-      "publishedAt": "2026-12-24T15:16:01.000Z",
-      "hotScore": 82,
+      "id": "gnews-c4f6f287a777",
+      "title": "10 Fashion Trends Celebrity Stylists Say Will Define 2027",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FVjBmUFNncWdKREJqUFE2RFlQNEpUblZGekg4WmFfT21QWkxXUXgzUjJuLXVLOVE3ckpkcnZ5anZaZXJyTWtUMjd6XzdkaVRnX0hxdS1JbHB3aks2eDNaR0ItdUN0aVFMdFhJ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Elite Traveler",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Trending thread · r/capsulewardrobe",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"Capsule leisure - quick outfits for low motivation days\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
-      "keywords": [
-        "capsule",
-        "outfits",
-        "capsulewardrobe",
-        "leisure",
-        "quick"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-9f1491577b92",
-      "title": "a capsule wardrobe for a four-season climate",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXlnMTFxTWd3T2F1VEFRRW5fZlhLTWtqVW8yZUZSVmlSOVZOcDQ1VFpnN0puaEhYVW5uWE5kaWtpT1dtRnVWYjhOYkYxSUlydVRoV09OSkJleG1hS2M2YnA0d3c3dGdBX3JRam9fWFhJVnJndjAzVnkxbWVwZ0FHbTB3TmF4ZkJiLWp0TUhjQ0NOMGtmTndaSkdGSmU2c1haM3pfaQ?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/capsulewardrobe",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "hotScore": 82,
-      "engagement": {
-        "metric": "Trending thread · r/capsulewardrobe",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"a capsule wardrobe for a four-season climate\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
-      "keywords": [
-        "capsule",
-        "wardrobe",
-        "capsulewardrobe",
-        "four-season",
-        "climate"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-23abde48a317",
-      "title": "4-season capsule wardrobe",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2hJd0N6NktGTnNHSzI1b001bHhMamtnV2hTVFFBMUVYZ1U2Rlg4bE5yaGQzNXV4WnBQM2JCbmdtQm55dWlKTDcwYXV4SmJkX0xUTVlZT0JwM2xFYkNYTUVKMGxhd0dvRmF0ZS1BMjUzOWpkWUtUX29MUmpwYjdnU2RjNk4wX2pPVVlB?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/capsulewardrobe",
-      "publishedAt": "2026-12-24T08:27:52.000Z",
-      "hotScore": 82,
-      "engagement": {
-        "metric": "Trending thread · r/capsulewardrobe",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "capsules",
-      "rewriteAngle": "Distill \"4-season capsule wardrobe\" into a style-archetype study covering wardrobe philosophy, mood palette, and timeless dressing cues.",
-      "keywords": [
-        "capsule",
-        "wardrobe",
-        "capsulewardrobe",
-        "4-season"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-990e5750290d",
-      "title": "r/fashionhistory",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zSmNEQ1N5QzJtQVRsYlZzRHNPTHhMNDJFWXFMV29EUGF6UmFSN3FtNlhrdTd2dnhFcndQQWtmTkFDNmw5anBRSjQ5NDRYd0hjUmc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/fashionhistory",
-      "publishedAt": "2026-12-29T12:11:16.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/fashionhistory",
+        "metric": "Google News · Elite Traveler",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Adapt \"r/fashionhistory\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
+      "rewriteAngle": "Adapt \"10 Fashion Trends Celebrity Stylists Say Will Define 2027\" into an editorial lookbook note with proportion cues and natural-fabric alternatives.",
       "keywords": [
-        "fashionhistory"
+        "fashion",
+        "editorial",
+        "trends",
+        "celebrity",
+        "stylists"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gtrends-us-da2fb1455813",
-      "title": "west coast new years countdown — What Are You Doing New Year’s Eve?",
-      "url": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
+      "id": "gtrends-gb-34e91175b818",
+      "title": "bbc nees — Young entrepreneurs bucking the Neet trend",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1k11ykwqo",
       "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2027-01-01T07:40:00.000Z",
-      "hotScore": 64,
+      "sourceLabel": "Google Trends (GB)",
+      "publishedAt": "2027-01-02T06:20:00.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "200+ searches (US)",
+        "metric": "100+ searches (GB)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "200+"
+        "approxTraffic": "100+"
       },
-      "relevance": "macro-trend",
+      "relevance": "niche-match",
       "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"west coast new years countdown What Are You Doing New Year’s Eve?\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "rewriteAngle": "Turn \"bbc nees Young entrepreneurs bucking the Neet trend\" into a seasonal color-trend and silhouette-theory blog post with subtle external references for further exploration.",
       "keywords": [
-        "us",
         "trend",
-        "west",
-        "coast",
-        "years"
+        "gb",
+        "nees",
+        "young",
+        "entrepreneurs"
       ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5m9vF8nUDWd_xtdN77xmYtPVpDgNT2vuNG8_zIMOjcjWDfQ6cmm1rZNmRHIU",
-      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "What Are You Doing New Year’s Eve?"
-    },
-    {
-      "id": "gtrends-us-beb3adcd93e1",
-      "title": "california new years countdown live — How to Watch Disneyland’s New Year’s Eve Fireworks Live Stream 2026–2027",
-      "url": "https://parade.com/news/how-to-watch-disneylands-new-years-eve-fireworks-live-stream",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2027-01-01T07:40:00.000Z",
-      "hotScore": 64,
-      "engagement": {
-        "metric": "200+ searches (US)",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": "200+"
-      },
-      "relevance": "macro-trend",
-      "suggestedSilo": "styling",
-      "rewriteAngle": "Macro fashion pulse: monitor \"california new years countdown live How to Watch Disneyland’s New Year’…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
-      "keywords": [
-        "us",
-        "trend",
-        "california",
-        "years",
-        "countdown"
-      ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7ZfmPOQYiuPFFFFi-ZTN8MeBKyrtvUAD429V0wAeV0_i_eAxo6xy2PFHut1Y",
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcaBW1OZ2FsgKObSAq-T4pWFD3Gcm80g0ldYpjKtvR00HpKgl2vjSbukBlH5Q",
       "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "How to Watch Disneyland’s New Year’s Eve Fireworks Live Stream 2026–2027"
+      "summary": "Young entrepreneurs bucking the Neet trend"
+    },
+    {
+      "id": "gtrends-us-492fd54d7c4a",
+      "title": "cairns taipans — Basketball coach faces lengthy ban after 'impending violence' threat",
+      "url": "https://www.bbc.com/sport/basketball/articles/cm7006wplwjyo",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2027-01-02T07:20:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "200+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "200+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "styling",
+      "rewriteAngle": "Macro fashion pulse: monitor \"cairns taipans Basketball coach faces lengthy ban after 'impending viol…\" only if translating into a timeless neutral outfit edit or Pinterest palette.",
+      "keywords": [
+        "us",
+        "trend",
+        "cairns",
+        "taipans",
+        "basketball"
+      ],
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRiqt06ylyB31ozkz4nxG80p6thPQWBhxwaCprxMpBS729t5HPzuDaLn-_j_U",
+      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
+      "summary": "Basketball coach faces lengthy ban after 'impending violence' threat"
     }
   ]
 }
